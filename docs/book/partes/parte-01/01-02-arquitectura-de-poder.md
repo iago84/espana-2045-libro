@@ -21,7 +21,7 @@ Toda transición material de gran escala en España se enfrenta a una tensión e
 * **Límite fiscal:** Un gobierno con deuda pública elevada no puede financiar por sí solo todo el CAPEX de 20 años sin tensionar el déficit o la prima de riesgo.
 
 #### Playbook operativo del Buen Gobierno
-1. **Legislación de ejecución rápida con garantías ambientales:** Ventanilla única digital para proyectos del ciclo agua–energía–alimentación, plazos tasados y silencio administrativo positivo condicionado a cumplimiento de criterios técnicos y ambientales previamente auditados.
+1. **Legislación de ejecución rápida con garantías ambientales:** Ventanilla única digital coordinada, plazos máximos transparentes, tramitación paralela cuando sea legal, calendario público y escalado de incidencias. La simplificación no sustituye la evaluación ambiental, las autorizaciones sectoriales ni el régimen legal del silencio.
 2. **Desacoplamiento entre política coyuntural y gestión técnica:** Delegar la evaluación, el seguimiento de hitos y los datos abiertos en una entidad técnica blindada (Fundación Nacional / Think-and-Do Tank).
 3. **Alianza con capital paciente:** Usar garantías públicas selectivas, contratos de compra a largo plazo (*off-take*) y suelo/infraestructura base para atraer inversión privada de largo plazo sin regalar rentas extraordinarias.
 
