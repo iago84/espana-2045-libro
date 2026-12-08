@@ -37,14 +37,14 @@ Tomemos como unidad de análisis **100 MWh de electricidad renovable excedentari
      $$\frac{30.000\text{ kWh}}{52\text{ kWh}/\text{kg}} \approx 576,9\text{ kg de } H_2\text{ verde}$$
    * *Contenido energético del $H_2$ producido:* Usando el Poder Calorífico Inferior (LHV $\approx$ 33,33 kWh/kg), $576,9\text{ kg} \times 33,33\text{ kWh/kg} \approx 19,23\text{ MWh}$ químicos (eficiencia eléctrica directa ~64%).
    * *Agua consumida en electrólisis:* Estequiométricamente ~8,94 kg de agua por kg de $H_2$, y con purificación/rechazo real unos **12–15 L/kg**, es decir, **~7–8,7 m³ de agua de alimentación purificada**. El volumen disponible en la Rama A puede cubrir esa cantidad, pero deben especificarse calidad del agua, tratamiento y pérdidas del sistema.
-   * *Subproducto Oxígeno ($O_2$):* Estequiométricamente se generan ~8 kg de $O_2$ por kg de $H_2$ (~4,6 toneladas de $O_2$ en este ejemplo), utilizables en depuración biológica, acuicultura o procesos industriales.
+   * *Subproducto Oxígeno ($O_2$):* La estequiometría produce ~8 kg de $O_2$ por kg de $H_2$ (~4,6 toneladas teóricas en este ejemplo). No se contabiliza como suministro útil ni ingreso: requiere recuperación, purificación, compresión, seguridad, logística y una demanda compatible.
 
 #### Resumen del balance de 100 MWh excedentarios (ejemplo ilustrativo)
 * **Entrada:** 100 MWh eléctricos excedentarios.
 * **Salidas útiles combinadas:**
   * **10.000 $m^3$** de agua nueva dulce (vía desalinización).
   * **~21,3 MWh** de electricidad recuperada por turbinación (vía bombeo reversible, del bloque de 40 MWh; rendimiento de ciclo completo implícito ~53,2%).
-  * **~577 kg** de $H_2$ verde (~19,2 MWh químicos LHV, del bloque de 30 MWh) + oxígeno aprovechable.
+  * **~577 kg** de $H_2$ verde (~19,2 MWh químicos LHV, del bloque de 30 MWh) + ~4,6 t de $O_2$ estequiométrico, no contabilizado como producto recuperado o vendible.
   * **Pérdidas y consumos no recuperados:** deben calcularse por subsistema y no resumirse como una única cifra sin cerrar todos los balances, a cambio de resolver la **desincronización temporal** entre generación renovable y demanda de agua, electricidad firme e industria.
 
 ---
