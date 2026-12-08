@@ -62,3 +62,17 @@ No asignar un TRL único a un sistema híbrido sin separar componentes. Para cad
 ## 6. Decisión PLANT-01
 
 **No cerrado.** Las 18 fichas deben conservarse como conceptos de cartera. No deben presentarse como proyectos seleccionados, emplazados, presupuestados ni técnicamente validados. El siguiente paso correcto es ampliar cada ficha con cálculos y evidencia, no añadir prosa promocional.
+
+
+## 7. Entregables de ingeniería de la primera tanda
+
+Se han creado seis bases de diseño cuantificadas para las instalaciones prioritarias. Incluyen fronteras de sistema, balances reproducibles, hipótesis de operación, riesgos, permisos y método de coste. No se asignan importes CAPEX/OPEX cerrados donde faltan cotizaciones, geografía, conexión y alcance EPC.
+
+- [Electrólisis 100 MW](PLANT_01_DESIGN_BASIS_ELECTROLYSIS.md)
+- [Desalación SWRO 20.000 m³/d](PLANT_01_DESIGN_BASIS_DESALINATION.md)
+- [Microred BESS 20 MW / 80 MWh](PLANT_01_DESIGN_BASIS_MICROGRID.md)
+- [Logística portuaria H₂ 2 t/d](PLANT_01_DESIGN_BASIS_H2_LOGISTICS.md)
+- [Almacenamiento tampón H₂ 10 t](PLANT_01_DESIGN_BASIS_H2_BUFFER.md)
+- [Bombeo reversible 50.000 m³ / 200 m](PLANT_01_DESIGN_BASIS_PUMPED_HYDRO.md)
+
+La fase siguiente debe integrar estos balances en un caso de sistema único y contrastar perfiles horarios, simultaneidad de demanda, almacenamiento y costes de conexión.
