@@ -41,4 +41,4 @@ La conexión a red no equivale a energía firme. Red Eléctrica advierte que la 
 
 ### 5. Referencias y control de versiones
 
-El detalle técnico heredado se conserva en `CATALOGO_PANTAS_GENERADORAS.md`. El desglose de las 18 fichas se irá trasladando a `docs/book/technical-installations/`. Toda modificación deberá conservar el ID, justificar cambios de madurez y registrar las evidencias nuevas.
+El detalle técnico heredado se conserva en `CATALOGO_PANTAS_GENERADORAS.md`. Las fichas de evaluación están indexadas en [`docs/book/technical-installations/INDEX.md`](../../technical-installations/INDEX.md). Toda modificación deberá conservar el ID, justificar cambios de madurez y registrar las evidencias nuevas.
