@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "status": "screening_only",
+  "reference_case": {
+    "product_m3_day": 20000,
+    "recovery_fraction": 0.45,
+    "intake_branches": 4,
+    "branch_diameter_m": 0.5,
+    "branch_length_m": 500,
+    "darcy_friction_factor": 0.02,
+    "minor_loss_coefficient_total": 5.0,
+    "static_head_m": 8.0,
+    "pump_efficiency": 0.78,
+    "water_density_kg_m3": 1025
+  },
+  "warnings": [
+    "Illustrative geometry and friction values, not site measurements",
+    "No NPSH, surge, wave, ecological or marine structural analysis",
+    "N+1 branch outage flow must be recalculated for remaining branches"
+  ]
+}
