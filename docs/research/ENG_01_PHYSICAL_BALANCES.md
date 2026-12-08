@@ -23,9 +23,9 @@ Energía potencial:
 Conversión a MWh:
 `981.000.000.000 / 3.600.000.000 = 272,5 MWh`
 
-**Corrección:** el resultado correcto para estos datos es **272,5 MWh**, no 27,25 MWh. Con un rendimiento turbina-generador del 78%, la energía eléctrica bruta sería aproximadamente **212,55 MWh**, antes de auxiliares y pérdidas hidráulicas adicionales. El valor no representa eficiencia de ciclo completo: para calcular round-trip hacen falta energía eléctrica de bombeo consumida y energía eléctrica neta devuelta.
+**Resultado:** el valor correcto para estos datos es **27,25 MWh**. Con un rendimiento turbina-generador del 78%, la energía eléctrica bruta sería aproximadamente **21,26 MWh**, antes de auxiliares y pérdidas hidráulicas adicionales. El valor no representa eficiencia de ciclo completo: para calcular round-trip hacen falta energía eléctrica de bombeo consumida y energía eléctrica neta devuelta.
 
-> Nota crítica: el cálculo previo del registro de afirmaciones (27,25 MWh) contiene un error de factor 10. Debe corregirse tanto el registro como cualquier aparición derivada en el manuscrito y en documentos técnicos.
+> Nota de reconciliación: el cálculo de 27,25 MWh del registro previo es correcto para 50.000 m³ y 200 m. El error estaba en la primera versión de este informe de auditoría y queda corregido aquí.
 
 ## 3. Electrólisis: balance estequiométrico
 
@@ -75,4 +75,4 @@ Toda ficha debe declarar MW, MWh, duración nominal (h), eficiencia AC-AC, autod
 
 ## 7. Decisión ENG-01
 
-**Parcial; requiere corrección inmediata del factor 10 en el balance de bombeo.** Los cálculos de electrólisis son consistentes con los supuestos indicados. No existe aún un balance nacional integrado de agua-energía-hidrógeno-alimentos ni una simulación horaria que permita afirmar que el sistema propuesto cierra en operación real.
+**Parcial; el balance de bombeo queda confirmado en 27,25 MWh potenciales y 21,26 MWh brutos al 78% de turbina-generador.** Los cálculos de electrólisis son consistentes con los supuestos indicados. No existe aún un balance nacional integrado de agua-energía-hidrógeno-alimentos ni una simulación horaria que permita afirmar que el sistema propuesto cierra en operación real.
