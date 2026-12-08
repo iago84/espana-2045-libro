@@ -95,3 +95,13 @@ Un componente comercial no convierte automáticamente en comercial una instalaci
 - **Reutilización de agua:** MITECO comunica aproximadamente 400 hm³/año de agua reutilizada. Este dato no valida la meta combinada de >3.500 hm³/año: desalación y regeneración deben desglosarse y medirse como producción y uso efectivo. Fuente: https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/reutilizacion-aguas-depuradas/reutilizacion-del-agua-en-el-ambito-nacional.html
 - **Suministro urbano:** el INE registra 4.267 hm³ suministrados a redes públicas urbanas en 2024. No es el consumo total de agua nacional ni un denominador válido para toda la meta de desalación/regeneración. Fuente: https://www.ine.es/dyngs/Prensa/ESSA2024.htm
 - **Ferrocarril de mercancías:** OTLE informa de 2,8% ferroviario en el transporte terrestre de mercancías en 2023; la comparación internacional disponible para 2022 indicaba 4% en España y 17% en UE-27. El 4% requiere año y unidad; el objetivo 20% exige definición de denominador y análisis de capacidad/infraestructura. Fuente: https://cdn.transportes.gob.es/portal-web-otle/media/document/informe_anual_2024_%28abril_2025%29.pdf
+
+
+### Revisión técnica del ciclo físico (primera tanda)
+
+- **ERD:** eficiencia del 95–97% corresponde a ciertos intercambiadores isobáricos como eficiencia de transferencia de presión; no equivale al ahorro total de la desaladora. Fuente: https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2020.00009/full
+- **Agua para H₂:** distinguir ~9 L/kg estequiométricos, ~10 L/kg de agua de alimentación y 30–70 L/kg de consumo total incluyendo refrigeración, según tecnología y clima. Fuente: IEA Global Hydrogen Review 2024, https://iea.blob.core.windows.net/assets/89c1e382-dc59-46ca-aa47-9f7d41531ab5/GlobalHydrogenReview2024.pdf
+- **Oxígeno:** 8 kg O₂/kg H₂ es el cociente estequiométrico, no una garantía de coproducto comercial recuperable.
+- **Blending:** no usar 5–20% como regla general; es caso específico. La regulación europea prioriza H₂ puro/red dedicada y trata blending como último recurso. En España hay procedimiento de capacidad de conexión de Enagás bajo Circular CNMC 2/2025. Fuentes: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32024R1789 ; https://www.enagas.es/es/gestion-tecnica-sistema/procesos-sistema-gasista/conexion-hidrogeno/
+- **Bombeo:** el ejemplo 50.000 m³ × 200 m no puede generar 31,2 MWh; con 78% de rendimiento de turbina produce ~21,3 MWh.
+- **Hierro-aire:** existen demostraciones multidiarias de 100 h en desarrollo; no debe asignarse madurez comercial general al conjunto de tecnologías de almacenamiento. Fuente: DOE, https://www.energy.gov/sites/default/files/2024-06/FactSheet_LDESAward_Xcel_6.5.24_v3.pdf
