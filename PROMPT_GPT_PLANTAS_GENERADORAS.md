@@ -3,7 +3,7 @@
 ## Contexto
 Estoy redactando el Libro Blanco Nacional "España 2045: Soberanía Material, Arquitectura del Poder y Transición Estrategica", basado en la metodología de Galicia 2045 – Terra Eterna (DocTecnicos, cuadernos 01–57).
 
-El libro tiene 6 partes y 30 módulos. La Parte II cubre el ciclo físico sol–agua–aire–hidrógeno–reúso. Dentro de ella, el módulo "Catálogo de plantas generadoras y tipos de instalaciones" necesita ser expandido: actualmente lista 19 tipos de plantas con entradas/salidas breves, pero cada una requiere una ficha técnica detallada, estilo "cuaderno técnico" (técnico pero accesible a no científicos), con:
+La arquitectura actualmente versionada en el repositorio contiene 5 partes y 11 módulos (véase `modulos/00_INDICE_Y_ARQUITECTURA.md`). La Parte II cubre el ciclo físico sol–agua–aire–hidrógeno–reúso. Dentro de ella, el módulo "Catálogo de plantas generadoras y tipos de instalaciones" necesita ser expandido: actualmente lista 18 tipos de plantas con entradas/salidas breves, pero cada una requiere una ficha técnica detallada, estilo "cuaderno técnico" (técnico pero accesible a no científicos), con:
 
 1. Función y propósito
 2. Entradas y salidas (flujos de materia/energía)
@@ -20,9 +20,9 @@ El libro tiene 6 partes y 30 módulos. La Parte II cubre el ciclo físico sol–
 13. Referencias sugeridas
 
 ## Tarea
-Para CADA una de las 19 plantas listadas a continuación, escribe una ficha completa siguiendo la estructura de "Cuaderno técnico" de Galicia 2045 (título, estado, relacionado con, público, secciones numeradas del 0 al 11, analogía de inicio, diagrama de proceso en código ASCII, tabla de sinergias "no tirar nada", indicadores KPI, referencias).
+Para CADA una de las 18 instalaciones listadas a continuación, escribe una ficha completa siguiendo la estructura de "Cuaderno técnico" de Galicia 2045 (título, estado, relacionado con, público, secciones numeradas del 0 al 11, analogía de inicio, diagrama de proceso en código ASCII, tabla de sinergias "no tirar nada", indicadores KPI, referencias).
 
-Las 19 plantas son:
+Las 18 instalaciones enumeradas son:
 01 Planta Electrolizadora de H₂ Verde
 02 Planta de Potabilización y Desalinización (OI + UV + ERD)
 03 Planta de Biomasa y Astillas (Agroforestería)
@@ -48,7 +48,7 @@ Las 19 plantas son:
 - Respeto termodinámico: no crear energía de la nada; el H₂ y el almacenamiento son formas de guardar/mover energía renovable, no fuentes.
 - Incluir fórmulas sencillas donde apliquen (E = m·g·h, P = ρ·g·Q·H/η, LCOH, etc.) explicadas texto a texto.
 - Cada ficha debe ser lo suficientemente larga como para ocupar 1–2 páginas del libro impreso (trim 6×9 in).
-- Al final, incluir un resumen tabular de las 19 plantas con: #, Planta, Tipo, Madurez, Punto estratégico clave.
+- Al final, incluir un resumen tabular de las 18 instalaciones con: #, Planta, Tipo, Madurez, Punto estratégico clave.
 
 ## Salida esperada
 Un documento Markdown estructurado, listo para ser convertido al JSON spec de U3_book_layout (make_book.py) y maquetado a PDF de imprenta.
