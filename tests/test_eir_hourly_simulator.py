@@ -37,7 +37,7 @@ def test_ro_production_is_zero_when_energy_is_unavailable():
 
 def test_ro_production_is_limited_by_power_and_capacity():
     result = simulate(
-        config=config(pv_mw=2, ro_capacity_m3_day=24),
+        config=config(pv_mw=2, ro_capacity_m3_day=240),
         profiles=profile(pv_cf=1, water_demand_m3=10),
     )
     assert result["water_produced_m3"] == pytest.approx(2)
