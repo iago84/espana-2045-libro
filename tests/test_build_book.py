@@ -11,6 +11,13 @@ import build_book
 
 
 class BuildBookTests(unittest.TestCase):
+    def test_legacy_sources_are_archived_and_referenced(self) -> None:
+        self.assertTrue((ROOT / 'docs/archive/legacy/CATALOGO_PANTAS_GENERADORAS.md').is_file())
+        self.assertTrue((ROOT / 'docs/archive/legacy/PROMPT_GPT_PLANTAS_GENERADORAS.md').is_file())
+        validator = (ROOT / 'scripts/validate_book.py').read_text(encoding='utf-8')
+        self.assertIn('docs/archive/legacy/CATALOGO_PANTAS_GENERADORAS.md', validator)
+        self.assertIn('docs/archive/legacy/PROMPT_GPT_PLANTAS_GENERADORAS.md', validator)
+
     def test_manifest_has_six_parts_and_thirty_unique_sections(self) -> None:
         manifest = build_book.load_manifest(ROOT / "docs/book/sections_manifest.json")
         self.assertEqual(len(manifest["parts"]), 6)

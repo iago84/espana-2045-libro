@@ -39,7 +39,7 @@
 | Liberar 18.000–25.000 M€/año mediante reasignación del 3–4% | Módulo 4.1 | Base presupuestaria, perímetro, partidas realmente discrecionales y coste de oportunidad | IGAE / Presupuestos Generales / AIReF | Pendiente |
 | Deuda pública ≤60% PIB en 2045 | Módulos 4.2 y 5.2 | Trayectoria de saldo primario, crecimiento, tipos, deuda inicial y shocks | Banco de España / AIReF / Comisión Europea + modelo fiscal | Pendiente |
 | Agua desalinizada y regenerada >3.500 hm³/año | Módulo 4.2 | Separar producción desalada, reutilización efectiva, capacidad instalada y usos; MITECO comunicó ~400 hm³/año reutilizados en 2024 | MITECO / organismos de cuenca / operadores | En revisión; objetivo no validado |
-| Cuota ferroviaria de mercancías ≥20% | Módulos 3.2 y 4.2 | Definir denominador y perímetro; OTLE publica 2,8% ferroviario en 2023 y 4% en comparación 2022 | Ministerio de Transportes / OTLE / Eurostat | Línea base contextual verificada; objetivo 20% pendiente de viabilidad |
+| Cuota ferroviaria de mercancías ≥20% | Módulos 3.2 y 4.2 | Definir denominador y perímetro; OTLE/OFE 2024 publica 3,4% para España en 2023 y 3,2% en 2024; la comparación UE 2023 es 16,9% | Ministerio de Transportes / OTLE / Eurostat | Línea base contextual verificada; objetivo 20% pendiente de viabilidad |
 
 ## D. Reglas para cerrar una fila
 
@@ -135,3 +135,19 @@ Un componente comercial no convierte automáticamente en comercial una instalaci
 - Se han identificado fuentes oficiales para cribado: Red Natura 2000, planes hidrológicos 2022–2027, cartografía de demarcaciones, capacidad de acceso de generación y demanda de REE, escenarios PNACC de AEMET y estadísticas de Puertos del Estado.
 - La capacidad de acceso publicada por REE es informativa y prevalece el estudio específico de cada solicitud; no se debe inferir acceso garantizado desde el mapa.
 - Ver documento: `technical/reviews/TERRITORIAL_FEASIBILITY_REVIEW_INITIAL.md`.
+
+
+### Actualización de cuota ferroviaria — revisión del OFE 2024
+
+El Observatorio del Ferrocarril en España 2024 indica una cuota ferroviaria española del **3,4% en 2023** y del **3,2% en 2024**. Para la UE indica 16,9% en 2023. Se sustituye la referencia anterior del 2,8% para 2023. La meta del 20% continúa siendo un objetivo político no validado por capacidad, inversión, demanda ni análisis de red.
+
+Fuente primaria: Ministerio de Transportes, *Observatorio del Ferrocarril en España 2024*, apartado 3.7, p. 166: https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/observatorio/ofe_2024.pdf
+
+### Documentos de auditoría generados en esta rama
+
+- SCI-01: `docs/research/SCI_01_CLAIMS_AUDIT.md`
+- ENG-01: `docs/research/ENG_01_PHYSICAL_BALANCES.md`
+- PLANT-01: `docs/research/PLANT_01_18_INSTALLATIONS_AUDIT.md`
+- FIN-01: `docs/research/FIN_01_FINANCIAL_MODEL_RECONCILIATION.md`
+
+Los estados de auditoría son preliminares. No equivalen a revisión externa ni a validación de ingeniería o inversión.
