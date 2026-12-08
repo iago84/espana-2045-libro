@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0.0",
+  "title": "ESPAÑA 2045 — financial baseline as stated in manuscript",
+  "status": "unverified_editorial_baseline",
+  "currency": "EUR",
+  "unit": "million_eur",
+  "period": {
+    "start_year": 2026,
+    "end_year": 2045,
+    "years": 20
+  },
+  "price_basis": "unspecified_in_source; must be resolved as nominal or constant-price euros",
+  "reference_gdp": {
+    "year": 2025,
+    "value_million_eur": 1690012,
+    "status": "INE advance estimate",
+    "source": "https://www.ine.es/dyngs/Prensa/CNA2025.htm"
+  },
+  "axes": [
+    {
+      "id": "water_sun_hydrogen_pumping",
+      "name": "Ciclo Agua–Sol–Hidrógeno–Bombeo",
+      "investment_total_m_eur": 140000,
+      "funding": [
+        {
+          "source": "private_capital",
+          "share_pct": 55
+        },
+        {
+          "source": "eu_funds_unspecified",
+          "share_pct": 25
+        },
+        {
+          "source": "public_budget",
+          "share_pct": 20
+        }
+      ],
+      "return_multiple": {
+        "low": 2.8,
+        "high": 3.5,
+        "label_in_source": "ROI 20 años",
+        "status": "unverified"
+      }
+    },
+    {
+      "id": "agri_food_rural",
+      "name": "Soberanía Agroalimentaria y Rural",
+      "investment_total_m_eur": 75000,
+      "funding": [
+        {
+          "source": "pac_feader",
+          "share_pct": 45
+        },
+        {
+          "source": "public_budget",
+          "share_pct": 30
+        },
+        {
+          "source": "cooperative_capital",
+          "share_pct": 25
+        }
+      ],
+      "return_multiple": {
+        "low": 3,
+        "high": 4,
+        "label_in_source": "ROI 20 años",
+        "status": "unverified"
+      }
+    },
+    {
+      "id": "intermodal_ports",
+      "name": "Logística Intermodal y Puertos",
+      "investment_total_m_eur": 65000,
+      "funding": [
+        {
+          "source": "eu_funds_unspecified",
+          "share_pct": 40
+        },
+        {
+          "source": "public_budget",
+          "share_pct": 35
+        },
+        {
+          "source": "concessional_finance",
+          "share_pct": 25
+        }
+      ],
+      "return_multiple": {
+        "low": 2.5,
+        "high": 3.2,
+        "label_in_source": "ROI 20 años",
+        "status": "unverified"
+      }
+    },
+    {
+      "id": "rd_industry",
+      "name": "I+D+i, IA y Reindustrialización",
+      "investment_total_m_eur": 60000,
+      "funding": [
+        {
+          "source": "private_capital",
+          "share_pct": 40
+        },
+        {
+          "source": "public_budget",
+          "share_pct": 35
+        },
+        {
+          "source": "horizon_europe",
+          "share_pct": 25
+        }
+      ],
+      "return_multiple": {
+        "low": 3.5,
+        "high": 5,
+        "label_in_source": "ROI 20 años",
+        "status": "unverified"
+      }
+    },
+    {
+      "id": "state_governance",
+      "name": "Modernización Estado y Gobernanza",
+      "investment_total_m_eur": 20000,
+      "funding": [
+        {
+          "source": "public_reallocation",
+          "share_pct": 60
+        },
+        {
+          "source": "feder_fse_plus",
+          "share_pct": 40
+        }
+      ],
+      "return_multiple": {
+        "low": 4,
+        "high": null,
+        "label_in_source": ">4,0x",
+        "status": "unverified"
+      }
+    },
+    {
+      "id": "contingency_reserve",
+      "name": "Reserva de Contingencia",
+      "investment_total_m_eur": 20000,
+      "funding": [],
+      "reserve_vehicle": "Fondo de Estabilización Nacional",
+      "funding_status": "source_and_capitalization_unallocated",
+      "return_multiple": null
+    }
+  ],
+  "notes": [
+    "This file transcribes the manuscript's proposed amounts and funding shares; it does not validate feasibility or returns.",
+    "The reserve vehicle is not itself a funding source. Its capitalization and legal design are unresolved.",
+    "Funding categories are kept distinct; EU instruments may be restricted, conditional, and non-substitutable.",
+    "No annual cash-flow profile, inflation basis, discount rate, tax treatment, debt treatment, or project-level CAPEX/OPEX is supplied.",
+    "The manuscript's ROI multiples are not accepted as financial or socioeconomic returns until their numerator, denominator, timing, counterfactual, and discounting are defined."
+  ]
+}

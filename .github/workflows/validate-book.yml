@@ -1,0 +1,64 @@
+name: Build and validate ESPAÑA 2045 editorial edition
+
+on:
+  push:
+    branches:
+      - main
+      - docs/consolidacion-editorial-v3
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  editorial-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile the 30-section manuscript and layout JSON
+        run: python scripts/build_book.py
+      - name: Verify generated outputs are reproducible
+        run: python scripts/build_book.py --check
+      - name: Validate editorial structure and inventories
+        run: python scripts/validate_book.py
+      - name: Validate financial baseline arithmetic
+        run: python scripts/finance_baseline.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Install PDF structural and rendering tools
+        run: sudo apt-get update && sudo apt-get install -y qpdf poppler-utils
+      - name: Preflight existing print PDFs
+        run: bash scripts/preflight_pdfs.sh artifacts/pdf-preflight
+      - name: Check generated changes
+        run: git diff --check
+      - name: Upload generated edition and PDF preflight package
+        uses: actions/upload-artifact@v4
+        with:
+          name: espana-2045-editorial-and-pdf-preflight
+          path: |
+            ESPANA_2045_LIBRO_COMPLETO.md
+            ESPANA_2045_spec_maquetacion.json
+            docs/book/sections_manifest.json
+            docs/book/technical-installations/
+            ESPANA_2045_LIBRO_imprenta.pdf
+            ESPANA_2045_cubierta.pdf
+            artifacts/pdf-preflight/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Commit generated manuscript and layout JSON to this working branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/docs/consolidacion-editorial-v3'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ESPANA_2045_LIBRO_COMPLETO.md ESPANA_2045_spec_maquetacion.json
+          if ! git diff --cached --quiet; then
+            git commit -m "build(editorial): refresh consolidated manuscript and layout JSON"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

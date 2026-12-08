@@ -227,7 +227,7 @@ innovación asociada y estado de madurez.
 | 33 | Bombeo inteligente | Energética/agua | Comercial/Piloto | Zonas con desnivel, rías |
 | 36 | Microgeneración descentralizada | Energética | Comercial/Piloto | Rural, municipios pequeños |
 
-**Total:** 19 tipos de plantas generadoras e instalaciones.
+**Total:** 18 tipos de plantas generadoras e instalaciones enumeradas. La numeración conserva identificadores heredados no consecutivos; cualquier instalación adicional deberá incorporarse tras localizar su fuente y ficha original.
 
 ---
 

@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "status": "inventory-baseline",
+  "count": 18,
+  "numbering_policy": "Preserve legacy identifiers; gaps are intentional until source reconciliation is complete.",
+  "items": [
+    {
+      "id": "01",
+      "name": "Planta Electrolizadora de H₂ Verde",
+      "category": "hydrogen",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "02",
+      "name": "Planta de Potabilización y Desalinización (OI + UV + ERD)",
+      "category": "water",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "03",
+      "name": "Planta de Biomasa y Astillas (Agroforestería)",
+      "category": "bioeconomy",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "04",
+      "name": "Granja de Acuicultura y Criadero",
+      "category": "food",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "05",
+      "name": "Astillero de Plataformas Flotantes y Base Offshore",
+      "category": "industrial",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "06",
+      "name": "Centro de Control de Microred + Banco de Baterías",
+      "category": "electricity",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "08",
+      "name": "Planta de Nueva Industria (Acero Verde, Amoníaco, Bioplásticos, Sales/Cal)",
+      "category": "industrial",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "10",
+      "name": "Pozo Vertical / Mina Reutilizada (Minería Vertical)",
+      "category": "materials",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "12",
+      "name": "Biorrefinería de Algas y Captura de CO₂",
+      "category": "bioeconomy",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "17",
+      "name": "Estación de Repostaje H₂ y Puerto H₂",
+      "category": "hydrogen",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "23",
+      "name": "Planta PRO (Energía Azul) en Ría + Extracción de Minerales",
+      "category": "water-energy",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "24",
+      "name": "FPV (Solar Flotante), Agrivoltaica y WEC (Oleaje) + Desalinización",
+      "category": "renewables-water",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "26",
+      "name": "Gasificador + CHP + Captura de CO₂ + Red de Calor",
+      "category": "waste-energy",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "28",
+      "name": "Potenciación Eléctrica y Estabilización de Red",
+      "category": "grid",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "29",
+      "name": "H₂ Constante (Colchón de Almacenamiento Corto Plazo)",
+      "category": "hydrogen-storage",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "31",
+      "name": "Baterías de Nueva Generación (Hierro-Aire, Flujo, Gravedad, Aire Comprimido)",
+      "category": "storage",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "33",
+      "name": "Bombeo Inteligente e Hidráulica de Precisión",
+      "category": "water-energy",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    },
+    {
+      "id": "36",
+      "name": "Microgeneración Descentralizada",
+      "category": "distributed-energy",
+      "maturity": "requires-source-validation",
+      "evidence_status": "not-audited"
+    }
+  ]
+}
