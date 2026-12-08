@@ -127,3 +127,11 @@ Un componente comercial no convierte automáticamente en comercial una instalaci
 - **Reutilización:** RD 1085/2024 exige autorización y Plan de Gestión del Riesgo del Agua Regenerada con responsabilidades, calidad y evaluación sanitaria. Fuente: https://www.boe.es/eli/es/rd/2024/10/22/1085
 - **Ayudas públicas:** inversión, garantías y off-take requieren screening de ayudas de Estado conforme a arts. 107–108 TFUE; no toda intervención pública es automáticamente ayuda. Fuente: https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_107/oj/eng ; https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_108/oj/eng
 - Ver documento: `technical/reviews/LEGAL_REGULATORY_REVIEW_INITIAL.md`.
+
+
+## J. Revisión territorial inicial
+
+- No se asignan todavía emplazamientos a las 18 instalaciones: faltan coordenadas, parcela, capacidad, demanda, agua, conexión, permisos y restricciones.
+- Se han identificado fuentes oficiales para cribado: Red Natura 2000, planes hidrológicos 2022–2027, cartografía de demarcaciones, capacidad de acceso de generación y demanda de REE, escenarios PNACC de AEMET y estadísticas de Puertos del Estado.
+- La capacidad de acceso publicada por REE es informativa y prevalece el estudio específico de cada solicitud; no se debe inferir acceso garantizado desde el mapa.
+- Ver documento: `technical/reviews/TERRITORIAL_FEASIBILITY_REVIEW_INITIAL.md`.
