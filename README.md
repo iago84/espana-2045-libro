@@ -16,7 +16,6 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Arquitectura modular actual](modulos/00_INDICE_Y_ARQUITECTURA.md)
 - [Manifiesto de contenido y correspondencias](docs/architecture/CONTENT_MANIFEST.md)
 - [Roadmap editorial integral](docs/ROADMAP_EDITORIAL.md)
-- [Catálogo de instalaciones](CATALOGO_PANTAS_GENERADORAS.md)
 - [Especificación de maquetación](ESPANA_2045_spec_maquetacion.json)
 - [Registro de afirmaciones](technical/reviews/CLAIMS_REGISTER.md)
 - [Primera auditoría factual y de balances](docs/audit/INITIAL_FACT_CHECK_2026-12.md)
@@ -31,6 +30,10 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 Los **11 módulos heredados** siguen conservados como fuentes de trabajo. La nueva arquitectura editorial adopta **6 partes y 30 secciones**, cuya lista maestra es `docs/book/sections_manifest.json`. El manuscrito completo y la especificación JSON se compilan desde esos 30 archivos mediante `scripts/build_book.py`; se mantienen los metadatos editoriales y el formato de maquetación.
 
 El catálogo conserva **18 identificadores de instalaciones no consecutivos**. Las 18 fichas individuales clasifican función, entradas/salidas, madurez, KPI, riesgos y puertas de inversión; no representan proyectos ejecutivos.
+
+## Fuentes heredadas archivadas
+- [Catálogo maestro heredado de instalaciones](docs/archive/legacy/CATALOGO_PANTAS_GENERADORAS.md) — referencia histórica; no es la fuente técnica vigente.
+- [Prompt heredado para expansión del catálogo](docs/archive/legacy/PROMPT_GPT_PLANTAS_GENERADORAS.md) — obsoleto; describe una arquitectura anterior de 5 partes y 11 módulos.
 
 ## Estado de consolidación
 Consulta [docs/audit/BASELINE.md](docs/audit/BASELINE.md), el [registro de afirmaciones](technical/reviews/CLAIMS_REGISTER.md) y la [primera auditoría factual](docs/audit/INITIAL_FACT_CHECK_2026-12.md). La verificación científica, económica, territorial y jurídica sigue en curso.
