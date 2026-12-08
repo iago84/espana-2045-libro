@@ -9,216 +9,276 @@
       "id": "I",
       "title": "PARTE I — EL TABLERO DEL PODER Y LA GOBERNANZA",
       "sections": [
-        [
-          "1.1",
-          "Diagnóstico estructural de España hacia 2045",
-          "docs/book/partes/parte-01/01-01-diagnostico.md",
-          "Módulo 1.1; claims del registro; datos INE, BdE, Eurostat y MITECO."
-        ],
-        [
-          "1.2",
-          "Los tres vectores de poder y su coalición funcional",
-          "docs/book/partes/parte-01/01-02-arquitectura-de-poder.md",
-          "Módulo 1.2; revisión jurídico-institucional."
-        ],
-        [
-          "1.3",
-          "Blindaje institucional y Fundación Nacional",
-          "docs/book/partes/parte-01/01-03-instituciones-y-fondo.md",
-          "Módulo 1.3, apartados 1, 2 y 4; revisión jurídica."
-        ],
-        [
-          "1.4",
-          "Fondo de Bienes Productivos de la Nación",
-          "docs/book/partes/parte-01/01-04-fondo-bienes-productivos.md",
-          "Módulo 1.3, apartado 3; revisión jurídica y fiscal."
-        ]
+        {
+          "id": "1.1",
+          "title": "Diagnóstico estructural de España hacia 2045",
+          "path": "docs/book/partes/parte-01/01-01-diagnostico.md",
+          "source": "Módulo 1.1; claims del registro; datos INE, BdE, Eurostat y MITECO.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "1.2",
+          "title": "Los tres vectores de poder y su coalición funcional",
+          "path": "docs/book/partes/parte-01/01-02-arquitectura-de-poder.md",
+          "source": "Módulo 1.2; revisión jurídico-institucional.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "1.3",
+          "title": "Blindaje institucional y Fundación Nacional",
+          "path": "docs/book/partes/parte-01/01-03-instituciones-y-fondo.md",
+          "source": "Módulo 1.3, apartados 1, 2 y 4; revisión jurídica.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "1.4",
+          "title": "Fondo de Bienes Productivos de la Nación",
+          "path": "docs/book/partes/parte-01/01-04-fondo-bienes-productivos.md",
+          "source": "Módulo 1.3, apartado 3; revisión jurídica y fiscal.",
+          "status": "draft",
+          "review_status": "pending"
+        }
       ]
     },
     {
       "id": "II",
       "title": "PARTE II — CICLO FÍSICO: SOL, AGUA, AIRE, HIDRÓGENO Y REÚSO",
       "sections": [
-        [
-          "2.1",
-          "Termodinámica y equilibrio energético del ciclo físico",
-          "docs/book/partes/parte-02/02-01-ciclo-fisico-y-balances.md",
-          "Módulo 2.1; revisión de balances físicos."
-        ],
-        [
-          "2.2",
-          "Catálogo de instalaciones y criterios de madurez",
-          "docs/book/partes/parte-02/02-02-limites-eficiencia-y-territorio.md",
-          "Catálogo maestro y 18 fichas técnicas."
-        ],
-        [
-          "2.3",
-          "Selección territorial y emplazamiento de instalaciones",
-          "docs/book/partes/parte-02/02-03-seleccion-territorial.md",
-          "REE, MITECO, AEMET y cartografía oficial."
-        ],
-        [
-          "2.4",
-          "Innovación tecnológica y madurez de instalaciones",
-          "docs/book/partes/parte-02/02-04-innovacion-y-madurez.md",
-          "Catálogo técnico, TRL y evidencia de demostración."
-        ],
-        [
-          "2.5",
-          "Hidrógeno renovable y derivados: producción, uso y logística",
-          "docs/book/partes/parte-02/02-05-hidrogeno-y-derivados.md",
-          "MITECO, IEA, CNMC y fichas 01, 17 y 29."
-        ],
-        [
-          "2.6",
-          "Desalinización, potabilización y reutilización del agua",
-          "docs/book/partes/parte-02/02-06-agua-desalinizacion-reutilizacion.md",
-          "MITECO, Reglamento (UE) 2020/741 y RD 1085/2024."
-        ],
-        [
-          "2.7",
-          "Bombeo hidroeléctrico y almacenamiento hidráulico",
-          "docs/book/partes/parte-02/02-07-bombeo-hidraulico.md",
-          "IEA Spain 2026, PNIEC y balances físicos."
-        ],
-        [
-          "2.8",
-          "Baterías y almacenamiento multicapa",
-          "docs/book/partes/parte-02/02-08-baterias-y-almacenamiento.md",
-          "IEA, MITECO, DOE y revisión de madurez."
-        ],
-        [
-          "2.9",
-          "Equilibrio energético, integración y circularidad",
-          "docs/book/partes/parte-02/02-09-equilibrio-y-circularidad.md",
-          "Balances de masa y energía, operación horaria."
-        ]
+        {
+          "id": "2.1",
+          "title": "Termodinámica y equilibrio energético del ciclo físico",
+          "path": "docs/book/partes/parte-02/02-01-ciclo-fisico-y-balances.md",
+          "source": "Módulo 2.1; revisión de balances físicos.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.2",
+          "title": "Catálogo de instalaciones y criterios de madurez",
+          "path": "docs/book/partes/parte-02/02-02-limites-eficiencia-y-territorio.md",
+          "source": "Catálogo maestro y 18 fichas técnicas.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.3",
+          "title": "Selección territorial y emplazamiento de instalaciones",
+          "path": "docs/book/partes/parte-02/02-03-seleccion-territorial.md",
+          "source": "REE, MITECO, AEMET y cartografía oficial.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.4",
+          "title": "Innovación tecnológica y madurez de instalaciones",
+          "path": "docs/book/partes/parte-02/02-04-innovacion-y-madurez.md",
+          "source": "Catálogo técnico, TRL y evidencia de demostración.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.5",
+          "title": "Hidrógeno renovable y derivados: producción, uso y logística",
+          "path": "docs/book/partes/parte-02/02-05-hidrogeno-y-derivados.md",
+          "source": "MITECO, IEA, CNMC y fichas 01, 17 y 29.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.6",
+          "title": "Desalinización, potabilización y reutilización del agua",
+          "path": "docs/book/partes/parte-02/02-06-agua-desalinizacion-reutilizacion.md",
+          "source": "MITECO, Reglamento (UE) 2020/741 y RD 1085/2024.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.7",
+          "title": "Bombeo hidroeléctrico y almacenamiento hidráulico",
+          "path": "docs/book/partes/parte-02/02-07-bombeo-hidraulico.md",
+          "source": "IEA Spain 2026, PNIEC y balances físicos.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.8",
+          "title": "Baterías y almacenamiento multicapa",
+          "path": "docs/book/partes/parte-02/02-08-baterias-y-almacenamiento.md",
+          "source": "IEA, MITECO, DOE y revisión de madurez.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "2.9",
+          "title": "Equilibrio energético, integración y circularidad",
+          "path": "docs/book/partes/parte-02/02-09-equilibrio-y-circularidad.md",
+          "source": "Balances de masa y energía, operación horaria.",
+          "status": "draft",
+          "review_status": "pending"
+        }
       ]
     },
     {
       "id": "III",
       "title": "PARTE III — SOBERANÍA ALIMENTARIA, TERRITORIAL Y LOGÍSTICA",
       "sections": [
-        [
-          "3.1",
-          "Soberanía agroalimentaria y relevo generacional",
-          "docs/book/partes/parte-03/03-01-soberania-agroalimentaria.md",
-          "Módulo 3.1; MAPA, PAC y revisión territorial."
-        ],
-        [
-          "3.2",
-          "Pesca, acuicultura y economía azul",
-          "docs/book/partes/parte-03/03-02-pesca-acuicultura-economia-azul.md",
-          "MAPA Informe Anual de Indicadores 2025 y Comisión Europea."
-        ],
-        [
-          "3.3",
-          "Logística intermodal, puertos y Banco Nacional de Despensa",
-          "docs/book/partes/parte-03/03-03-logistica-y-despensa.md",
-          "Módulo 3.2, OTLE, Eurostat y revisión de ayudas/competencia."
-        ]
+        {
+          "id": "3.1",
+          "title": "Soberanía agroalimentaria y relevo generacional",
+          "path": "docs/book/partes/parte-03/03-01-soberania-agroalimentaria.md",
+          "source": "Módulo 3.1; MAPA, PAC y revisión territorial.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "3.2",
+          "title": "Pesca, acuicultura y economía azul",
+          "path": "docs/book/partes/parte-03/03-02-pesca-acuicultura-economia-azul.md",
+          "source": "MAPA Informe Anual de Indicadores 2025 y Comisión Europea.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "3.3",
+          "title": "Logística intermodal, puertos y Banco Nacional de Despensa",
+          "path": "docs/book/partes/parte-03/03-03-logistica-y-despensa.md",
+          "source": "Módulo 3.2, OTLE, Eurostat y revisión de ayudas/competencia.",
+          "status": "draft",
+          "review_status": "pending"
+        }
       ]
     },
     {
       "id": "IV",
       "title": "PARTE IV — MACROECONOMÍA, HACIENDA Y FINANCIACIÓN DE LA TRANSICIÓN",
       "sections": [
-        [
-          "4.1",
-          "Auditoría de gasto base cero y saneamiento institucional",
-          "docs/book/partes/parte-04/04-01-hacienda-y-financiacion.md",
-          "Módulo 4.1; auditoría presupuestaria y sector público."
-        ],
-        [
-          "4.2",
-          "Fondos europeos, coinversión y capital paciente",
-          "docs/book/partes/parte-04/04-02-fondos-europeos-coinversion.md",
-          "FEDER, MRR, FEADER, FEMPA, CEF, InvestEU, BEI e IDAE."
-        ],
-        [
-          "4.3",
-          "Modelo financiero a veinte años (2026–2045)",
-          "docs/book/partes/parte-04/04-03-modelo-financiero.md",
-          "Módulo 4.2; modelo de inversión y análisis de escenarios."
-        ],
-        [
-          "4.4",
-          "Cuadro de Mando Nacional: objetivos SMART",
-          "docs/book/partes/parte-04/04-04-cuadro-mando-smart.md",
-          "KPI, líneas base y metas 2030, 2035 y 2045."
-        ]
+        {
+          "id": "4.1",
+          "title": "Auditoría de gasto base cero y saneamiento institucional",
+          "path": "docs/book/partes/parte-04/04-01-hacienda-y-financiacion.md",
+          "source": "Módulo 4.1; auditoría presupuestaria y sector público.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "4.2",
+          "title": "Fondos europeos, coinversión y capital paciente",
+          "path": "docs/book/partes/parte-04/04-02-fondos-europeos-coinversion.md",
+          "source": "FEDER, MRR, FEADER, FEMPA, CEF, InvestEU, BEI e IDAE.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "4.3",
+          "title": "Modelo financiero a veinte años (2026–2045)",
+          "path": "docs/book/partes/parte-04/04-03-modelo-financiero.md",
+          "source": "Módulo 4.2; modelo de inversión y análisis de escenarios.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "4.4",
+          "title": "Cuadro de Mando Nacional: objetivos SMART",
+          "path": "docs/book/partes/parte-04/04-04-cuadro-mando-smart.md",
+          "source": "KPI, líneas base y metas 2030, 2035 y 2045.",
+          "status": "draft",
+          "review_status": "pending"
+        }
       ]
     },
     {
       "id": "V",
       "title": "PARTE V — HOJA DE RUTA, RIESGOS Y MANIFIESTO FINAL",
       "sections": [
-        [
-          "5.1",
-          "Hoja de ruta por fases (2027–2045)",
-          "docs/book/partes/parte-05/05-01-hoja-de-ruta-y-manifiesto.md",
-          "Módulo 5.2; cronograma con puertas de decisión."
-        ],
-        [
-          "5.2",
-          "Matriz de riesgos estructurales y contingencias",
-          "docs/book/partes/parte-05/05-02-riesgos-y-contingencias.md",
-          "Módulo 5.1; registro de riesgos y umbrales."
-        ],
-        [
-          "5.3",
-          "Gobernanza ante crisis y reglas de continuidad",
-          "docs/book/partes/parte-05/05-03-gobernanza-crisis.md",
-          "Módulos 1.2, 1.3 y 5.1; Ley 17/2015 y normativa sectorial."
-        ],
-        [
-          "5.4",
-          "Manifiesto final: la técnica al servicio de la vida material",
-          "docs/book/partes/parte-05/05-04-manifiesto-final.md",
-          "Manifiesto separado del cronograma."
-        ]
+        {
+          "id": "5.1",
+          "title": "Hoja de ruta por fases (2027–2045)",
+          "path": "docs/book/partes/parte-05/05-01-hoja-de-ruta-y-manifiesto.md",
+          "source": "Módulo 5.2; cronograma con puertas de decisión.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "5.2",
+          "title": "Matriz de riesgos estructurales y contingencias",
+          "path": "docs/book/partes/parte-05/05-02-riesgos-y-contingencias.md",
+          "source": "Módulo 5.1; registro de riesgos y umbrales.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "5.3",
+          "title": "Gobernanza ante crisis y reglas de continuidad",
+          "path": "docs/book/partes/parte-05/05-03-gobernanza-crisis.md",
+          "source": "Módulos 1.2, 1.3 y 5.1; Ley 17/2015 y normativa sectorial.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "5.4",
+          "title": "Manifiesto final: la técnica al servicio de la vida material",
+          "path": "docs/book/partes/parte-05/05-04-manifiesto-final.md",
+          "source": "Manifiesto separado del cronograma.",
+          "status": "draft",
+          "review_status": "pending"
+        }
       ]
     },
     {
       "id": "VI",
       "title": "PARTE VI — ANEXOS Y FUENTES",
       "sections": [
-        [
-          "A",
-          "Fuentes oficiales de referencia",
-          "docs/book/anexos/A-fuentes-oficiales.md",
-          "Fuentes primarias y fuentes oficiales de consulta."
-        ],
-        [
-          "B",
-          "Glosario técnico, económico e institucional",
-          "docs/book/anexos/B-glosario.md",
-          "Definiciones y convención de unidades."
-        ],
-        [
-          "C",
-          "Metodología de cálculo de balances energéticos y materiales",
-          "docs/book/anexos/C-metodologia-balances.md",
-          "Ecuaciones de bombeo, desalación, electrólisis y balances."
-        ],
-        [
-          "D",
-          "Checklist de implementación por actor",
-          "docs/book/anexos/D-checklist-actores.md",
-          "Administraciones, operadores, sector privado, cooperativas y auditores."
-        ],
-        [
-          "E",
-          "Marco legal y regulatorio de referencia",
-          "docs/book/anexos/E-marco-legal.md",
-          "Legislación estatal y europea; revisión de vigencia pendiente."
-        ],
-        [
-          "F",
-          "Preguntas frecuentes",
-          "docs/book/anexos/F-preguntas-frecuentes.md",
-          "Preguntas clave de interpretación y límites del proyecto."
-        ]
+        {
+          "id": "A",
+          "title": "Fuentes oficiales de referencia",
+          "path": "docs/book/anexos/A-fuentes-oficiales.md",
+          "source": "Fuentes primarias y fuentes oficiales de consulta.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "B",
+          "title": "Glosario técnico, económico e institucional",
+          "path": "docs/book/anexos/B-glosario.md",
+          "source": "Definiciones y convención de unidades.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "C",
+          "title": "Metodología de cálculo de balances energéticos y materiales",
+          "path": "docs/book/anexos/C-metodologia-balances.md",
+          "source": "Ecuaciones de bombeo, desalación, electrólisis y balances.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "D",
+          "title": "Checklist de implementación por actor",
+          "path": "docs/book/anexos/D-checklist-actores.md",
+          "source": "Administraciones, operadores, sector privado, cooperativas y auditores.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "E",
+          "title": "Marco legal y regulatorio de referencia",
+          "path": "docs/book/anexos/E-marco-legal.md",
+          "source": "Legislación estatal y europea; revisión de vigencia pendiente.",
+          "status": "draft",
+          "review_status": "pending"
+        },
+        {
+          "id": "F",
+          "title": "Preguntas frecuentes",
+          "path": "docs/book/anexos/F-preguntas-frecuentes.md",
+          "source": "Preguntas clave de interpretación y límites del proyecto.",
+          "status": "draft",
+          "review_status": "pending"
+        }
       ]
     }
   ]
