@@ -5,7 +5,7 @@
 
 
 ### 1. El principio de rigor financiero: Transformar sin quiebra ni inflación
-Una de las preguntas centrales de este libro es cómo financiar una transformación infraestructural e industrial de gran calado cuando la deuda pública española supera el 100% del PIB. La respuesta descarta tanto el recortismo que destruye servicios esenciales como la emisión monetaria descontrolada que provoca inflación. El modelo se apoya en **cuatro fuentes de financiación real**.
+Una de las preguntas centrales de este libro es cómo financiar una transformación infraestructural e industrial de gran calado cuando la deuda pública española supera el 100% del PIB. El planteamiento busca evitar tanto recortes indiscriminados de servicios esenciales como una financiación inflacionaria. La consecución de ese objetivo dependerá de la senda fiscal, monetaria, de precios, de deuda y de ejecución; no se presume garantizada. El modelo se apoya en **cuatro fuentes de financiación real**.
 
 ---
 
@@ -27,5 +27,5 @@ Una de las preguntas centrales de este libro es cómo financiar una transformaci
   * El capital privado aporta liquidez, velocidad de construcción y eficiencia operativa bajo contratos regulados con rentabilidad acotada y cláusulas de reversión o participación pública en dividendos.
 
 #### Palanca 4: Dividendos de los Bienes Productivos de la Nación
-* A partir del año 7–10 del despliegue, las infraestructuras energéticas, hídricas y logísticas amortizadas comienzan a generar flujos de caja netos positivos que retroalimentan el presupuesto público y aceleran la reducción de deuda.
+* A partir del año 7–10, algunos activos podrían generar flujos netos positivos si se cumplen los supuestos de demanda, costes, regulación, financiación y operación; el calendario de amortización y dividendos debe demostrarse por proyecto que retroalimentan el presupuesto público y aceleran la reducción de deuda.
 
