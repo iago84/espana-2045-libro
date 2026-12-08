@@ -13,7 +13,7 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Especificación de maquetación](ESPANA_2045_spec_maquetacion.json)
 
 ## Estructura vigente del manuscrito
-La arquitectura efectivamente presente en el repositorio contiene **5 partes y 11 módulos**. El mensaje del commit anterior y el prompt de expansión mencionan 6 partes, 30 módulos y 19 instalaciones; esas cifras no coinciden con los archivos versionados y quedan registradas como discrepancias pendientes.
+El índice y los módulos Markdown contienen **5 partes y 11 módulos**. La especificación JSON, en cambio, contiene **6 partes y 30 secciones**, incluida una Parte VI de anexos y fuentes. La discrepancia no es que la especificación 6/30 no exista, sino que no está sincronizada con el manuscrito modular. El catálogo enumera **18 instalaciones**, aunque el prompt y el commit las describen como 19.
 
 El catálogo enumera actualmente **18 instalaciones**, con identificadores heredados no consecutivos. No se inventará una instalación número 19 para completar el recuento.
 
