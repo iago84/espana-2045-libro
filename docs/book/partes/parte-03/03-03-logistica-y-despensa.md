@@ -1,33 +1,59 @@
-<!-- ESPAÑA 2045 | sección 3.3 | fuente original: modulos/07_MODULO_3_2_LOGISTICA_Y_BANCO_DESPENSA.md -->
-<!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
+# Sección 3.3 — Logística intermodal, puertos y Banco Nacional de Despensa
 
-# Sección 3.3
+<!-- Propuesta sujeta a evaluación de competencia, contratación pública, ayudas de Estado, demanda y costes de operación. -->
 
+### 1. La logística como infraestructura de soberanía
 
-### 1. La logística como sistema nervioso de la soberanía
-Controlar la producción energética, hídrica y agroalimentaria es insuficiente si los nodos de transporte, almacenamiento y distribución están fragmentados, dependen del diésel importado o permiten una intermediación especulativa que encarece los bienes básicos para las familias mientras arruina al productor.
+Producir energía, agua y alimentos no garantiza por sí solo su disponibilidad: los productos deben llegar en condiciones adecuadas, con costes competitivos y pérdidas controladas. La logística incluye puertos, ferrocarril, carretera, almacenes, cadena de frío, plataformas digitales y distribución de última milla.
 
----
+La descarbonización debe realizarse por segmentos. Ferrocarril electrificado, transporte marítimo, vehículos eléctricos, combustibles renovables, hidrógeno y mejoras de eficiencia pueden ser soluciones complementarias, pero su idoneidad depende de distancia, carga útil, utilización, infraestructura y coste total.
 
-### 2. Red Nacional de Logística Descarbonizada e Intermodal
+### 2. Intermodalidad y corredores de mercancías
 
-1. **Corredores ferroviarios de mercancías y autopistas ferroviarias:**
-   * Priorización presupuestaria del Corredor Mediterráneo, el Corredor Atlántico y sus conexiones transversales con las plataformas logísticas del interior (Zaragoza, Madrid, Valladolid, Burgos, Mérida, Córdoba).
-   * Objetivo: elevar la cuota del transporte ferroviario de mercancías desde el ~4% actual hasta superar el **18%–20% en 2045**, reduciendo costes logísticos y emisiones.
-2. **Puertos como *Hubs* Energéticos y de Cadena de Frío:**
-   * Electrificación completa de muelles (*cold ironing*) para buques atracados y suministro de hidrógeno verde, amoníaco y biocombustibles avanzados.
-   * Modernización de plataformas frigoríficas inteligentes en los principales nodos portuarios y agroindustriales para exportación de producto transformado de alto valor.
-3. **Logística capilar rural y canales cortos:**
-   * Creación de **Centros Logísticos Comarcales de Proximidad** conectados mediante plataformas digitales abiertas que permiten a agricultores, ganaderos y pescadores vender directamente a comedores públicos (hospitales, colegios, residencias), comercio local y consumidores urbanos, acortando la cadena de valor.
+Las prioridades propuestas son:
 
----
+- completar conexiones y capacidad de los corredores ferroviarios, terminales y apartaderos; resolver discontinuidades de ancho, señalización, interoperabilidad y accesos portuarios;
+- impulsar autopistas ferroviarias y servicios regulares cuando exista demanda agrupada, terminales disponibles y retorno logístico;
+- coordinar puertos, plataformas interiores y polígonos industriales con sistemas de reserva, trazabilidad y datos interoperables;
+- electrificar operaciones portuarias y equipos de terminal cuando el análisis de potencia, red y perfil de escala lo permita;
+- reducir viajes en vacío, esperas, mermas y kilómetros de distribución mediante planificación de carga y cooperación entre operadores.
 
-### 3. El Banco Nacional de Despensa y la Garantía Básica
-Inspirado en el *Banco de Despensa Gallego* y la *Tarjeta Social Alimentaria* de *Galicia 2045*, se establece un mecanismo estructural que une **estabilización de mercados agrarios** y **protección social**:
+Los objetivos de cuota modal deberán fijar año base, definición de mercancías, denominador y fuente estadística. No se compararán porcentajes de toneladas con porcentajes de toneladas-kilómetro ni cifras de distintos años como si fueran una serie homogénea.
 
-* **Cómo funciona:**
-  1. Cuando existen excedentes estacionales de producción agroalimentaria o pesquera de calidad que amenazan con hundir los precios en origen por debajo de costes, el **Banco Nacional de Despensa** adquiere esos excedentes a precios justos preestablecidos.
-  2. Los productos se procesan o conservan en plantas cooperativas de transformación próxima (congelado, conserva, deshidratado, lácteos) evitando el desperdicio alimentario.
-  3. La distribución hacia familias vulnerables se realiza de forma digna y sin estigmas mediante una **Tarjeta Básica Alimentaria y Energética**, canjeable en redes de comercio de proximidad y mercados municipales por alimentos frescos y transformados nacionales.
-* **Doble impacto:** Se elimina la pobreza alimentaria severa en España y, al mismo tiempo, se crea un suelo de demanda estable que protege la renta de los productores primarios.
+### 3. Centros comarcales y cadena de frío
 
+Se propone evaluar centros logísticos comarcales compartidos para consolidar producción agrícola, ganadera, pesquera y acuícola. Sus servicios podrían incluir clasificación, trazabilidad, calibrado, etiquetado, frío, congelación, transformación ligera y expedición.
+
+La localización dependerá de producción y demanda agregadas, distancia a mercados, conexión viaria y ferroviaria, disponibilidad eléctrica, agua, gestión de residuos y costes de operación. La infraestructura solo se construirá cuando un estudio de demanda y un operador viable acrediten uso suficiente; no se crearán instalaciones sin modelo operativo.
+
+Los canales cortos de comercialización y la compra pública alimentaria pueden mejorar el acceso de pequeños productores a mercados, respetando libre concurrencia, criterios de calidad, origen cuando sea legalmente admisible y reglas de contratación pública.
+
+### 4. Banco Nacional de Despensa: propuesta de estabilización y protección social
+
+Se propone estudiar un mecanismo que coordine instrumentos existentes de gestión de excedentes, almacenamiento, transformación, compra pública y protección social. No se presume la creación de un nuevo organismo ni una capacidad ilimitada de compra.
+
+El mecanismo tendría dos objetivos distintos:
+
+1. **Estabilización y prevención del desperdicio:** facilitar almacenamiento o transformación de excedentes comercializables cuando exista una justificación económica y de mercado, con reglas transparentes de activación, calidad, trazabilidad, rotación y salida.
+2. **Acceso alimentario digno:** apoyar a hogares elegibles a través de instrumentos sociales administrados por las autoridades competentes, con criterios claros, protección de datos, libertad de elección y coordinación con servicios sociales.
+
+La compra pública o intervención de mercado debe diseñarse para evitar distorsiones, sobrecompensación, desplazamiento de operadores y destrucción de incentivos. Los precios de referencia no pueden convertirse en garantías generales de rentabilidad. La ayuda alimentaria no puede presentarse como una eliminación automática de la pobreza: necesita financiación recurrente, focalización adecuada, evaluación y coordinación con ingresos, vivienda y servicios sociales.
+
+### 5. Modelo financiero y de operación
+
+Cada centro, almacén o mecanismo de reserva tendrá una cuenta de explotación diferenciada: inversión inicial, mantenimiento, personal, energía, frío, seguros, merma, rotación, transporte, costes de financiación e ingresos o contraprestaciones. Se compararán alternativas de mercado, cooperativas, concesión, gestión pública directa y contratación de servicios.
+
+Los contratos deberán fijar niveles de servicio, trazabilidad, auditoría de inventario, reglas de caducidad, seguros, penalizaciones y plan de continuidad. La contratación, las ayudas y las compras estarán sujetas a revisión jurídica previa.
+
+### 6. Indicadores
+
+- coste logístico por tonelada y por tonelada-kilómetro, según segmento;
+- cuota ferroviaria con definición y año base;
+- tiempos de tránsito, fiabilidad y utilización de terminales;
+- consumo energético y emisiones por unidad transportada;
+- porcentaje de producto perdido o descartado y causas;
+- volumen de excedentes almacenados, rotados y finalmente distribuidos;
+- coste neto por kilogramo útil y coste administrativo por beneficiario;
+- participación de productores pequeños y valor añadido retenido en origen.
+
+La logística soberana no es autarquía ni sustitución indiscriminada del mercado. Es resiliencia, competencia, eficiencia y acceso efectivo a los bienes esenciales.
