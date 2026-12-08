@@ -1,8 +1,9 @@
 # Roadmap editorial integral — ESPAÑA 2045
 
-**Estado:** plan maestro de trabajo; no equivale a aprobación científica ni a cierre editorial.  
-**Rama de trabajo:** `docs/consolidacion-editorial-v3`  
-**PR de seguimiento:** #1 (borrador; no fusionada).  
+**Estado:** consolidación editorial integrada en `main`; validación científica, técnica, financiera, territorial y jurídica en curso.  
+**Rama de trabajo actual:** `research/espana-2045-validation-v1`.  
+**Integración:** PR #1 fusionada el 8-12-2026; commit base `05189b1c34f49568c18fea35ca00a6ed61ec3bd3`.  
+**Plan operativo de esta fase:** [docs/research/VALIDATION_PLAN.md](research/VALIDATION_PLAN.md).  
 **Objetivo:** producir una edición española rigurosa, trazable y publicable, y una edición inglesa equivalente.
 
 ## Principios de trabajo
@@ -34,7 +35,7 @@
 | 12. Prepublicación | Pruebas impresas/digitales, corrección ortotipográfica, revisión de créditos y derechos | Informe de preflight, galeradas corregidas y checklist legal | Cero errores críticos; ISBN y créditos confirmados por la persona titular |
 | 13. Publicación y mantenimiento | Etiquetar edición, archivar fuentes, publicar cambios y erratas | Paquete final, changelog, versión y política de actualización | Artefactos reproducibles y versión identificable; cambios posteriores pasan por revisión |
 
-## Orden de ejecución inmediato
+## Estado tras la consolidación en main\n\nLa arquitectura de seis partes y treinta secciones, las fichas conceptuales, los anexos, los generadores y los controles estructurales están integrados. Esto no cierra las fases de evidencia, ingeniería, modelo financiero, territorio, revisión jurídica, revisión externa ni producción de imprenta. El trabajo operativo vigente se controla en `docs/research/VALIDATION_PLAN.md`.\n\n## Orden de ejecución inmediato
 
 ### Bloque A — Estructura (primero)
 - Adoptar `docs/architecture/CONTENT_MANIFEST.md` como mapa de correspondencias provisional.

@@ -14,8 +14,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PLANT_INDEX = ROOT / "technical/plants/catalog-index.json"
-CATALOG = ROOT / "CATALOGO_PANTAS_GENERADORAS.md"
-PROMPT = ROOT / "PROMPT_GPT_PLANTAS_GENERADORAS.md"
+CATALOG = ROOT / "docs/archive/legacy/CATALOGO_PANTAS_GENERADORAS.md"
+PROMPT = ROOT / "docs/archive/legacy/PROMPT_GPT_PLANTAS_GENERADORAS.md"
 ARCH = ROOT / "modulos/00_INDICE_Y_ARQUITECTURA.md"
 BOOK = ROOT / "ESPANA_2045_LIBRO_COMPLETO.md"
 SPEC = ROOT / "ESPANA_2045_spec_maquetacion.json"
