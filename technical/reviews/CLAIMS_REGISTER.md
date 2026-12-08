@@ -116,3 +116,14 @@ Un componente comercial no convierte automáticamente en comercial una instalaci
 - Los múltiplos de ROI y el multiplicador agregado >3,1x no están demostrados: no se define retorno financiero, retorno fiscal o beneficio-coste socioeconómico ni se aportan flujos de caja, contrafactual o tasa de descuento.
 - El tratamiento de inflación, euros constantes/nominales, perfil anual de desembolsos, CAPEX/OPEX, mantenimiento, reposición y pasivos contingentes está pendiente.
 - Ver documento: `technical/reviews/FINANCIAL_MODEL_AUDIT.md`.
+
+
+## I. Revisión jurídica y regulatoria inicial
+
+- **Silencio administrativo:** la Ley 39/2015, art. 24.1, establece silencio desestimatorio en procedimientos que puedan dañar el medio ambiente o transferir facultades sobre dominio/servicio público. La Ley 21/2013, art. 10, declara expresamente que la falta de pronunciamiento ambiental nunca equivale a evaluación favorable. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565 ; https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913
+- **Fundación pública:** la Ley 50/2002, art. 46, impide que una fundación del sector público estatal ejerza potestades públicas o asuma competencias propias salvo previsión legal expresa. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2002-25180
+- **Expropiación:** la utilidad pública/interés social requiere causa, indemnización y procedimiento legal; no es una autorización automática de ocupación. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 ; https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431
+- **Conferencia Sectorial:** puede adoptar acuerdos vinculantes dentro de sus competencias y condiciones legales; eso no equivale a arbitraje judicial o extrajudicial. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566
+- **Reutilización:** RD 1085/2024 exige autorización y Plan de Gestión del Riesgo del Agua Regenerada con responsabilidades, calidad y evaluación sanitaria. Fuente: https://www.boe.es/eli/es/rd/2024/10/22/1085
+- **Ayudas públicas:** inversión, garantías y off-take requieren screening de ayudas de Estado conforme a arts. 107–108 TFUE; no toda intervención pública es automáticamente ayuda. Fuente: https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_107/oj/eng ; https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_108/oj/eng
+- Ver documento: `technical/reviews/LEGAL_REGULATORY_REVIEW_INITIAL.md`.
