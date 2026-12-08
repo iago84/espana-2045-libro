@@ -138,3 +138,14 @@ Herramientas:
 **Límite de madurez:** el simulador utiliza perfiles sintéticos deterministas salvo que se proporcione CSV horario real. No es pronóstico ni optimización económica. El cálculo hidráulico no resuelve NPSH, transitorios, oleaje o ecología marina. El cálculo estructural solo obtiene masa y presión hidrostática; no dimensiona hormigón, acero ni cimentación. Por tanto, EIR-01 está en etapa de ingeniería conceptual de cribado, no es un FEED contractual o apto para construcción.
 
 **Siguiente puerta:** sustituir perfiles sintéticos por datos meteorológicos y demanda de un emplazamiento candidato; validar curvas de bombas/electrolizador/BESS; completar NPSH y golpe de ariete; encargar geotecnia y anteproyecto estructural; comparar alternativas de captación y salmuera; y obtener revisión independiente.
+
+
+## Consolidación EIR y transferencia a implementación (8-12-2026)
+
+La decisión de programa es desarrollar primero una EIR-I demostradora y comparar tres arquetipos (costero, interior e industrial), no replicar cien plantas idénticas. La memoria completa de decisiones, cálculos, limitaciones y backlog está en [EIR-10](EIR_10_HISTORY_DECISIONS_AND_BACKLOG.md); el programa de demostración y estrategia empresarial en [EIR-11](EIR_11_DEMONSTRATOR_AND_BUSINESS_CASE.md).
+
+La aplicación local-first se especifica en [EIR Simulator Product Spec](EIR_SIMULATOR_PRODUCT_SPEC.md), con esquema en [EIR_SIMULATOR_DATA_SCHEMA](EIR_SIMULATOR_DATA_SCHEMA.md), prompts de implementación en [Prompt Pack](PROMPT_PACK_EIR_TRae_KILOCODE.md) y handoff en [EIR-12](EIR_12_IMPLEMENTATION_HANDOFF.md).
+
+**Prioridad inmediata:** corregir el motor horario existente antes de construir la interfaz. Se ha identificado que el modelo puede contabilizar producción RO durante horas en las que las cargas fijas no reciben toda la energía solicitada. Deben añadirse balances horarios, validación de CSV y tests de conservación. No usar la simulación actual como evidencia de viabilidad.
+
+**CI:** run 48137256982 en HEAD 6d85703a7a27128cf31b3e6a38f454b86f683e00 completado con éxito, incluido preflight PDF. Esto valida workflow y checks automatizados, no la ingeniería física ni la economía de EIR.

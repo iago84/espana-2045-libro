@@ -99,3 +99,15 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
 Los modelos son prototipos transparentes de cribado. El perfil horario sintético no representa el clima de ningún municipio ni sustituye datos meteorológicos, curvas de fabricante, estudios geotécnicos o ingeniería firmada.
+
+
+### EIR — consolidación y simulador (8-12-2026)
+
+- [Memoria consolidada, decisiones y backlog EIR-10](docs/research/EIR_10_HISTORY_DECISIONS_AND_BACKLOG.md)
+- [EIR-I demostradora y estrategia de negocio EIR-11](docs/research/EIR_11_DEMONSTRATOR_AND_BUSINESS_CASE.md)
+- [Especificación del EIR Simulator](docs/research/EIR_SIMULATOR_PRODUCT_SPEC.md)
+- [Esquema de datos del simulador](docs/research/EIR_SIMULATOR_DATA_SCHEMA.md)
+- [Prompt pack para TRAE y KiloCode](docs/research/PROMPT_PACK_EIR_TRae_KILOCODE.md)
+- [Handoff de implementación EIR-12](docs/research/EIR_12_IMPLEMENTATION_HANDOFF.md)
+
+La aplicación está especificada para desarrollo local-first. El motor horario existente requiere correcciones de balance antes de usarse para decisiones. La documentación no equivale a una planta validada ni a una oportunidad de inversión aprobada.
