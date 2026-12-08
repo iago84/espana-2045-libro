@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "currency": "EUR",
+  "price_base": "2026_nominal_screening",
+  "program_envelope_eur": 380000000000,
+  "horizon_years": 20,
+  "annual_arithmetic_average_eur": 19000000000,
+  "warning": "Screening arithmetic only. The EIR package costs are heterogeneous allowances, exclude renewable generation and major grid works, and are not bankable EPC estimates.",
+  "reference_package": {
+    "name": "EIR-I reference package",
+    "units": {
+      "swro_m3_day": 20000,
+      "electrolyser_mw": 100,
+      "bess_mw": 20,
+      "bess_mwh": 80,
+      "h2_buffer_t": 10,
+      "h2_dispatch_t_day": 2,
+      "pumped_storage_water_m3": 50000,
+      "pumped_storage_head_m": 200
+    },
+    "capex_eur": {
+      "swro": {"low": 25000000, "high": 50000000, "status": "conceptual_allowance"},
+      "electrolyser_100mw": {"low": 208000000, "high": 220000000, "status": "external_reference_to_reverify"},
+      "bess_20mw_80mwh": {"low": 12000000, "high": 20000000, "status": "conceptual_allowance"},
+      "h2_buffer_10t": {"low": 6000000, "high": 7000000, "status": "future_cost_reference_not_current_quote"},
+      "h2_compression_dispatch": {"low": 5000000, "high": 15000000, "status": "conceptual_allowance"},
+      "pumped_storage": {"low": 10000000, "high": 30000000, "status": "site_dependent_allowance"}
+    },
+    "total_capex_eur": {"low": 266000000, "high": 342000000},
+    "excluded": ["renewable_generation", "land", "VAT", "financing", "owner_costs", "full_grid_connection", "long_distance_water_pipelines", "contingency", "OPEX"]
+  },
+  "production_assumptions": {
+    "electrolyser_hours_per_year": 6000,
+    "specific_electricity_kwh_per_kg_h2": 52,
+    "swro_availability": 0.95,
+    "swro_specific_energy_kwh_per_m3": {"low": 2.5, "high": 4.0},
+    "electrolysis_process_water_l_per_kg_h2": {"low": 17, "high": 22}
+  },
+  "allocation_scenarios": [
+    {"allocation_percent": 1, "budget_eur": 3800000000, "package_count_low": 11, "package_count_high": 14},
+    {"allocation_percent": 5, "budget_eur": 19000000000, "package_count_low": 55, "package_count_high": 71},
+    {"allocation_percent": 10, "budget_eur": 38000000000, "package_count_low": 111, "package_count_high": 142}
+  ],
+  "calculation_notes": [
+    "package_count_low uses the high package cost and floors the quotient",
+    "package_count_high uses the low package cost and floors the quotient",
+    "theoretical hydrogen production is not an offtake or renewable-energy feasibility forecast",
+    "water output is not assumed to be fully demanded or environmentally permissible"
+  ]
+}
