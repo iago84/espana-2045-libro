@@ -119,3 +119,29 @@ def test_pumped_hydro_power_energy_and_duration_are_separate():
     assert round(energy_mwh, 2) == 27.25
     assert round(hydraulic_power_mw, 3) == 1.962
     assert round(duration_h, 2) == 13.89
+
+
+def test_integrated_water_hydrogen_and_offtake_mismatch_is_explicit():
+    annual_electrolyzer_mwh = 100 * 6_000
+    hydrogen_kg_year = annual_electrolyzer_mwh * 1_000 / 52
+    process_water_m3_year_low = hydrogen_kg_year * 17 / 1_000
+    process_water_m3_year_high = hydrogen_kg_year * 22 / 1_000
+    desalinated_water_m3_year = 20_000 * 365 * 0.95
+    h2_dispatch_t_year = 2 * 330
+    buffer_t = 10
+
+    assert round(hydrogen_kg_year / 1_000) == 11_538
+    assert round(process_water_m3_year_low) == 196_154
+    assert round(process_water_m3_year_high) == 253_846
+    assert round(desalinated_water_m3_year) == 6_935_000
+    assert round(h2_dispatch_t_year / (hydrogen_kg_year / 1_000) * 100, 1) == 5.7
+    assert round(buffer_t / (hydrogen_kg_year / 365 / 1_000) * 24, 1) == 7.6
+
+
+def test_integrated_system_report_declares_hourly_data_limitations():
+    report = ROOT / "docs/research/SYS_01_INTEGRATED_WATER_SOLAR_HYDROGEN_PUMPED_STORAGE.md"
+    content = report.read_text(encoding="utf-8")
+    assert "No se ha simulado un año meteorológico" in content
+    assert "8.760" in content
+    assert "P50/P90" in content
+    assert "no se publican rangos monetarios" in content.lower() or "No se publican rangos monetarios" in content
