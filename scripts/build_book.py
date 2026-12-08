@@ -144,6 +144,7 @@ def build_layout_json(root: Path, manifest: dict[str, Any], template_path: Path)
         new_parts.append({"titulo": part["title"], "poemas": poems})
 
     document["partes"] = new_parts
+    document["subtitulo"] = "Libro Blanco Nacional — edición de trabajo consolidada en seis partes y treinta secciones; contenido sujeto a validación."
     document["estado_editorial"] = "borrador_no_aprobado"
     document["fuente_estructura"] = "docs/book/sections_manifest.json"
     document["numero_secciones"] = sum(len(part["sections"]) for part in manifest["parts"])
