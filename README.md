@@ -4,7 +4,7 @@
 
 Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito aborda gobernanza, energía, agua, soberanía agroalimentaria, logística, financiación y hoja de ruta.
 
-> **Estado editorial:** en consolidación. Los documentos y cifras actuales son material de trabajo; no deben interpretarse como una propuesta oficial ni como datos auditados en su totalidad.
+> **Estado editorial:** consolidación integrada en `main`; validación científica, técnica, financiera, territorial y jurídica en curso. Los documentos y cifras actuales son material de trabajo; no deben interpretarse como una propuesta oficial ni como datos auditados en su totalidad.
 
 ## Documentos principales
 - [Índice editorial canónico de seis partes y treinta secciones](docs/book/INDEX.md)
@@ -15,7 +15,7 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Manuscrito completo](ESPANA_2045_LIBRO_COMPLETO.md)
 - [Arquitectura modular actual](modulos/00_INDICE_Y_ARQUITECTURA.md)
 - [Manifiesto de contenido y correspondencias](docs/architecture/CONTENT_MANIFEST.md)
-- [Roadmap editorial integral](docs/ROADMAP_EDITORIAL.md)
+- [Roadmap editorial integral](docs/ROADMAP_EDITORIAL.md)\n- [Plan operativo de validación integral](docs/research/VALIDATION_PLAN.md)
 - [Especificación de maquetación](ESPANA_2045_spec_maquetacion.json)
 - [Registro de afirmaciones](technical/reviews/CLAIMS_REGISTER.md)
 - [Primera auditoría factual y de balances](docs/audit/INITIAL_FACT_CHECK_2026-12.md)
@@ -35,7 +35,7 @@ El catálogo conserva **18 identificadores de instalaciones no consecutivos**. L
 - [Catálogo maestro heredado de instalaciones](docs/archive/legacy/CATALOGO_PANTAS_GENERADORAS.md) — referencia histórica; no es la fuente técnica vigente.
 - [Prompt heredado para expansión del catálogo](docs/archive/legacy/PROMPT_GPT_PLANTAS_GENERADORAS.md) — obsoleto; describe una arquitectura anterior de 5 partes y 11 módulos.
 
-## Estado de consolidación
+## Estado de consolidación\nLa fase activa se desarrolla en `research/espana-2045-validation-v1`; `main` permanece como línea base estable. El plan de trabajo, entregables y puertas de calidad está en [VALIDATION_PLAN.md](docs/research/VALIDATION_PLAN.md).
 Consulta [docs/audit/BASELINE.md](docs/audit/BASELINE.md), el [registro de afirmaciones](technical/reviews/CLAIMS_REGISTER.md) y la [primera auditoría factual](docs/audit/INITIAL_FACT_CHECK_2026-12.md). La verificación científica, económica, territorial y jurídica sigue en curso.
 
 ## Principios editoriales
