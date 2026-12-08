@@ -7,12 +7,12 @@
 
 | Afirmación actual | Documento | Evidencia necesaria | Fuente primaria prioritaria | Estado |
 |---|---|---|---|---|
-| Población 48,6–49,0 M | Manuscrito, módulo 1.1 | Población residente y fecha exacta | INE, Cifras de Población / Estadística Continua de Población | Pendiente |
-| Deuda pública >101–105% PIB | Manuscrito, módulo 1.1 | PDE, periodo, deuda bruta consolidada y denominador | Banco de España / Eurostat | Pendiente |
+| 49.935.642 habitantes a 1-10-2026 (dato provisional) | Manuscrito, módulo 1.1 | Población residente y fecha exacta; serie provisional | INE, Estadística Continua de Población | Verificada (provisional; corte 1-10-2026) |
+| Deuda PDE: 100,3% del PIB en septiembre de 2026 (avance mensual) | Manuscrito, módulo 1.1 | Deuda bruta consolidada PDE, mes de referencia y PIB nominal estimado | Banco de España / Eurostat | Verificada como avance mensual; sujeta a revisión |
 | Productividad 90–93% Eurozona | Manuscrito, módulo 1.1 | Indicador elegido (por hora/ocupado), PPS, año y área de comparación | Eurostat / INE | Pendiente |
-| I+D 1,45–1,50% PIB | Manuscrito, módulo 1.1 | Gasto interior bruto en I+D / PIB y año | INE / Eurostat | Pendiente |
-| Dependencia energética 67–70% | Manuscrito, módulo 1.1 y 4.2 | Definición Eurostat de dependencia, energía primaria/final y año | Eurostat Energy Balances / MITECO | Pendiente |
-| >70% del territorio en riesgo de desertificación | Manuscrito, módulo 1.1 | Definición cartográfica, escenario y año de referencia | MITECO / Inventario Nacional de Erosión de Suelos / AEMA | Pendiente |
+| Gasto interno en I+D: 1,50% del PIB en 2024 | Manuscrito, módulo 1.1 | Gasto interno en I+D / PIB; año y carácter definitivo | INE / Eurostat | Verificada; dato definitivo 2024 |
+| Dependencia energética: 69% en 2024 | Manuscrito, módulo 1.1 y 4.2 | Dependencia Eurostat: importaciones netas / energía bruta disponible; año 2024 | Eurostat, dataset nrg_ind_id | Verificada para 2024; debe sustituirse la expresión ambigua «energía primaria importada» |
+| 74,05% del territorio en zonas áridas, semiáridas o subhúmedas secas; el 24% de esa extensión presenta riesgo alto o muy alto | Manuscrito, módulo 1.1 | Distinguir aridez climática de riesgo de desertificación; conservar denominadores | MITECO, Estrategia Nacional de Lucha contra la Desertificación | Corregida: no equivale a afirmar que >70% del territorio esté en riesgo alto de desertificación |
 
 ## B. Energía, agua e instalaciones
 
@@ -64,3 +64,27 @@ Cada instalación debe registrar por separado:
 - permisos, aceptación social y viabilidad del emplazamiento.
 
 Un componente comercial no convierte automáticamente en comercial una instalación integrada que combina varias tecnologías.
+
+
+## F. Resultados de primera verificación (corte 2026-12-08)
+
+| Claim / indicador | Resultado | Fuente | Tratamiento editorial |
+|---|---|---|---|
+| Población residente | 49.935.642 a 1-10-2026; dato provisional | INE, ECP 3T 2026: https://ine.es/dyngs/Prensa/ECP3T26.htm | Usar fecha y carácter provisional; no mezclar con Censo anual definitivo |
+| Deuda AAPP según PDE | 100,3% del PIB en septiembre de 2026; avance mensual | Banco de España, 17-11-2026: https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/deuda-aapp-septiembre26.html | Sustituir rango general por dato fechado; explicar que el PIB se estima en meses fuera de cierre trimestral y que la serie puede revisarse |
+| Gasto interno en I+D | 23.931 M€; 1,50% del PIB en 2024; dato definitivo | INE, 20-11-2025: https://www.ine.es/dyngs/Prensa/es/IMASD2024.htm | Verificado para 2024; incluir año y perímetro estadístico |
+| Dependencia energética | 69% en 2024 | Eurostat, dataset nrg_ind_id y Key figures on Europe 2026: https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ind_id ; https://ec.europa.eu/eurostat/documents/15216629/23964567/KS-01-26-035-EN-N.pdf/f922271a-da8c-3d8e-30a0-daa5843b6a75 | Definir como importaciones netas / energía bruta disponible; no llamarla sin más «energía primaria importada» |
+| Aridez y desertificación | 74,05% de España en zonas áridas, semiáridas y subhúmedas secas; el 24% de esa superficie tiene riesgo alto o muy alto | MITECO, diagnóstico ambiental y Estrategia Nacional: https://www.miteco.gob.es/es/biodiversidad/temas/desertificacion-restauracion/lucha-contra-la-desertificacion/lch_espana.html ; https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/desertificacion-restauracion/estrategia_nacional_lucha_desertificacion_web_2022_tcm30-542085.pdf | Corregir la frase «>70% del territorio en riesgo»; aridez no equivale a riesgo alto o muy alto |
+| Balance 100 MWh — bombeo | 50.000 m³ a 200 m contienen 27,25 MWh de energía potencial gravitatoria; al 78% de rendimiento de turbina producen ~21,3 MWh | Cálculo físico: E = ρ·g·h·V; ρ=1.000 kg/m³, g=9,81 m/s², h=200 m, V=50.000 m³ | Corregir 31,2 MWh a ~21,3 MWh si 78% es eficiencia de turbina. Añadir pérdidas de bombeo y auxiliares con frontera de sistema explícita |
+| Balance 100 MWh — hidrógeno | 30 MWh / 52 kWh kg⁻¹ ≈ 577 kg H₂; energía química LHV ≈ 19,2 MWh; O₂ estequiométrico ≈ 4,6 t | Cálculo estequiométrico y PCI/LHV; consumo específico declarado por el manuscrito | El cálculo es aritméticamente consistente bajo esos supuestos; el consumo real y la frontera del sistema siguen pendientes de fuente |
+| Ferrocarril de mercancías | 2024: 21,65 Mt netas y 9.114 millones de t·km según el Observatorio del Ferrocarril | Ministerio de Transportes, OFE 2024: https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/observatorio/ofe_2024.pdf | No validar todavía la cuota del 4%: requiere denominador y definición modal comparables (t·km, tráfico interior/internacional, perímetro estadístico) |
+
+## G. Hallazgos todavía abiertos tras esta primera tanda
+
+- Productividad 90–93% de la Eurozona: no validada; falta fijar indicador (PIB por ocupado o por hora), precios corrientes/volúmenes, PPS, año y comparación Eurozona o UE-27.
+- Agua desalinizada y regenerada >3.500 hm³/año: no validada; separar producción, capacidad instalada, agua reutilizada y usos; evitar sumar flujos solapados.
+- Inversión 380.000 M€: suma aritmética de las seis partidas = 380.000 M€ y media = 19.000 M€/año en 20 años; la cifra económica no está demostrada sin cartera bottom-up, calendario y precios constantes/corrientes.
+- ROI sectoriales y multiplicador agregado: pendientes de modelo reproducible, contrafactual, tasa de descuento y prevención de doble contabilización.
+- Cuota ferroviaria 20%: objetivo sin línea base comparable todavía.
+- Los valores de población, deuda, I+D y dependencia energética no pertenecen al mismo año estadístico; el manuscrito debe declarar un año de referencia por indicador en vez de presentarlos como una sola fotografía homogénea.
+
