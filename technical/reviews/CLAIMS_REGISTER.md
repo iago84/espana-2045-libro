@@ -105,3 +105,14 @@ Un componente comercial no convierte automáticamente en comercial una instalaci
 - **Blending:** no usar 5–20% como regla general; es caso específico. La regulación europea prioriza H₂ puro/red dedicada y trata blending como último recurso. En España hay procedimiento de capacidad de conexión de Enagás bajo Circular CNMC 2/2025. Fuentes: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32024R1789 ; https://www.enagas.es/es/gestion-tecnica-sistema/procesos-sistema-gasista/conexion-hidrogeno/
 - **Bombeo:** el ejemplo 50.000 m³ × 200 m no puede generar 31,2 MWh; con 78% de rendimiento de turbina produce ~21,3 MWh.
 - **Hierro-aire:** existen demostraciones multidiarias de 100 h en desarrollo; no debe asignarse madurez comercial general al conjunto de tecnologías de almacenamiento. Fuente: DOE, https://www.energy.gov/sites/default/files/2024-06/FactSheet_LDESAward_Xcel_6.5.24_v3.pdf
+
+
+## H. Auditoría financiera inicial
+
+- La suma de los seis ejes y la media aritmética (380.000 M€ / 20 = 19.000 M€/año) son correctas.
+- Con el PIB nominal de 2025 del INE (1.690.012 M€, estimación avance), 19.000 M€ equivalen al 1,124% del PIB de referencia. No es una cuota constante del PIB para los 20 años. Fuente: https://www.ine.es/dyngs/Prensa/CNA2025.htm
+- Los cinco primeros ejes asignan 360.000 M€ con porcentajes que suman 100% en cada fila. La reserva de 20.000 M€ no identifica una fuente de capitalización; se registra como no asignada.
+- El cuadro SMART confunde GW de potencia de bombeo/electrólisis con capacidad energética de almacenamiento de H₂. Deben definirse potencia, energía almacenada y energía entregable por separado.
+- Los múltiplos de ROI y el multiplicador agregado >3,1x no están demostrados: no se define retorno financiero, retorno fiscal o beneficio-coste socioeconómico ni se aportan flujos de caja, contrafactual o tasa de descuento.
+- El tratamiento de inflación, euros constantes/nominales, perfil anual de desembolsos, CAPEX/OPEX, mantenimiento, reposición y pasivos contingentes está pendiente.
+- Ver documento: `technical/reviews/FINANCIAL_MODEL_AUDIT.md`.
