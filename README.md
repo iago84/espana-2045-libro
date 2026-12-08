@@ -18,6 +18,7 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Análisis de cobertura y lagunas 5/11 frente a 6/30](docs/audit/STRUCTURE_CONTENT_GAP_ANALYSIS.md)
 - [Revisión técnica inicial del ciclo físico](technical/reviews/ENGINEERING_REVIEW_CYCLE_PHYSICAL.md)
 - [Auditoría financiera inicial](technical/reviews/FINANCIAL_MODEL_AUDIT.md)
+- [Revisión jurídica y regulatoria inicial](technical/reviews/LEGAL_REGULATORY_REVIEW_INITIAL.md)
 - [Modelo financiero base (datos)](technical/finance/baseline.json)
 
 ## Estructura documental
