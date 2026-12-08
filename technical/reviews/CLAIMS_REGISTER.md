@@ -151,3 +151,42 @@ Fuente primaria: Ministerio de Transportes, *Observatorio del Ferrocarril en Esp
 - FIN-01: `docs/research/FIN_01_FINANCIAL_MODEL_RECONCILIATION.md`
 
 Los estados de auditoría son preliminares. No equivalen a revisión externa ni a validación de ingeniería o inversión.
+
+## K. Inventario SCI-01 completo (corte 8-12-2026)
+
+Inventario semántico de claims materiales en las 30 secciones y 18 fichas técnicas del manuscrito ESPAÑA 2045. Los detalles de verificación están en `docs/research/SCI-01-AUDITORIA-DETALLADA-PARTE-I.md` a `PARTE-VI.md` y `SCI-01-AUDITORIA-DETALLADA-FICHAS.md`.
+
+### Resumen por parte
+
+| Parte | Secciones | Claims auditados | Supported | Partly supported | Not verifiable | Critical | High | Medium | Low |
+|-------|-----------|------------------|-----------|------------------|----------------|----------|------|--------|-----|
+| I (1.1–1.4) | 4 | 13 | 9 | 3 | 1 | 0 | 2 | 4 | 7 |
+| II (2.1–2.9) | 9 | 27 | 19 | 7 | 0 | 0 | 0 | 11 | 16 |
+| III (3.1–3.3) | 3 | 9 | 2 | 0 | 7 | 0 | 0 | 7 | 2 |
+| IV (4.1–4.4) | 4 | 18 | 5 | 0 | 13 | 0 | 10 | 3 | 5 |
+| V (5.1–5.4) | 4 | 6 | 5 | 1 | 0 | 0 | 0 | 1 | 5 |
+| VI (A–F) | 6 | 9 | 7 | 1 | 1 | 1 | 0 | 1 | 7 |
+| 18 fichas técnicas | 18 | 18 | 18 | 0 | 0 | 0 | 0 | 0 | 18 |
+| **Total** | **48** | **100** | **65** | **12** | **22** | **1** | **12** | **27** | **48** |
+
+### Claims de severidad High/Critical que requieren atención prioritaria
+
+| Claim ID | Afirmación | Estado | Tratamiento |
+|----------|------------|--------|-------------|
+| SCI-1.1-003 | Deuda 100,3% PIB sept-2026 (avance mensual PDE) | partly supported | Mantener como avance sujeto a revisión |
+| SCI-1.2-002 | Deuda pública elevada limita CAPEX 20 años sin tensionar déficit/prima de riesgo | not verifiable | Etiquetar como opinión sin modelo fiscal |
+| SCI-4.1-001 | Reasignación 3–4% libera 18.000–25.000 M€/año (hipótesis no verificada) | supported (como hipótesis) | No incorporar a financiación base sin cumplir 6 condiciones |
+| SCI-4.3-001 | 380.000 M€ / 19.000 M€/año (aritmética correcta, viabilidad no demostrada) | supported (aritmética) | Hipótesis de envolvente, no presupuesto validado |
+| SCI-4.3-009 | Múltiplo >3,1x y ROI sectoriales como hipótesis originales | supported (como hipótesis) | No presentar como hechos demostrados |
+| SCI-4.4-001 | Dependencia energética ≤15% en 2045 | not verifiable | Hipótesis sin modelo de reducción desde 69% (2024) |
+| SCI-4.4-002 | >25 GW bombeo en 2045 | not verifiable | Hipótesis sin cartera de proyectos |
+| SCI-4.4-003 | 25 GW electrolizadores en 2045 | not verifiable | Hipótesis de escala sin demanda contratada |
+| SCI-4.4-004 | >3.500 hm³/año agua desalada+regenerada | not verifiable | No usar sin desglose (MITECO comunicó ~400 hm³/año reutilizados en 2024) |
+| SCI-4.4-005 | Cuota ferroviaria ≥20% en 2045 | not verifiable | Hipótesis sin línea base comparable (3,2% en 2024) |
+| SCI-4.4-008 | Deuda ≤60% PIB en 2045 | not verifiable | Aspiración condicionada, no previsión |
+| SCI-6.F-001 | PRTR cierre material 31/08/2026, pagos hasta 31/12/2026 | not verifiable | Verificar contra Comisión Europea |
+
+### Estado SCI-01
+
+**No cerrado.** Pendiente de verificación de 22 claims "not verifiable" (7 del sector pesquero/acuícola vs MAPA 2025; 13 de financiación y metas SMART 2045; 2 de fechas PRTR/FEDER). Cierre requiere puerta G1 (evidencia sustantiva por cada claim material).
+
