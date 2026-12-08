@@ -25,6 +25,13 @@ class BuildBookTests(unittest.TestCase):
                 content = build_book.read_section(ROOT, section)
                 self.assertGreater(len(content), 80, section["path"])
 
+    def test_section_body_removes_legacy_title_and_nests_subheadings(self) -> None:
+        body = build_book.section_body("# Legacy title\\n\\n### Subheading\\n\\n#### Detail")
+        self.assertNotIn("# Legacy title", body)
+        self.assertIn("#### Subheading", body)
+        self.assertIn("##### Detail", body)
+        self.assertNotIn("### Subheading", body)
+
     def test_markdown_to_text_keeps_links_tables_and_math_content(self) -> None:
         sample = "# Heading\n\n**Bold** [source](https://example.org)\n\n| A | B |\n|---|---|\n| 1 | 2 |"
         text = build_book.markdown_to_text(sample)
