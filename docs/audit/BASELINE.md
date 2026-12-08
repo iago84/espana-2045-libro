@@ -10,8 +10,9 @@ Revisión de solo lectura del árbol versionado en `main`, su manuscrito, índic
 
 ## 2. Inventario observado
 
-- 5 partes y 11 módulos Markdown en `modulos/`.
-- Manuscrito completo Markdown en la raíz.
+- Índice modular y directorio `modulos/`: 5 partes y 11 módulos Markdown.
+- Manuscrito completo Markdown en la raíz, con la misma arquitectura modular de 5 partes.
+- Especificación JSON de maquetación: 6 partes y 30 secciones (incluye Parte VI de anexos y fuentes).
 - Catálogo de instalaciones: 18 fichas/identificadores.
 - Especificación JSON de maquetación.
 - PDF de imprenta y PDF de cubierta, pendientes de inspección binaria.
@@ -22,7 +23,7 @@ Revisión de solo lectura del árbol versionado en `main`, su manuscrito, índic
 
 | Elemento | Afirmación heredada | Evidencia versionada | Acción |
 |---|---|---|---|
-| Arquitectura | Commit: 6 partes / 30 módulos; prompt: 6 / 30 | Índice y manuscrito: 5 partes / 11 módulos | Adoptar 5/11 como inventario actual; no asumir que 6/30 existe |
+| Arquitectura | Commit: 6 partes / 30 módulos; prompt: 6 / 30 | JSON: 6 partes / 30 secciones; índice y manuscrito modular: 5 partes / 11 módulos | La especificación sí contiene 6/30 secciones; la fuente Markdown modular no está sincronizada con la Parte VI ni con los 30 apartados |
 | Catálogo | 19 instalaciones | 18 identificadores: 01, 02, 03, 04, 05, 06, 08, 10, 12, 17, 23, 24, 26, 28, 29, 31, 33, 36 | Registrar 18; investigar si falta una ficha histórica |
 | Identificadores | Secuencia irregular | Numeración heredada con huecos | No renumerar hasta rastrear referencias cruzadas |
 | Maquetación | JSON listo para edición final | ISBN placeholder; campos y contenido necesitan validación | Tratar como especificación de trabajo |
@@ -76,7 +77,7 @@ Cada afirmación cuantitativa deberá registrar:
 
 ## 7. Pendientes de esta auditoría
 
-1. Confirmar si existen los supuestos 19.º tipo de instalación y la arquitectura 6/30 en fuentes externas al repositorio.
+1. Confirmar si existe una 19.ª instalación; el catálogo enumera 18. Sincronizar la arquitectura Markdown 5/11 con la especificación JSON 6/30.
 2. Auditar el PDF y cubierta con herramientas capaces de leer PDF binario.
 3. Revisar todas las cifras del manuscrito frente a fuentes primarias actuales.
 4. Verificar el JSON con el esquema real del motor de maquetación U3_book_layout.
