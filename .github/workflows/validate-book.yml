@@ -24,3 +24,7 @@ jobs:
           python-version: "3.12"
       - name: Validate editorial structure and inventories
         run: python scripts/validate_book.py
+      - name: Validate financial baseline arithmetic
+        run: python scripts/finance_baseline.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
