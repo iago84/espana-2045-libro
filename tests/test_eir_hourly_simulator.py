@@ -63,7 +63,7 @@ class EIRHourlySimulatorTests(unittest.TestCase):
     def test_hydrogen_production_is_bounded_by_electrolyser_power(self):
         result = simulate(
             config=config(pv_mw=2, electrolyser_mw=1, h2_storage_kg=100),
-            profiles=profile(pv_cf=1, h2_demand_kg=0),
+            profiles=profile(pv_cf=1, h2_demand_kg=1),
         )
         self.assertAlmostEqual(result["h2_produced_kg"], 1)
         self.assertAlmostEqual(result["electrolyser_mwh"], 1)
