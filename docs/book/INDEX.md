@@ -24,11 +24,11 @@
 ## PARTE II — CICLO FÍSICO: SOL, AGUA, AIRE, HIDRÓGENO Y REÚSO
 
 - [ ] **2.1 Termodinamica y equilibrio energetico del ciclo en cascada**
-- [ ] **2.2 Catalogo de plantas generadoras y nuevas instalaciones**
-- [ ] **2.3 Puntos estrategicos donde ubicar las plantas generadoras**
-- [ ] **2.4 Innovaciones y nuevos tipos de plantas generadoras**
-- [ ] **2.5 Hidrogeno verde y derivados: produccion, almacenamiento y exportacion**
-- [ ] **2.6 Potabilizacion y desalinizacion de agua**
+- [x] **2.2 Catálogo de instalaciones y criterios de madurez**
+- [x] **2.3 Selección territorial y emplazamiento de instalaciones**
+- [x] **2.4 Innovación tecnológica y madurez de instalaciones**
+- [x] **2.5 Hidrógeno renovable y derivados: producción, uso y logística**
+- [x] **2.6 Desalinización, potabilización y reutilización del agua**
 - [ ] **2.7 Bombeo inteligente y almacenamiento hidraulico**
 - [ ] **2.8 Baterías de nueva generación y almacenamiento multicapa**
 - [ ] **2.9 Equilibrio de energias y no tirar nada**
@@ -36,8 +36,8 @@
 ## PARTE III — SOBERANÍA ALIMENTARIA, TERRITORIAL Y LOGÍSTICA
 
 - [ ] **3.1 Soberania agroalimentaria y relevo generacional**
-- [ ] **3.2 Pesca, acuicultura y economia azul**
-- [ ] **3.3 Logistica intermodal, puertos y Banco Nacional de Despensa**
+- [x] **3.2 Pesca, acuicultura y economía azul**
+- [x] **3.3 Logística intermodal, puertos y Banco Nacional de Despensa**
 
 ## PARTE IV — MACROECONOMÍA, HACIENDA Y FINANCIACIÓN DE LA TRANSICIÓN
 
@@ -71,16 +71,16 @@
 | 1.3 | Módulo 1.3, apartados 1, 2 y 4 | `docs/book/partes/parte-01/01-03-instituciones-y-fondo.md` |
 | 1.4 | Módulo 1.3, apartado 3 | `docs/book/partes/parte-01/01-04-fondo-bienes-productivos.md` |
 | 2.1 | Módulo 2.1 | `docs/book/partes/parte-02/02-01-ciclo-fisico-y-balances.md` |
-| 2.2 | Catálogo de instalaciones + Módulo 2.2 | `docs/book/partes/parte-02/02-02-limites-eficiencia-y-territorio.md` |
-| 2.3 | Módulo 2.2 | Pendiente de desarrollo |
-| 2.4 | Catálogo + Módulos 2.1/2.2 | Pendiente de desarrollo |
-| 2.5 | Módulo 2.1 + fichas 01/17/29 | Pendiente de desarrollo |
-| 2.6 | Ficha 02 + Módulo 2.2 | Pendiente de desarrollo |
+| 2.2 | Catálogo maestro de 18 IDs | `docs/book/partes/parte-02/02-02-limites-eficiencia-y-territorio.md` y fichas individuales |
+| 2.3 | REE, MITECO, AEMET, cartografía oficial | `docs/book/partes/parte-02/02-03-seleccion-territorial.md` |
+| 2.4 | Catálogo + revisión de madurez | `docs/book/partes/parte-02/02-04-innovacion-y-madurez.md` |
+| 2.5 | MITECO, IEA, CNMC y fichas 01/17/29 | `docs/book/partes/parte-02/02-05-hidrogeno-y-derivados.md` |
+| 2.6 | MITECO y ficha 02 | `docs/book/partes/parte-02/02-06-agua-desalinizacion-reutilizacion.md` |
 | 2.7 | Ficha 33 + Módulo 2.1 | Pendiente de desarrollo |
 | 2.8 | Ficha 31 + Módulo 2.1 | Pendiente de desarrollo |
 | 2.9 | Módulo 2.1 | Pendiente de desarrollo |
 | 3.1 | Módulo 3.1 | `docs/book/partes/parte-03/03-01-soberania-agroalimentaria.md` |
-| 3.2 | Módulo 3.1, apartado 2.5 + ficha 04 | Pendiente de desarrollo |
+| 3.2 | MAPA 2025 y Comisión Europea | `docs/book/partes/parte-03/03-02-pesca-acuicultura-economia-azul.md` |
 | 3.3 | Módulo 3.2 | `docs/book/partes/parte-03/03-03-logistica-y-despensa.md` |
 | 4.1 | Módulo 4.1 | `docs/book/partes/parte-04/04-01-hacienda-y-financiacion.md` |
 | 4.2 | Módulo 4.1, palancas 2 y 3 | Pendiente de desarrollo |
