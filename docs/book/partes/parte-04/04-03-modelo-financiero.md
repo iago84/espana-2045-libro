@@ -37,24 +37,9 @@ El modelo futuro deberá separar:
 
 Cada magnitud tendrá horizonte, tasa de descuento, contrafactual, perímetro, tratamiento fiscal y análisis de sensibilidad.
 
-### 3. Cuadro de mando: separar objetivos de líneas base
+### 3. Relación con el cuadro de mando
 
-Los objetivos 2030, 2035 y 2045 son metas propuestas, no previsiones. Cada indicador deberá acompañarse de definición, unidad, año de referencia, fuente, organismo responsable, periodicidad y fórmula de cálculo.
-
-| Indicador | Definición necesaria | Objetivo 2045 del manuscrito | Estado |
-|---|---|---:|---|
-| Dependencia energética | Indicador Eurostat de importaciones netas / energía bruta disponible | ≤15% | Hipótesis |
-| Bombeo hidroeléctrico | Potencia (GW), energía almacenada y energía entregable (GWh/TWh), por separado | >25 GW de potencia | Hipótesis |
-| Hidrógeno | Potencia de electrólisis (GW), almacenamiento físico (t o MWh LHV) y capacidad de descarga, por separado | 25 GW de potencia de electrólisis | Hipótesis |
-| Agua desalada y regenerada | Producción efectiva de cada flujo, usos finales y evitar dobles cómputos | >3.500 hm³/año | Hipótesis |
-| Productividad | PIB por hora trabajada o por ocupado; PPS y área de comparación fija | ≥105% de UE-27 | Pendiente de definir |
-| I+D | Gasto interno en I+D / PIB, año y serie comparables | ≥3,0% | Hipótesis |
-| Deuda pública | Deuda PDE consolidada / PIB nominal | ≤60% | Hipótesis |
-| Edad titular agrario | Definición estadística, universo y año | ≤45 años | Hipótesis |
-| Ferrocarril de mercancías | Cuota modal en toneladas-kilómetro, perímetro explícito | ≥20% | Hipótesis |
-| Trámites digitales | Porcentaje de procedimientos finalizados en plazo, universo definido | ≥98% | Hipótesis |
-
-La potencia, expresada en GW, no es capacidad de almacenamiento. Para hidrógeno se deberá indicar masa almacenada, energía química (PCI/LHV), presión, capacidad útil, pérdidas, potencia de carga y descarga.
+La definición de indicadores, líneas base y metas se desarrolla en la sección **4.4 — Cuadro de Mando Nacional**. El modelo financiero utiliza esos indicadores como variables de entrada y de evaluación, pero no fija objetivos de resultado por sí mismo.
 
 ### 4. Escenarios financieros
 
