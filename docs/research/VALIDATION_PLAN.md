@@ -83,3 +83,15 @@ No se avanzará una puerta por el mero hecho de que existan archivos o tests est
 - [PDF-01 — Bloqueos de imprenta](PDF_01_PRODUCTION_BLOCKERS.md)
 
 **Estado real:** se han creado los ocho informes iniciales y actualizado el registro de claims y el índice de instalaciones. Ningún paquete sustantivo se considera cerrado: faltan verificaciones individuales, datos de proyecto, GIS ejecutado, dictamen jurídico, edición completa y producción PDF final.
+
+
+## Bases de diseño cuantificadas — primera tanda
+
+- [01A Electrólisis 100 MW](PLANT_01_DESIGN_BASIS_ELECTROLYSIS.md)
+- [01B Desalación SWRO 20.000 m³/d](PLANT_01_DESIGN_BASIS_DESALINATION.md)
+- [01C Microred BESS 20 MW / 80 MWh útiles](PLANT_01_DESIGN_BASIS_MICROGRID.md)
+- [01D Suministro portuario H₂ 2 t/d](PLANT_01_DESIGN_BASIS_H2_LOGISTICS.md)
+- [01E Almacenamiento tampón H₂ 10 t útiles](PLANT_01_DESIGN_BASIS_H2_BUFFER.md)
+- [01F Bombeo reversible 50.000 m³ / 200 m](PLANT_01_DESIGN_BASIS_PUMPED_HYDRO.md)
+
+Estas bases son escenarios de prefactibilidad y no constituyen CAPEX validado, emplazamientos ni proyectos autorizados.
