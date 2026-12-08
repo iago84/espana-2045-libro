@@ -65,13 +65,28 @@ El valor 31,2 MWh equivale al 78% de los 40 MWh de entrada, pero ignora que la e
 
 No debe presentarse el consumo de desalación como si fuese energía recuperada ni sumar metros cúbicos de agua con MWh. La tabla distingue el servicio hídrico de los vectores energéticos. Las pérdidas de conversión de bombeo y electrólisis, y el consumo de desalación como proceso, deben explicarse en partidas separadas.
 
-## 3. Ferrocarril de mercancías: línea base pendiente
+## 3. Ferrocarril de mercancías: año de referencia y unidad modal
 
-El Observatorio del Ferrocarril en España de 2024 registra 21,65 millones de toneladas netas y 9.114 millones de toneladas-kilómetro. Estos datos no bastan, por sí solos, para certificar la cuota modal del 4% citada en el manuscrito. Se necesita el denominador de transporte total de mercancías y una definición homogénea de perímetro y unidad (preferentemente toneladas-kilómetro).
+El Observatorio del Transporte y la Logística en España (OTLE) ofrece una serie de cuotas modales del transporte terrestre de mercancías medida en toneladas-kilómetro. En su informe anual 2024, el gráfico de 2023 sitúa la cuota del ferrocarril en **2,8%** y la carretera en 97,2%. La comparación internacional basada en los últimos datos disponibles para 2022 presenta una cuota ferroviaria de **4% en España** frente a 17% en la UE-27. Por tanto, el 4% del manuscrito puede corresponder a 2022, pero no debe presentarse como una línea base sin año.
 
-Fuente: Ministerio de Transportes, Observatorio del Ferrocarril en España 2024: https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/observatorio/ofe_2024.pdf
+El Observatorio del Ferrocarril en España 2024 registra 21,65 millones de toneladas netas y 9.114 millones de toneladas-kilómetro. Son magnitudes de actividad, no una cuota modal por sí mismas. El objetivo del 20% debe definir expresamente el denominador, el perímetro (terrestre, nacional/internacional) y la unidad (preferentemente toneladas-kilómetro).
 
-## 4. Cifras que no se consideran verificadas
+Fuentes:
+- OTLE, Informe anual 2024: https://cdn.transportes.gob.es/portal-web-otle/media/document/informe_anual_2024_%28abril_2025%29.pdf
+- Ministerio de Transportes, Observatorio del Ferrocarril en España 2024: https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/observatorio/ofe_2024.pdf
+
+## 4. Agua: separar desalación, regeneración y suministro
+
+MITECO comunicó en octubre de 2024 que en España se reutilizan aproximadamente **400 hm³/año** de agua regenerada. La cifra es un dato de contexto institucional, pero el objetivo de >3.500 hm³/año del manuscrito suma desalación y regeneración y necesita separar ambos flujos. No se debe sumar capacidad instalada a producción real ni confundir agua tratada, agua regenerada efectivamente utilizada y agua desalada entregada.
+
+El INE registra para 2024 un suministro de 4.267 hm³ a las redes públicas de abastecimiento urbano; ese volumen no equivale al consumo total nacional de agua ni al volumen disponible para agricultura e industria. Sirve como referencia de escala, no como denominador directo del objetivo.
+
+Fuentes:
+- MITECO, marco nacional de reutilización: https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/reutilizacion-aguas-depuradas/reutilizacion-del-agua-en-el-ambito-nacional.html
+- MITECO, nota de aprobación del RD 1085/2024 y reutilización anual: https://www.miteco.gob.es/es/prensa/ultimas-noticias/2024/octubre/aprobado-el-real-decreto-de-reutilizacion-de-las-aguas/jcr%3Acontent/root/container/container-main/container-content/press_release_form.html
+- INE, suministro y saneamiento del agua 2024: https://www.ine.es/dyngs/Prensa/ESSA2024.htm
+
+## 5. Cifras que no se consideran verificadas
 
 - Productividad relativa 90–93% de la Eurozona: falta definir el indicador y la base de comparación.
 - Producción combinada de agua desalinizada y regenerada >3.500 hm³/año: requiere desglose de desalación, reutilización, capacidad y producción efectiva.
@@ -79,7 +94,7 @@ Fuente: Ministerio de Transportes, Observatorio del Ferrocarril en España 2024:
 - ROI sectoriales y multiplicador agregado: requieren modelo reproducible, tasa de descuento, contrafactual y control de doble contabilización.
 - Cuota ferroviaria de mercancías del 4%: requiere denominador y perímetro estadístico comparables.
 
-## 5. Decisiones editoriales recomendadas
+## 6. Decisiones editoriales recomendadas
 
 1. Fijar fecha de corte para cada dato y no usar una sola etiqueta «2024–2026» como si todos los indicadores fueran simultáneos.
 2. Mantener la línea base y los objetivos 2030/2035/2045 en columnas separadas.
