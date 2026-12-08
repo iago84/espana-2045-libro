@@ -18,8 +18,8 @@
 
 - [ ] **1.1 Diagnostico estructural de Espana hacia 2045**
 - [ ] **1.2 Los tres vectores de poder y su coalición funcional**
-- [ ] **1.3 Blindaje institucional y Fundacion Nacional**
-- [ ] **1.4 Fondo de Bienes Productivos de la Nacion**
+- [x] **1.3 Blindaje institucional y Fundación Nacional**
+- [x] **1.4 Fondo de Bienes Productivos de la Nación**
 
 ## PARTE II — CICLO FÍSICO: SOL, AGUA, AIRE, HIDRÓGENO Y REÚSO
 
@@ -68,8 +68,8 @@
 |---|---|---|
 | 1.1 | Módulo 1.1 | `docs/book/partes/parte-01/01-01-diagnostico.md` |
 | 1.2 | Módulo 1.2 | `docs/book/partes/parte-01/01-02-arquitectura-de-poder.md` |
-| 1.3 | Módulo 1.3 | `docs/book/partes/parte-01/01-03-instituciones-y-fondo.md` |
-| 1.4 | Módulo 1.3, apartado 3 | Pendiente de separación editorial |
+| 1.3 | Módulo 1.3, apartados 1, 2 y 4 | `docs/book/partes/parte-01/01-03-instituciones-y-fondo.md` |
+| 1.4 | Módulo 1.3, apartado 3 | `docs/book/partes/parte-01/01-04-fondo-bienes-productivos.md` |
 | 2.1 | Módulo 2.1 | `docs/book/partes/parte-02/02-01-ciclo-fisico-y-balances.md` |
 | 2.2 | Catálogo de instalaciones + Módulo 2.2 | `docs/book/partes/parte-02/02-02-limites-eficiencia-y-territorio.md` |
 | 2.3 | Módulo 2.2 | Pendiente de desarrollo |
