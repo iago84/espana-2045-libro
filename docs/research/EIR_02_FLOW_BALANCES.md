@@ -45,7 +45,7 @@ Una SWRO de 20.000 m³/día al 95% de disponibilidad produce 6,935 hm³/año. Es
 
 Para 20.000 m³/día nominales y 95% de disponibilidad:
 - producción anual: 6,935 millones m³.
-- con consumo específico de cribado 2,5–4,0 kWh/m³ (frontera de planta a confirmar): 17,34–27,74 GWh/año.
+- con consumo específico de cribado 3,5–4,9 kWh/m³ (base heredada de la ficha SWRO; frontera exacta de planta y auxiliares a confirmar): 24,27–34,0 GWh/año.
 - la toma debe dimensionarse con recuperación de RO, calidad de agua, lavado, retrolavado y disponibilidad; no aplicar un único factor sin diseño de proceso.
 
 La energía de captación y transporte hasta clientes puede elevar el consumo total. La cifra no incluye necesariamente bombeo de largas conducciones.
@@ -65,7 +65,7 @@ Caudal medio de producto a 20.000 m³/d = 833 m³/h. Con recuperación de membra
 
 Demanda anual conocida preliminar:
 - electrólisis: 600 GWh/año;
-- SWRO: 17,3–27,7 GWh/año (frontera de planta preliminar);
+- SWRO: 24,27–34,0 GWh/año (frontera de planta preliminar);
 - compresión logística: mantener cálculo específico según presión, caudal y ciclo; no duplicar compresión del buffer;
 - bombas de captación, distribución, auxiliares, tratamiento, refrigeración, iluminación y conversión: pendientes de ingeniería.
 
