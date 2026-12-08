@@ -12,13 +12,13 @@ Microred con 20 MW de potencia máxima de descarga y 80 MWh nominales DC/AC seg�
 | Energía nominal | 80 MWh |
 | Duración | 4 h |
 | Eficiencia round-trip AC-AC | 85% como referencia bibliográfica |
-| Energía recuperable por ciclo | 68 MWh si 80 MWh es energía de carga y el 85% aplica a frontera completa |
-| Energía perdida por ciclo | 12 MWh |
+| Energía útil de descarga al inicio de vida | 80 MWh nominales (20 MW × 4 h) |
+| Energía requerida de carga a 85% RTE | 94,1 MWh |
 | Ciclos equivalentes | 1/día como escenario, no obligación |
-| Energía descargada anual teórica | 24,82 GWh/año (68 MWh × 365) |
+| Energía descargada anual teórica | 29,2 GWh/año (80 MWh × 365) |
 | Potencia crítica | Por determinar con curva de carga y N-1 |
 
-La cifra de 68 MWh es ilustrativa: si 80 MWh se define como energía útil de descarga, la energía necesaria de carga sería 80/0,85 = 94,1 MWh. El contrato debe fijar la convención.
+Con 80 MWh útiles de descarga y 85% AC-AC RTE, la energía de carga requerida es 80/0,85 = 94,1 MWh y las pérdidas por ciclo son 14,1 MWh. Los 80 MWh útiles deben garantizarse en el punto de conexión y con el estado de salud/temperatura contractual.
 
 ## 2. Arquitectura
 
