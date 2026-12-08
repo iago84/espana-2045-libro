@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - docs/consolidacion-editorial-v3
+      - research/espana-2045-validation-v1
   pull_request:
     branches:
       - main
@@ -53,7 +54,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Commit generated manuscript and layout JSON to this working branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/docs/consolidacion-editorial-v3'
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/docs/consolidacion-editorial-v3' || github.ref == 'refs/heads/research/espana-2045-validation-v1')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
