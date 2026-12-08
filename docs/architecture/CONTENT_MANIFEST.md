@@ -1,6 +1,6 @@
 # Manifiesto de contenido y correspondencias — ESPAÑA 2045
 
-**Estado:** provisional; requiere decisión editorial antes de reorganizar o renumerar el manuscrito.  
+**Estado:** correspondencia preliminar completada; requiere decisión editorial antes de reorganizar o renumerar el manuscrito. Ver `docs/audit/STRUCTURE_CONTENT_GAP_ANALYSIS.md` para el análisis de cobertura.  
 **Fuente estructural A:** `ESPANA_2045_LIBRO_COMPLETO.md` y `modulos/00_INDICE_Y_ARQUITECTURA.md` (5 partes, 11 módulos).  
 **Fuente estructural B:** `ESPANA_2045_spec_maquetacion.json` (6 partes, 30 entradas narrativas).  
 **Regla:** las 30 entradas del JSON son secciones de maquetación; no deben llamarse 30 módulos.
@@ -108,8 +108,8 @@ La secuencia discontinua puede ser herencia de un catálogo mayor. No implica po
 
 ## Próxima revisión obligatoria
 
-- [ ] Extraer y comparar todos los encabezados del manuscrito, los 11 módulos y las 30 entradas JSON.
-- [ ] Identificar párrafos repetidos y contenido presente solo en uno de los artefactos.
+- [x] Extraer y comparar la estructura del manuscrito, los 11 módulos y las 30 entradas JSON; consultar análisis de cobertura.
+- [x] Identificar solapamientos y lagunas estructurales preliminares; falta revisión semántica y detección de duplicados párrafo a párrafo.
 - [ ] Asignar IDs estables a partes, secciones, anexos y fichas técnicas.
 - [ ] Decidir el índice editorial canónico y actualizar README/índice/manuscrito/JSON de forma coordinada.
 - [ ] Añadir validación automática de correspondencia entre manifiesto y JSON.
