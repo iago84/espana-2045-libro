@@ -43,9 +43,9 @@ Tomemos como unidad de análisis **100 MWh de electricidad renovable excedentari
 * **Entrada:** 100 MWh eléctricos excedentarios.
 * **Salidas útiles combinadas:**
   * **10.000 $m^3$** de agua nueva dulce (vía desalinización).
-  * **31,2 MWh** de electricidad firme y regulable (vía bombeo reversible, del bloque de 40 MWh).
+  * **~21,3 MWh** de electricidad recuperada por turbinación (vía bombeo reversible, del bloque de 40 MWh; rendimiento de ciclo completo implícito ~53,2%).
   * **~577 kg** de $H_2$ verde (~19,2 MWh químicos LHV, del bloque de 30 MWh) + oxígeno aprovechable.
-  * **Pérdidas inevitables de conversión (calor/fricción/electrólisis):** ~19,6 MWh agregados sobre el bloque transformado, a cambio de resolver la **desincronización temporal** entre generación renovable y demanda de agua, electricidad firme e industria.
+  * **Pérdidas y consumos no recuperados:** deben calcularse por subsistema y no resumirse como una única cifra sin cerrar todos los balances, a cambio de resolver la **desincronización temporal** entre generación renovable y demanda de agua, electricidad firme e industria.
 
 ---
 
