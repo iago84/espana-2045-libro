@@ -103,3 +103,14 @@ def test_profile_validation_rejects_nan_and_invalid_capacity_factor():
 def test_profile_validation_rejects_negative_demands():
     with pytest.raises(ValueError):
         validate_profiles(profile(water_demand_m3=-1), expected_hours=1)
+
+
+def test_existing_hydrogen_inventory_serves_demand_before_electrolysis():
+    result = simulate(
+        config=config(h2_storage_kg=100, h2_initial_fraction=0.5,
+                      pv_mw=10, electrolyser_mw=10),
+        profiles=profile(pv_cf=1, h2_demand_kg=10),
+    )
+    assert result["h2_produced_kg"] == 0
+    assert result["h2_delivered_kg"] == 10
+    assert result["h2_storage_final_kg"] == 40
