@@ -1,0 +1,13 @@
+*.zip
+*.jpeg
+*.jpg
+*.png
+*.mo
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.local
+*.db
+*.sqlite3
