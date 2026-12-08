@@ -61,3 +61,19 @@ El validador comprueba la coherencia del inventario y los recuentos documentales
 ## Validación integral (rama de investigación)
 
 La auditoría y sus entregables operativos están en [docs/research/VALIDATION_PLAN.md](docs/research/VALIDATION_PLAN.md). Informes iniciales: SCI-01, ENG-01, PLANT-01, FIN-01, GIS-01, LEG-01, ED-01 y PDF-01. Esta fase no aprueba publicación ni imprenta.
+
+
+## Programa EIR — Estaciones Intermodales de Recursos
+
+Nueva línea conceptual en la rama de investigación:
+- [EIR-00 — Concepto maestro](docs/research/EIR_00_CONCEPT_MASTER.md)
+- [EIR-ARCH — Arquitectura, muelles y crecimiento vertical](docs/research/EIR_01_ARCHITECTURE.md)
+- [EIR-FLOW — Diagramas y balances](docs/research/EIR_02_FLOW_BALANCES.md)
+- [EIR-SCALE — Tipologías y escalado](docs/research/EIR_03_SCALE_CATALOGUE.md)
+- [EIR-AUTONOMY — Microred y resiliencia](docs/research/EIR_04_AUTONOMY_MICROGRID.md)
+- [EIR-ECONOMICS — CAPEX y cartera preliminar](docs/research/EIR_05_ECONOMICS_PORTFOLIO.md)
+- [EIR-DECISIONS — Decisiones, riesgos y siguientes estudios](docs/research/EIR_06_DECISIONS_AND_RISKS.md)
+- [Modelo de escenarios EIR (JSON)](technical/finance/eir_portfolio_scenarios.json)
+- [Calculadora reproducible de cartera](scripts/eir_portfolio_model.py)
+
+Los escenarios financieros son cribado aritmético y excluyen generación renovable, grandes refuerzos de red y OPEX. No son presupuestos llave en mano ni una autorización de inversión.
