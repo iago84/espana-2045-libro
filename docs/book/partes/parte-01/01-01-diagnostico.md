@@ -1,0 +1,38 @@
+<!-- ESPAÑA 2045 | sección 1.1 | fuente original: modulos/01_MODULO_1_1_DIAGNOSTICO_ESPANA_2045.md -->
+<!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
+
+# Sección 1.1
+
+
+### 1. Propósito y enfoque
+España dispone de una posición geográfica privilegiada en Europa: alta irradiación solar, extenso litoral atlántico y mediterráneo, red portuaria estratégica y capacidad agroindustrial consolidada. Sin embargo, entra en el segundo cuarto del siglo XXI arrastrando vulnerabilidades estructurales que comprometen su soberanía material y su cohesión territorial. Este módulo establece la línea base cuantitativa sobre la que se construye la transición hacia 2045.
+
+---
+
+### 2. Línea base macroeconómica, demográfica y de recursos
+
+| Indicador Estructural | Situación Base (2024–2026) | Brecha / Riesgo Estructural | Fuente Oficial de Referencia |
+| :--- | :--- | :--- | :--- |
+| **Población total y envejecimiento** | ~48,6–49,0 millones de hab.; tasa de dependencia en ascenso acelerado | Caída de población activa nativa; presión creciente sobre pensiones y sanidad | INE (Proyecciones de Población) |
+| **Desequilibrio territorial** | >70% de la población concentrada en costa y grandes áreas urbanas | Vaciado del interior peninsular ("España vacía") y abandono de superficie agraria | INE / MITECO |
+| **Deuda Pública** | >101%–105% del PIB (~1,6 billones €) | Elevado coste financiero anual que limita la inversión pública estratégica | Banco de España (PDE) |
+| **Productividad por ocupado** | ~90%–93% de la media de la Eurozona | Tejido dominado por micropymes y sectores de bajo valor añadido relativo | Eurostat / INE |
+| **Inversión en I+D / PIB** | ~1,45%–1,50% del PIB | Muy por debajo del objetivo europeo del 3,0% del PIB | INE / Eurostat |
+| **Dependencia energética exterior** | ~67%–70% de energía primaria importada (petróleo y gas) | Exposición directa a crisis geopolíticas y volatilidad de precios internacionales | MITECO / CORES / Eurostat |
+| **Estrés hídrico y sequía** | >70% del territorio en riesgo de desertificación; cuencas mediterráneas deficitarias | Vulnerabilidad extrema de la agricultura y de la generación hidroeléctrica convencional | MITECO / AEMA |
+
+---
+
+### 3. Los cinco cuellos de botella del modelo actual
+
+1. **Parálisis y fragmentación administrativa:** La superposición de competencias entre Administración General del Estado, 17 Comunidades Autónomas, diputaciones y más de 8.100 municipios genera tiempos de tramitación de entre 3 y 7 años para infraestructuras energéticas, hidráulicas o industriales críticas. La ausencia de un bus de datos interoperable único multiplica la burocracia.
+2. **Exportación de valor añadido y dependencia de insumos:** Al igual que ocurre en sectores primarios regionales (como la venta de leche sin transformar o la fuga de flota pesquera a pabellones extranjeros), España exporta materias primas agroalimentarias o energía primaria barata mientras importa bienes industriales transformados, fertilizantes, piensos y combustibles fósiles.
+3. **Asimetría hídrica y energética:** España sufre una paradoja física: dispone de excedentes renovables en horas centrales del día (que llegan a provocar precios eléctricos nulos o negativos y vertidos técnicos) al mismo tiempo que padece déficits hídricos crónicos en las cuencas del Segura, Júcar, Guadalquivir y sur peninsular.
+4. **Rigidez presupuestaria y gasto por inercia:** El peso creciente del gasto corriente rígido (pensiones, intereses de deuda, gasto sanitario) reduce el margen fiscal para inversiones de capital productivo sin una auditoría previa de coste-efectividad.
+5. **Cortoplacismo electoral:** Los ciclos políticos de cuatro años incentivan medidas de impacto inmediato en lugar de inversiones de maduración a 15–20 años en redes, almacenamiento energético, regeneración de suelos y soberanía industrial.
+
+---
+
+### 4. Tesis central del diagnóstico
+España no carece de recursos físicos ni de capacidad financiera agregada; carece de **arquitectura de integración**. Conectar la abundancia solar y eólica con la producción y almacenamiento de agua, la generación de hidrógeno verde y la soberanía agroalimentaria permite transformar pasivos ambientales y dependencias externas en **activos estratégicos de la nación**.
+
