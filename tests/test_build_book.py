@@ -26,7 +26,8 @@ class BuildBookTests(unittest.TestCase):
                 self.assertGreater(len(content), 80, section["path"])
 
     def test_section_body_removes_legacy_title_and_nests_subheadings(self) -> None:
-        body = build_book.section_body("# Legacy title\\n\\n### Subheading\\n\\n#### Detail")
+        sample = "\n".join(["# Legacy title", "", "### Subheading", "", "#### Detail"])
+        body = build_book.section_body(sample)
         self.assertNotIn("# Legacy title", body)
         self.assertIn("#### Subheading", body)
         self.assertIn("##### Detail", body)
