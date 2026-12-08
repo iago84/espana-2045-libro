@@ -1,44 +1,64 @@
-<!-- Migración editorial de la fuente heredada; se conservan los módulos originales. -->
-<!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
-
 # Sección 3.1 — Soberanía agroalimentaria y relevo generacional
 
+### 1. Soberanía alimentaria como capacidad, no como autarquía
 
-### 1. El principio de soberanía alimentaria
+La soberanía alimentaria se entiende como la capacidad de producir, transformar, distribuir y acceder a alimentos seguros y asequibles, manteniendo resiliencia frente a shocks y respetando los límites ecológicos y el marco comercial europeo. No significa autosuficiencia total, cierre del comercio ni garantía de producción doméstica de todos los bienes.
 
-La soberanía alimentaria se entiende aquí como capacidad de producir, transformar, distribuir y acceder a alimentos seguros y asequibles, dentro de los límites ecológicos y del marco comercial europeo. No equivale a autosuficiencia total ni a cerrar el comercio exterior.
-La energía barata y el agua garantizada carecen de sentido estratégico si el país depende de importaciones externas para alimentar a su población o si su medio rural continúa vaciándose. Escalando las soluciones desarrolladas en los capítulos de **Agricultura, Ganadería, Pesca, Acuicultura y Monte** de *Galicia 2045*, España articula una política agroalimentaria orientada a **fijar población**, **cerrar ciclos biológicos** y **retener la transformación industrial en origen**.
+El sistema agroalimentario español combina secano y regadío, explotaciones familiares y empresariales, cooperativas, industria transformadora, importaciones de insumos y mercados exteriores. Las políticas deben diferenciar territorios, especies, cultivos, estructuras de propiedad, disponibilidad de agua y condiciones de mercado. Una medida útil en una cuenca o subsector puede ser inadecuada en otro.
 
----
+### 2. Acceso a tierra y continuidad de explotaciones
 
-### 2. Cinco palancas estructurales para el sector primario español
+Se propone fortalecer mecanismos de movilización de tierras mediante bancos públicos o cooperativos, intermediación de arrendamientos, cesión voluntaria, sucesión empresarial, aprovechamiento de tierras comunales y cooperación entre propietarios y jóvenes agricultores.
 
-#### Palanca 1: Movilización de tierra y concentración parcelaria virtual
-* **Problema:** En regiones de minifundio (norte peninsular) coexisten cientos de miles de hectáreas abandonadas con jóvenes sin acceso a tierra; en zonas de latifundio o regadío intensivo, la especulación financiera expulsa al agricultor profesional.
-* **Solución:** Creación de una **Red Estatal de Bancos Públicos de Tierras** coordinada con las CCAA. Inventario catastral abierto de suelo agrario en desuso, cesión en usufructo a largo plazo (15–25 años) a jóvenes agricultores y cooperativas, y **concentración parcelaria virtual** (agrupación de gestión sin expropiar la titularidad) para alcanzar escalas rentables.
+El inventario debe distinguir propiedad pública y privada, uso actual, disponibilidad jurídica, calidad agronómica, agua, accesos, cargas, contaminación, espacios protegidos y restricciones urbanísticas. La inclusión de una parcela en un inventario no la convierte en tierra disponible ni permite imponer su cesión.
 
-#### Palanca 2: Integración cooperativa y retención de valor añadido
-* **Diagnóstico:** Como demuestra el caso lácteo gallego (donde ~70% de la leche se vende como materia prima fuera de la región) o el aceite y cereal exportado a granel en el sur y centro, el productor primario asume todo el riesgo climático mientras los márgenes se quedan en la transformación y distribución externa.
-* **Solución:** Incentivos fiscales y financiación preferente para la **fusión de cooperativas locales en grandes grupos cooperativos integrados verticalmente** (producción + industria transformadora próxima + marca propia + exportación). Objetivo: transformar en origen más del 60% de la producción primaria.
+Los contratos de arrendamiento, usufructo o custodia deberán ser voluntarios, transparentes y compatibles con derechos de propiedad, normativa agraria y fiscal. La concentración parcelaria virtual puede facilitar la gestión conjunta sin modificar titularidad, pero su utilidad depende de la estructura de parcelas, caminos, regadíos y acuerdos entre titulares.
 
-#### Palanca 3: Tecnificación accesible mediante Centros de Servicios Agrarios
-* **Mecanismo:** Para evitar que la agricultura de precisión (sensores de humedad, drones multiespectrales, robots de ordeño, tractores autónomos, IA de fertilización) quede reservada a grandes corporaciones, se despliegan **Centros Comarcales de Servicios Agrarios y Ganaderos**.
-* **Operación:** Alquiler compartido por horas de maquinaria avanzada, asesoramiento técnico público-cooperativo y plataformas digitales de interfaz simplificada para cerrar la brecha digital del campo.
+### 3. Cooperación, transformación y valor añadido
 
-#### Palanca 4: Economía circular agro-ganadera-forestal
-* **Ciclo cerrado de nutrientes y energía:**
-  * Los purines y estiércoles ganaderos se canalizan hacia **plantas de digestión anaerobia (biogás/biometano)**, eliminando emisiones de metano y contaminación de acuíferos por nitratos, y generando digestato estabilizado (fertilizante orgánico local que sustituye abonos químicos importados).
-  * La recuperación de cultivos y pastos extensivos en zonas de interfaz urbano-forestal actúa como **cortafuegos productivos**, reduciendo drásticamente el presupuesto y los daños de los incendios forestales.
+La cooperación permite compartir maquinaria, asesoramiento, compras, comercialización, transformación y logística. La integración vertical puede reforzar el poder negociador del productor, aunque exige capital, profesionalización, gobernanza, transparencia y acceso a mercados.
 
-#### Palanca 5: Defensa de la soberanía marítima y economía azul
-* Recuperación de pabellón nacional para la flota de altura mediante incentivos fiscales y centros integrados de reparación, aprovisionamiento y electrificación en puertos españoles (Vigo, Burela, Cádiz, Pasajes, Algeciras).
-* Desarrollo de acuicultura sostenible (moluscos, algas para bioindustria y alimentación) e integración de IA predictiva y satelital para gestión sostenible de caladeros.
+Se propone apoyar cooperativas, organizaciones de productores, transformación de proximidad, marcas colectivas, cadenas de frío y contratos de suministro. La inversión se priorizará cuando exista estudio de mercado y demanda suficiente; una planta transformadora sin utilización adecuada puede convertirse en pasivo financiero.
 
----
+Los mecanismos de contratación y negociación deberán respetar la normativa de competencia y la organización común de mercados de la UE. No se plantea un precio mínimo administrativo general como solución universal. Pueden estudiarse contratos plurianuales, índices de costes, fórmulas de revisión, seguros y mecanismos sectoriales compatibles con el marco legal.
 
-### 3. Relevo generacional real
-El relevo no se logra con subvenciones puntuales aisladas, sino asegurando **rentabilidad, vivienda y servicios**:
-* Contratos de precio mínimo indexados a costes de producción.
-* Acceso prioritario a vivienda pública rehabilitada en núcleos rurales para jóvenes incorporados al sector primario y teletrabajadores.
-* Meta nacional 2045: reducir la edad media del titular agrario/ganadero por debajo de los **45 años** y digitalizar más del **80% de las explotaciones profesionales**.
+### 4. Tecnificación accesible y servicios compartidos
 
+La digitalización útil incluye sensores, teledetección, gestión de riego, trazabilidad, mecanización de precisión, sanidad animal, predicción de cosechas y herramientas de gestión. La tecnología debe resolver un problema medible y ser accesible a explotaciones pequeñas.
+
+Se propone una red de centros de servicios agrarios y ganaderos, cooperativos o públicos, con alquiler de maquinaria, asistencia técnica, mantenimiento, formación digital y servicios compartidos. Cada centro necesita un estudio de demanda, radio de cobertura, disponibilidad de personal y cuenta de explotación.
+
+Los datos agrarios requieren protección, interoperabilidad y control del titular. Los sistemas de IA deberán ser auditables, explicar sus límites y mantener supervisión humana en decisiones relevantes.
+
+### 5. Agua, suelo, nutrientes y adaptación climática
+
+La gestión agraria debe partir de los planes hidrológicos y de la disponibilidad real de agua por cuenca. El aumento de superficie de regadío no puede darse por supuesto ni apoyarse solo en nueva oferta; se deben priorizar eficiencia, control de extracciones, recuperación de acuíferos, reducción de pérdidas y cultivos adaptados a disponibilidad.
+
+Los purines y estiércoles pueden aprovecharse mediante digestión anaerobia, compostaje y recuperación de nutrientes. La digestión puede reducir emisiones de metano si el proceso y los almacenamientos están bien diseñados y controlados, pero no elimina por sí sola la contaminación por nitratos ni garantiza un digestato apto para cualquier terreno. Deben cumplirse límites de aplicación, planes de nutrientes, calidad y trazabilidad.
+
+La gestión forestal preventiva, el pastoreo dirigido y los mosaicos agroforestales pueden contribuir a reducir continuidad de combustible en determinadas áreas. No son un cortafuegos universal ni eliminan el riesgo de grandes incendios; deben integrarse con planificación forestal, prevención, vigilancia, extinción y adaptación climática.
+
+### 6. Relevo generacional: un paquete de condiciones
+
+La incorporación de jóvenes exige más que una subvención inicial. Requiere acceso a tierra, financiación, vivienda, formación, asesoramiento, cobertura de riesgos, servicios sanitarios y educativos, conectividad, conciliación y expectativas razonables de renta.
+
+Se propone coordinar instrumentos PAC, FEADER, crédito, seguros, formación profesional, prácticas y mentoría. Las ayudas deberán evaluarse por permanencia y viabilidad de la explotación, no solo por número de expedientes aprobados.
+
+Las metas originales sobre edad media del titular agrario y porcentaje de explotaciones digitalizadas se mantienen como hipótesis hasta definir universo estadístico, año base y fuente. El cuadro SMART de la sección 4.4 deberá fijar los valores y su seguimiento.
+
+### 7. Indicadores de resultado
+
+- renta agraria neta y volatilidad por subsector;
+- edad y distribución de titulares, jefes de explotación y mano de obra familiar;
+- incorporación y permanencia de jóvenes a los 3 y 5 años;
+- superficie agraria útil activa y disponibilidad de tierra;
+- productividad física y económica por unidad de agua, energía y suelo;
+- porcentaje de producción transformada en origen, por producto y territorio;
+- participación de cooperativas y organizaciones de productores;
+- consumo de agua, estado de acuíferos y eficiencia de riego;
+- balance de nitrógeno, emisiones, materia orgánica y erosión;
+- empleo estable, formación, digitalización y resiliencia climática.
+
+### 8. Condición de escalado
+
+Las medidas se escalarán cuando demuestren resultados económicos y ambientales, aceptación local, capacidad operativa y compatibilidad regulatoria. No se presentará el aumento de producción, la reducción de incendios o la fijación de población como consecuencia garantizada de una única infraestructura.
