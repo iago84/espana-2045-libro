@@ -165,14 +165,17 @@ def simulate(config: dict | None = None, profiles: Iterable[dict] | None = None,
         # Electrolysis is a flexible renewable-surplus load; grid import is not
         # silently used to force hydrogen production in this screening dispatch.
         surplus = max(0.0, renewable - base - ro_served_mw)
-        h2_space = max(0.0, h2_max - h2)
-        h2_make = min(h2_space + h2_need, c["electrolyser_mw"] * 1000 /
-                      c["electrolyser_kwh_kg"], surplus * 1000 /
-                      c["electrolyser_kwh_kg"])
+        h2_from_stock = min(h2, h2_need)
+        h2_after_stock = h2 - h2_from_stock
+        h2_replenishment = max(0.0, h2_need - h2_from_stock)
+        h2_space = max(0.0, h2_max - h2_after_stock)
+        h2_make = min(h2_space, h2_replenishment,
+                      c["electrolyser_mw"] * 1000 / c["electrolyser_kwh_kg"],
+                      surplus * 1000 / c["electrolyser_kwh_kg"])
         el_mw = h2_make * c["electrolyser_kwh_kg"] / 1000
-        h2 += h2_make
-        h2_delivered = min(h2, h2_need)
-        h2 -= h2_delivered
+        h2 = h2_after_stock + h2_make
+        h2_delivered = h2_from_stock + min(h2_replenishment, h2_make)
+        h2 -= min(h2_replenishment, h2_make)
 
         # Charge only from renewable surplus after fixed loads and electrolysis.
         remaining_renewable = max(0.0, renewable - base - ro_served_mw - el_mw)
@@ -225,8 +228,8 @@ def simulate(config: dict | None = None, profiles: Iterable[dict] | None = None,
         "islanded": islanded, "bess_soc_min_mwh": min(t["bess_soc_mwh"] for t in traces),
         "bess_soc_final_mwh": soc, "water_storage_final_m3": water,
         "h2_storage_final_kg": h2, "electrolyser_operating_hours": el_hours,
-        "electrolyser_utilisation": totals["electrolyser_mwh"] /
-            (c["electrolyser_mw"] * len(p)),
+        "electrolyser_utilisation": (totals["electrolyser_mwh"] /
+            (c["electrolyser_mw"] * len(p)) if c["electrolyser_mw"] else 0.0),
         "water_service_rate": (totals["water_served_m3"] / totals["water_demand_m3"]
             if totals["water_demand_m3"] else 1.0),
         "h2_service_rate": (totals["h2_delivered_kg"] / totals["h2_demand_kg"]
