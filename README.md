@@ -15,6 +15,7 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Especificación de maquetación](ESPANA_2045_spec_maquetacion.json)
 - [Registro de afirmaciones](technical/reviews/CLAIMS_REGISTER.md)
 - [Primera auditoría factual y de balances](docs/audit/INITIAL_FACT_CHECK_2026-12.md)
+- [Análisis de cobertura y lagunas 5/11 frente a 6/30](docs/audit/STRUCTURE_CONTENT_GAP_ANALYSIS.md)
 - [Revisión técnica inicial del ciclo físico](technical/reviews/ENGINEERING_REVIEW_CYCLE_PHYSICAL.md)
 
 ## Estructura documental
