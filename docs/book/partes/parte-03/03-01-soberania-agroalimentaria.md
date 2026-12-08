@@ -1,10 +1,12 @@
-<!-- ESPAÑA 2045 | sección 3.1 | fuente original: modulos/06_MODULO_3_1_SOBERANIA_AGROALIMENTARIA.md -->
+<!-- Migración editorial de la fuente heredada; se conservan los módulos originales. -->
 <!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
 
-# Sección 3.1
+# Sección 3.1 — Soberanía agroalimentaria y relevo generacional
 
 
 ### 1. El principio de soberanía alimentaria
+
+La soberanía alimentaria se entiende aquí como capacidad de producir, transformar, distribuir y acceder a alimentos seguros y asequibles, dentro de los límites ecológicos y del marco comercial europeo. No equivale a autosuficiencia total ni a cerrar el comercio exterior.
 La energía barata y el agua garantizada carecen de sentido estratégico si el país depende de importaciones externas para alimentar a su población o si su medio rural continúa vaciándose. Escalando las soluciones desarrolladas en los capítulos de **Agricultura, Ganadería, Pesca, Acuicultura y Monte** de *Galicia 2045*, España articula una política agroalimentaria orientada a **fijar población**, **cerrar ciclos biológicos** y **retener la transformación industrial en origen**.
 
 ---
