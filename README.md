@@ -9,6 +9,9 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 ## Documentos principales
 - [Índice editorial canónico de seis partes y treinta secciones](docs/book/INDEX.md)
 - [Manuscrito en migración editorial](docs/book/partes/)
+- [Manifiesto canónico de 30 secciones](docs/book/sections_manifest.json)
+- [Índice de las 18 fichas técnicas](docs/book/technical-installations/INDEX.md)
+- [Generador del manuscrito y JSON](scripts/build_book.py)
 - [Manuscrito completo](ESPANA_2045_LIBRO_COMPLETO.md)
 - [Arquitectura modular actual](modulos/00_INDICE_Y_ARQUITECTURA.md)
 - [Manifiesto de contenido y correspondencias](docs/architecture/CONTENT_MANIFEST.md)
@@ -25,9 +28,9 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Modelo financiero base (datos)](technical/finance/baseline.json)
 
 ## Estructura documental
-El índice y los módulos Markdown contienen **5 partes y 11 módulos**. La especificación JSON contiene **6 partes y 30 secciones**, incluida una Parte VI de anexos y fuentes. Son niveles de granularidad diferentes; no deben tratarse como recuentos equivalentes. La correspondencia y las decisiones pendientes están documentadas en `docs/architecture/CONTENT_MANIFEST.md`.
+Los **11 módulos heredados** siguen conservados como fuentes de trabajo. La nueva arquitectura editorial adopta **6 partes y 30 secciones**, cuya lista maestra es `docs/book/sections_manifest.json`. El manuscrito completo y la especificación JSON se compilan desde esos 30 archivos mediante `scripts/build_book.py`; se mantienen los metadatos editoriales y el formato de maquetación.
 
-El catálogo enumera actualmente **18 tipos de plantas e instalaciones**, con identificadores heredados no consecutivos. No se inventará una instalación número 19 para completar el recuento.
+El catálogo conserva **18 identificadores de instalaciones no consecutivos**. Las 18 fichas individuales clasifican función, entradas/salidas, madurez, KPI, riesgos y puertas de inversión; no representan proyectos ejecutivos.
 
 ## Estado de consolidación
 Consulta [docs/audit/BASELINE.md](docs/audit/BASELINE.md), el [registro de afirmaciones](technical/reviews/CLAIMS_REGISTER.md) y la [primera auditoría factual](docs/audit/INITIAL_FACT_CHECK_2026-12.md). La verificación científica, económica, territorial y jurídica sigue en curso.
