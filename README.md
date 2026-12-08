@@ -77,3 +77,25 @@ Nueva línea conceptual en la rama de investigación:
 - [Calculadora reproducible de cartera](scripts/eir_portfolio_model.py)
 
 Los escenarios financieros son cribado aritmético y excluyen generación renovable, grandes refuerzos de red y OPEX. No son presupuestos llave en mano ni una autorización de inversión.
+
+
+### EIR-01 — Ingeniería conceptual FEED
+
+- [EIR-01A — Captación marina e hidráulica](docs/research/EIR_07_FEED_HYDRAULICS.md)
+- [EIR-01B — Secciones, cisternas y crecimiento vertical](docs/research/EIR_08_STRUCTURAL_SECTIONS.md)
+- [EIR-01C — Simulación horaria 8.760 h](docs/research/EIR_09_HOURLY_MODEL.md)
+- [Referencia hidráulica](technical/engineering/eir_hydraulic_reference.json)
+- [Referencia estructural](technical/engineering/eir_structural_reference.json)
+- [Calculadora hidráulica](scripts/eir_hydraulic_screen.py)
+- [Calculadora hidrostática](scripts/eir_structural_screen.py)
+- [Simulador horario](scripts/eir_hourly_simulator.py)
+
+Comandos reproducibles:
+```bash
+python scripts/eir_hydraulic_screen.py
+python scripts/eir_structural_screen.py
+python scripts/eir_hourly_simulator.py
+python -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+Los modelos son prototipos transparentes de cribado. El perfil horario sintético no representa el clima de ningún municipio ni sustituye datos meteorológicos, curvas de fabricante, estudios geotécnicos o ingeniería firmada.
