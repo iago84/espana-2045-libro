@@ -66,3 +66,11 @@ def test_all_audit_packages_are_linked_and_present():
     assert all((research / name).is_file() for name in required)
     plan = (research / "VALIDATION_PLAN.md").read_text(encoding="utf-8")
     assert all(name in plan for name in required)
+
+
+def test_claims_audit_json_has_unique_ids_and_required_fields():
+    audit = json.loads((ROOT / "technical/reviews/claims-audit-v1.json").read_text(encoding="utf-8"))
+    ids = [claim["id"] for claim in audit["claims"]]
+    assert len(ids) == len(set(ids))
+    assert len(ids) >= 10
+    assert all(claim.get("topic") and claim.get("claim") and claim.get("status") for claim in audit["claims"])
