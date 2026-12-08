@@ -31,7 +31,7 @@ class BuildBookTests(unittest.TestCase):
         self.assertNotIn("# Legacy title", body)
         self.assertIn("#### Subheading", body)
         self.assertIn("##### Detail", body)
-        self.assertNotIn("### Subheading", body)
+        self.assertNotIn("### Subheading", body.splitlines())
 
     def test_markdown_to_text_keeps_links_tables_and_math_content(self) -> None:
         sample = "# Heading\n\n**Bold** [source](https://example.org)\n\n| A | B |\n|---|---|\n| 1 | 2 |"
