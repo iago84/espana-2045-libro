@@ -26,9 +26,8 @@ DEFAULT = {
 
 
 def _validate_config(c: dict) -> None:
-    positive = ("pv_mw", "wind_mw", "ro_capacity_m3_day", "ro_kwh_m3",
-                "water_storage_m3", "electrolyser_mw", "electrolyser_kwh_kg",
-                "h2_storage_kg", "bess_mwh")
+    positive = ("ro_capacity_m3_day", "ro_kwh_m3", "water_storage_m3",
+                "electrolyser_kwh_kg", "h2_storage_kg", "bess_mwh")
     for key in positive:
         if float(c[key]) <= 0:
             raise ValueError(f"{key} must be > 0")
@@ -42,7 +41,8 @@ def _validate_config(c: dict) -> None:
             raise ValueError(f"{key} must be within (0, 1]")
     if c["bess_min_soc_fraction"] > c["bess_initial_fraction"]:
         raise ValueError("Initial BESS SOC cannot be below minimum SOC")
-    if min(float(c["bess_mw"]), float(c["grid_import_limit_mw"]),
+    if min(float(c["pv_mw"]), float(c["wind_mw"]), float(c["electrolyser_mw"]),
+           float(c["bess_mw"]), float(c["grid_import_limit_mw"]),
            float(c["other_load_mw"])) < 0:
         raise ValueError("Power limits and fixed load cannot be negative")
 
