@@ -9,7 +9,7 @@ En ingeniería energética no basta con sumar megavatios; hay que respetar la **
 En el sistema de *España 2045*, el objetivo no es obtener "energía gratis", sino **convertir excedentes renovables de bajo coste marginal o baja demanda instantánea en recursos almacenables y útiles**:
 1. **Agua dulce** (almacenada en depósitos/embalses o usada directamente).
 2. **Energía eléctrica firme** (mediante bombeo hidroeléctrico reversible).
-3. **Vectores químicos / gases** (hidrógeno verde, oxígeno aprovechado, e-metano/biometano, amoníaco verde).
+3. **Vectores químicos / gases** (hidrógeno renovable y derivados; el oxígeno es un subproducto estequiométrico potencial, no un suministro útil asegurado).
 4. **Reúso en cascada** (aprovechando cada metro cúbico y cada flujo térmico/material antes de su retorno ambiental).
 
 ---
