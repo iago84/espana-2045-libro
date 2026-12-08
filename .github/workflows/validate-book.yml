@@ -10,7 +10,7 @@ on:
       - main
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   editorial-build:
@@ -32,6 +32,8 @@ jobs:
         run: python scripts/finance_baseline.py
       - name: Run unit tests
         run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Check generated changes
+        run: git diff --check
       - name: Upload generated edition for editorial review
         uses: actions/upload-artifact@v4
         with:
@@ -43,3 +45,13 @@ jobs:
             docs/book/technical-installations/
           if-no-files-found: error
           retention-days: 7
+      - name: Commit generated manuscript and layout JSON to this working branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/docs/consolidacion-editorial-v3'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ESPANA_2045_LIBRO_COMPLETO.md ESPANA_2045_spec_maquetacion.json
+          if ! git diff --cached --quiet; then
+            git commit -m "build(editorial): refresh consolidated manuscript and layout JSON"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
