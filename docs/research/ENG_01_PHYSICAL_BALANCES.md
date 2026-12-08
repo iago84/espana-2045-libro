@@ -18,10 +18,10 @@ Datos de referencia:
 Energía potencial:
 `E = ρ · g · h · V`
 
-`E = 1.000 × 9,81 × 200 × 50.000 = 981.000.000.000 J`
+`E = 1.000 × 9,81 × 200 × 50.000 = 98.100.000.000 J`
 
 Conversión a MWh:
-`981.000.000.000 / 3.600.000.000 = 272,5 MWh`
+`98.100.000.000 / 3.600.000.000 = 27,25 MWh`
 
 **Resultado:** el valor correcto para estos datos es **27,25 MWh**. Con un rendimiento turbina-generador del 78%, la energía eléctrica bruta sería aproximadamente **21,26 MWh**, antes de auxiliares y pérdidas hidráulicas adicionales. El valor no representa eficiencia de ciclo completo: para calcular round-trip hacen falta energía eléctrica de bombeo consumida y energía eléctrica neta devuelta.
 
