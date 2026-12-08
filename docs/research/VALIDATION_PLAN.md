@@ -95,3 +95,10 @@ No se avanzará una puerta por el mero hecho de que existan archivos o tests est
 - [01F Bombeo reversible 50.000 m³ / 200 m](PLANT_01_DESIGN_BASIS_PUMPED_HYDRO.md)
 
 Estas bases son escenarios de prefactibilidad y no constituyen CAPEX validado, emplazamientos ni proyectos autorizados.
+
+
+## Integración de sistema — SYS-01
+
+- [SYS-01 — Balance integrado Agua–Solar–Hidrógeno–Bombeo](SYS_01_INTEGRATED_WATER_SOLAR_HYDROGEN_PUMPED_STORAGE.md)
+
+Primera conclusión de compatibilidad: las bases nominales de electrólisis (11.538 t H₂/año), expedición (660 t/año), buffer (10 t) y desalación (6,935 hm³/año) no están equilibradas entre sí. El informe cuantifica los desajustes, fija la frontera de balance y especifica el protocolo de modelización horaria. No contiene aún perfiles meteorológicos reales ni un despacho horario validado.
