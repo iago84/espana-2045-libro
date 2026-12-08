@@ -17,6 +17,8 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Primera auditoría factual y de balances](docs/audit/INITIAL_FACT_CHECK_2026-12.md)
 - [Análisis de cobertura y lagunas 5/11 frente a 6/30](docs/audit/STRUCTURE_CONTENT_GAP_ANALYSIS.md)
 - [Revisión técnica inicial del ciclo físico](technical/reviews/ENGINEERING_REVIEW_CYCLE_PHYSICAL.md)
+- [Auditoría financiera inicial](technical/reviews/FINANCIAL_MODEL_AUDIT.md)
+- [Modelo financiero base (datos)](technical/finance/baseline.json)
 
 ## Estructura documental
 El índice y los módulos Markdown contienen **5 partes y 11 módulos**. La especificación JSON contiene **6 partes y 30 secciones**, incluida una Parte VI de anexos y fuentes. Son niveles de granularidad diferentes; no deben tratarse como recuentos equivalentes. La correspondencia y las decisiones pendientes están documentadas en `docs/architecture/CONTENT_MANIFEST.md`.
@@ -39,6 +41,8 @@ Requiere Python 3.10+ y biblioteca estándar:
 
 ```bash
 python scripts/validate_book.py
+python scripts/finance_baseline.py
+python -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
 El validador comprueba la coherencia del inventario y los recuentos documentales. No certifica la veracidad científica ni económica de las afirmaciones. Su ejecución en un checkout local sigue pendiente.
