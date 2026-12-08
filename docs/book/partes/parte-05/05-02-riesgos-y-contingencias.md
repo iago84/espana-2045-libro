@@ -1,23 +1,42 @@
 <!-- ESPAÑA 2045 | sección 5.2 | fuente original: modulos/10_MODULO_5_1_MATRIZ_RIESGOS_CONTINGENCIAS.md -->
-<!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
+<!-- Copia de trabajo desde el módulo fuente; el módulo original permanece intacto. -->
 
-# Sección 5.2
+# Sección 5.2 — Matriz de riesgos estructurales y contingencias
 
+Un programa de transformación de veinte años estará expuesto a fricciones políticas, sociales, económicas, tecnológicas y físicas. La matriz siguiente conserva los ocho riesgos identificados en el manuscrito original, pero sus probabilidades y niveles de impacto deberán convertirse en estimaciones explícitas y revisables. Por ahora son una primera clasificación cualitativa.
 
-Ningún plan de transformación a 20 años fracasa en el papel; fracasa en la fricción con la realidad política, social, económica y física. A continuación se sistematizan los ocho riesgos críticos de *España 2045* con sus mecanismos preventivos y planes de contingencia.
+| Riesgo | Probabilidad inicial | Impacto inicial | Prevención propuesta | Contingencia y límites |
+|---|---|---|---|---|
+| Bloqueo regulatorio y litigiosidad territorial | Alta | Crítico | Planificación temprana, evaluación ambiental, participación territorial y coordinación entre administraciones | Mediación técnica, revisión de alternativas y aplicación de procedimientos sectoriales; utilidad pública y ocupación solo conforme a ley, con causa, necesidad e indemnización |
+| Captura de rentas por oligopolios o fondos | Media | Crítico | Transparencia de beneficiarios efectivos, licitación abierta, límites a rentas, control de concesiones y auditoría | Aplicar cláusulas contractuales y remedios previstos en la ley; no presumir rescate o reversión sin procedimiento |
+| Inercia y resistencia administrativa | Alta | Alto | Formación, simplificación, interoperabilidad, capacidad técnica y métricas de servicio | Pilotos con evaluación independiente y escalado solo si demuestran resultados |
+| Rechazo social local | Alta | Alto | Zonificación ambiental, alternativas de emplazamiento, información temprana, participación y distribución transparente de beneficios | Rediseñar o reubicar proyectos si el impacto no resulta aceptable o legalmente compatible |
+| Sobrecostes y cuellos de botella de suministro | Media | Alto | Diversificación de proveedores, contratos con hitos, análisis de mercado y reservas razonables | Reprogramar inversiones, revisar especificaciones y priorizar proyectos que superen las puertas de viabilidad |
+| Sequías extremas antes de completar infraestructuras | Alta | Alto | Gestión de demanda, reducción de pérdidas, reutilización segura, planificación por cuenca y planes de sequía | Medidas de emergencia dentro de los planes hidrológicos y de protección civil; no depender solo de desalación móvil |
+| Ruptura del consenso político | Media | Crítico | Publicación de datos, evaluación independiente, acuerdos interadministrativos y rendición de cuentas | Mantener obligaciones legales y contratos válidos; someter cambios de política a procedimientos democráticos y jurídicos |
+| Ciberataques a infraestructuras críticas | Media | Crítico | Arquitectura de seguridad, segmentación, gestión de identidades, copias, ejercicios y continuidad manual | Aislamiento controlado, respuesta coordinada, recuperación segura y comunicación a autoridades competentes |
 
----
+### 1. Registro operativo del riesgo
 
-### Matriz de Evaluación y Mitigación
+Cada riesgo deberá tener un propietario, indicadores de alerta, probabilidad estimada, impacto, exposición financiera, controles, plan de continuidad, recursos necesarios y fecha de revisión. La matriz no se considerará completa mientras solo contenga etiquetas cualitativas.
 
-| Riesgo Crítico | Probabilidad | Impacto | Estrategia de Mitigación Preventiva | Plan de Contingencia Activo |
-| :--- | :--- | :--- | :--- | :--- |
-| **1. Bloqueo regulatorio y litigiosidad territorial** | Alta | Crítico | Ley Marco de Infraestructuras Estratégicas; ventanilla única; compensación fiscal directa a municipios productores | Uso de los procedimientos de utilidad pública previstos en la legislación sectorial, con causa, necesidad de ocupación, indemnización y control judicial; mediación técnica y acuerdos de cooperación administrativa dentro de las competencias aplicables |
-| **2. Captura de rentas por oligopolios o fondos** | Media | Crítico | Contratos concesionales con rentabilidad regulada (cap); participación accionarial pública en nodos críticos | Rescate concesional por incumplimiento y operación directa mediante empresa pública estratégica |
-| **3. Inercia y resistencia interna en la Administración** | Alta | Alto | Carrera profesional vinculada a evaluación de desempeño; formación digital obligatoria; tramitación con plazos máximos, transparencia y garantías ambientales | Despliegue piloto en agencias autónomas ágiles y escalado progresivo por resultados |
-| **4. Rechazo social local ("Renovables sí, pero no así")** | Alta | Alto | Zonificación ambiental previa; prioridad en suelos degradados/industriales; tarifas eléctricas locales reducidas | Participación ciudadana vinculante y canon directo anual para servicios del municipio anfitrión |
-| **5. Sobrecostes y cuellos de botella en cadena de suministro** | Media | Alto | Contratos marco plurianuales; fabricación nacional/europea de electrolizadores, turbinas y membranas | Reprogramación de fases y priorización de proyectos con mayor retorno energético/hídrico |
-| **6. Sequías extremas antes de completar infraestructuras** | Alta | Alto | Aceleración inmediata de regeneración terciaria urbana y riego por goteo sensorizado en Fase 1 | Activación de reservas estratégicas, desalinizadoras móviles y Banco Nacional de Despensa |
-| **7. Ruptura del consenso político tras elecciones** | Media | Crítico | Blindaje jurídico de la Fundación Nacional; publicación abierta de auditorías; pactos autonómicos transversales | Continuidad operativa vía convenios universitarios, fondos europeos comprometidos y sociedad civil |
-| **8. Ciberataques a infraestructuras críticas digitalizadas** | Media | Crítico | Arquitectura *Zero-Trust*; SOC nacional coordinado con CCN-CERT; respaldo analógico/manual de emergencia | Aislamiento automático de nodos afectados y operación en modo isla local |
+### 2. Riesgos transversales
 
+Además de los ocho riesgos anteriores, el programa deberá examinar:
+
+- variaciones sostenidas de coste de capital y disponibilidad de financiación;
+- escasez de personal técnico y capacidad industrial;
+- dependencia de materias primas y componentes importados;
+- cambios regulatorios nacionales y europeos;
+- litigios ambientales y conflictos de uso del agua y suelo;
+- eventos climáticos compuestos y fallos de infraestructuras interdependientes;
+- riesgo de demanda insuficiente para hidrógeno, derivados o agua producida;
+- pasivos de desmantelamiento y reposición.
+
+### 3. Reglas de activación
+
+Los planes de contingencia deberán activarse por umbrales medibles y previamente publicados. No bastará una declaración política de emergencia. Las decisiones deben tener base legal, autoridad competente, duración, proporcionalidad, revisión y mecanismos de recurso.
+
+### 4. Criterio de aceptación
+
+La matriz quedará cerrada cuando todos los riesgos materiales tengan propietario, indicadores tempranos, análisis cuantitativo, coste de mitigación, contingencia jurídicamente viable y prueba periódica de continuidad.
