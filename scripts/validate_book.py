@@ -197,7 +197,7 @@ def main() -> int:
     read(ROADMAP, errors)
     read(CLAIMS, errors)
     read(FACT_CHECK, errors)
-    read(README, errors)
+    readme_text = read(README, errors)
 
     if content_manifest and ("6 partes / 30 secciones" not in content_manifest or "5 partes y 11 módulos" not in content_manifest):
         errors.append("Content manifest must document both inherited and canonical structural baselines")
@@ -210,7 +210,7 @@ def main() -> int:
         "docs/book/technical-installations/INDEX.md",
         "scripts/build_book.py",
     ):
-        if link not in README:
+        if link not in readme_text:
             errors.append(f"README does not link to {link}")
 
     if errors:
