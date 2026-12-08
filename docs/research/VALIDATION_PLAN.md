@@ -102,3 +102,20 @@ Estas bases son escenarios de prefactibilidad y no constituyen CAPEX validado, e
 - [SYS-01 — Balance integrado Agua–Solar–Hidrógeno–Bombeo](SYS_01_INTEGRATED_WATER_SOLAR_HYDROGEN_PUMPED_STORAGE.md)
 
 Primera conclusión de compatibilidad: las bases nominales de electrólisis (11.538 t H₂/año), expedición (660 t/año), buffer (10 t) y desalación (6,935 hm³/año) no están equilibradas entre sí. El informe cuantifica los desajustes, fija la frontera de balance y especifica el protocolo de modelización horaria. No contiene aún perfiles meteorológicos reales ni un despacho horario validado.
+
+
+## Programa EIR — Estaciones Intermodales de Recursos (8-12-2026)
+
+Se abre una línea de ingeniería conceptual transversal para integrar agua, energía, hidrógeno, almacenamiento, captación distribuida y logística:
+- [EIR-00 — Concepto maestro](EIR_00_CONCEPT_MASTER.md)
+- [EIR-ARCH — Arquitectura, muelles y crecimiento vertical](EIR_01_ARCHITECTURE.md)
+- [EIR-FLOW — Diagramas y balances](EIR_02_FLOW_BALANCES.md)
+- [EIR-SCALE — Tipologías y escalado](EIR_03_SCALE_CATALOGUE.md)
+- [EIR-AUTONOMY — Microred y resiliencia](EIR_04_AUTONOMY_MICROGRID.md)
+- [EIR-ECONOMICS — CAPEX y cartera preliminar](EIR_05_ECONOMICS_PORTFOLIO.md)
+- [EIR-DECISIONS — Decisiones y riesgos](EIR_06_DECISIONS_AND_RISKS.md)
+- Modelo reproducible: `technical/finance/eir_portfolio_scenarios.json` y `scripts/eir_portfolio_model.py`; test: `tests/test_eir_portfolio_model.py`.
+
+**Resultado inicial:** se han definido cuatro escalas S/M/I/X, arquitectura por bandas, estadio-cisterna compartimentado, captación marina multirramal como alternativa a comparar, microred con cargas prioritarias y escenarios del 1/5/10% de la envolvente 380.000 M€. El conteo de conjuntos no incluye generación renovable, refuerzos de red ni OPEX; por tanto no equivale a estaciones autónomas financiables.
+
+**Estado:** concepto 0.1. Pendiente de validación hidráulica marina, geotecnia/estructura, modelo horario 8.760 h, evaluación ambiental, ingeniería de seguridad, cotizaciones EPC, GIS y demanda/ofertas de compra. No avanzar a FEED ni asignar ubicaciones sin superar las puertas G0–G3.
