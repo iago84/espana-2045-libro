@@ -84,7 +84,7 @@ def test_grid_outage_and_empty_battery_create_unserved_electricity():
 def test_battery_discharge_respects_efficiency_and_soc():
     result = simulate(
         config=config(other_load_mw=0, bess_mw=2, bess_mwh=4,
-                      bess_initial_fraction=0.5,
+                      bess_initial_fraction=0.75,
                       bess_discharge_efficiency=0.8),
         profiles=profile(other_load_mw=2),
     )
