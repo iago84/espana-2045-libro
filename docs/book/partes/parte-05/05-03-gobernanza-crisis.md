@@ -57,3 +57,13 @@ Los aprendizajes se incorporarán a planes y presupuestos ordinarios. Las medida
 ### 7. Indicadores de continuidad
 
 Tiempo de recuperación; duración de interrupción; población afectada; suministro mínimo garantizado; disponibilidad de activos; incidentes cibernéticos; autonomía de respaldo; cumplimiento de ejercicios; tiempo de notificación; coste de respuesta; y porcentaje de recomendaciones de auditoría implantadas.
+
+### 8. Marco normativo de referencia
+
+El diseño y la activación de planes deberán revisarse, entre otras normas, a la luz de la Ley 17/2015 del Sistema Nacional de Protección Civil, la Ley 36/2015 de Seguridad Nacional y la normativa sectorial de energía, agua, salud, medio ambiente y seguridad industrial. La contratación de emergencia no es una excepción general: se aplicarán los supuestos de la Ley 9/2017 y sus límites, motivación y controles.
+
+Fuentes oficiales:
+- Ley 17/2015: https://www.boe.es/eli/es/l/2015/07/09/17/con
+- Ley 36/2015: https://www.boe.es/eli/es/l/2015/09/28/36/con
+- Ley 9/2017: https://www.boe.es/eli/es/l/2017/11/08/9/con
+- Ley 40/2015: https://www.boe.es/eli/es/l/2015/10/01/40/con
