@@ -38,8 +38,8 @@
 | Multiplicador agregado >3,1x | Módulo 4.2 | Método de agregación, doble contabilización y evidencia causal | Modelo macroeconómico documentado | Pendiente |
 | Liberar 18.000–25.000 M€/año mediante reasignación del 3–4% | Módulo 4.1 | Base presupuestaria, perímetro, partidas realmente discrecionales y coste de oportunidad | IGAE / Presupuestos Generales / AIReF | Pendiente |
 | Deuda pública ≤60% PIB en 2045 | Módulos 4.2 y 5.2 | Trayectoria de saldo primario, crecimiento, tipos, deuda inicial y shocks | Banco de España / AIReF / Comisión Europea + modelo fiscal | Pendiente |
-| Agua desalinizada y regenerada >3.500 hm³/año | Módulo 4.2 | Separar desalación y regeneración, capacidad instalada y producción efectiva | MITECO / organismos de cuenca / operadores | Pendiente |
-| Cuota ferroviaria de mercancías ≥20% | Módulos 3.2 y 4.2 | Definición modal, toneladas-km y comparabilidad territorial | MITMA / Eurostat | Pendiente |
+| Agua desalinizada y regenerada >3.500 hm³/año | Módulo 4.2 | Separar producción desalada, reutilización efectiva, capacidad instalada y usos; MITECO comunicó ~400 hm³/año reutilizados en 2024 | MITECO / organismos de cuenca / operadores | En revisión; objetivo no validado |
+| Cuota ferroviaria de mercancías ≥20% | Módulos 3.2 y 4.2 | Definir denominador y perímetro; OTLE publica 2,8% ferroviario en 2023 y 4% en comparación 2022 | Ministerio de Transportes / OTLE / Eurostat | Línea base contextual verificada; objetivo 20% pendiente de viabilidad |
 
 ## D. Reglas para cerrar una fila
 
@@ -88,3 +88,10 @@ Un componente comercial no convierte automáticamente en comercial una instalaci
 - Cuota ferroviaria 20%: objetivo sin línea base comparable todavía.
 - Los valores de población, deuda, I+D y dependencia energética no pertenecen al mismo año estadístico; el manuscrito debe declarar un año de referencia por indicador en vez de presentarlos como una sola fotografía homogénea.
 
+
+
+### Actualización de agua y ferrocarril (corte 2026-12-08)
+
+- **Reutilización de agua:** MITECO comunica aproximadamente 400 hm³/año de agua reutilizada. Este dato no valida la meta combinada de >3.500 hm³/año: desalación y regeneración deben desglosarse y medirse como producción y uso efectivo. Fuente: https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/reutilizacion-aguas-depuradas/reutilizacion-del-agua-en-el-ambito-nacional.html
+- **Suministro urbano:** el INE registra 4.267 hm³ suministrados a redes públicas urbanas en 2024. No es el consumo total de agua nacional ni un denominador válido para toda la meta de desalación/regeneración. Fuente: https://www.ine.es/dyngs/Prensa/ESSA2024.htm
+- **Ferrocarril de mercancías:** OTLE informa de 2,8% ferroviario en el transporte terrestre de mercancías en 2023; la comparación internacional disponible para 2022 indicaba 4% en España y 17% en UE-27. El 4% requiere año y unidad; el objetivo 20% exige definición de denominador y análisis de capacidad/infraestructura. Fuente: https://cdn.transportes.gob.es/portal-web-otle/media/document/informe_anual_2024_%28abril_2025%29.pdf
