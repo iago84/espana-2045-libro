@@ -1,0 +1,68 @@
+"""Regression checks for the ESPAÑA 2045 research audit artifacts."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_pumped_hydro_reference_balance_is_dimensionally_correct():
+    rho = 1_000  # kg/m3
+    gravity = 9.81  # m/s2
+    head = 200  # m
+    volume = 50_000  # m3
+    potential_mwh = rho * gravity * head * volume / 3_600_000_000
+    gross_electric_mwh = potential_mwh * 0.78
+
+    assert potential_mwh == 27.25
+    assert round(gross_electric_mwh, 3) == 21.255
+
+
+def test_hydrogen_stoichiometric_reference_balance():
+    electricity_kwh = 30_000
+    specific_consumption_kwh_per_kg = 52
+    hydrogen_kg = electricity_kwh / specific_consumption_kwh_per_kg
+
+    assert round(hydrogen_kg, 1) == 576.9
+    assert round(hydrogen_kg * 8 / 1_000, 2) == 4.62  # tonnes of theoretical O2
+    assert round(hydrogen_kg * 9 / 1_000, 2) == 5.19  # tonnes of stoichiometric water
+
+
+def test_financial_baseline_totals_and_funding_are_reconciled():
+    baseline = json.loads((ROOT / "technical/finance/baseline.json").read_text(encoding="utf-8"))
+    axes = baseline["axes"]
+    total = sum(axis["investment_total_m_eur"] for axis in axes)
+    funded_axes = [axis for axis in axes if axis["funding"]]
+    allocated = sum(axis["investment_total_m_eur"] for axis in funded_axes)
+    reserve = next(axis for axis in axes if axis["id"] == "contingency_reserve")
+
+    assert total == 380_000
+    assert allocated == 360_000
+    assert reserve["investment_total_m_eur"] == 20_000
+    assert reserve["funding"] == []
+
+
+def test_all_18_installations_remain_explicitly_unvalidated():
+    catalog = json.loads((ROOT / "technical/plants/catalog-index.json").read_text(encoding="utf-8"))
+    assert catalog["count"] == 18
+    assert len(catalog["items"]) == 18
+    assert all("preliminary-structural-review-only" in item["evidence_status"] for item in catalog["items"])
+    assert all("project maturity not established" in item["maturity"] for item in catalog["items"])
+
+
+def test_all_audit_packages_are_linked_and_present():
+    required = [
+        "SCI_01_CLAIMS_AUDIT.md",
+        "ENG_01_PHYSICAL_BALANCES.md",
+        "PLANT_01_18_INSTALLATIONS_AUDIT.md",
+        "FIN_01_FINANCIAL_MODEL_RECONCILIATION.md",
+        "GIS_01_TERRITORIAL_SCREENING.md",
+        "LEG_01_LEGAL_COMPETENCE_MATRIX.md",
+        "ED_01_EDITORIAL_AUDIT.md",
+        "PDF_01_PRODUCTION_BLOCKERS.md",
+    ]
+    research = ROOT / "docs/research"
+    assert all((research / name).is_file() for name in required)
+    plan = (research / "VALIDATION_PLAN.md").read_text(encoding="utf-8")
+    assert all(name in plan for name in required)
