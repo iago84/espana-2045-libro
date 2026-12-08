@@ -7,6 +7,8 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 > **Estado editorial:** en consolidación. Los documentos y cifras actuales son material de trabajo; no deben interpretarse como una propuesta oficial ni como datos auditados en su totalidad.
 
 ## Documentos principales
+- [Índice editorial canónico de seis partes y treinta secciones](docs/book/INDEX.md)
+- [Manuscrito en migración editorial](docs/book/partes/)
 - [Manuscrito completo](ESPANA_2045_LIBRO_COMPLETO.md)
 - [Arquitectura modular actual](modulos/00_INDICE_Y_ARQUITECTURA.md)
 - [Manifiesto de contenido y correspondencias](docs/architecture/CONTENT_MANIFEST.md)
