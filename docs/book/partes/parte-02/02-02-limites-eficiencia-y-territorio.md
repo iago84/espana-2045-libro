@@ -1,8 +1,7 @@
 <!-- ESPAÑA 2045 | sección 2.2 | fuente original: modulos/05_MODULO_2_2_LIMITES_EFICIENCIA_ZONIFICACION.md -->
-<!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
+<!-- Copia de trabajo desde el módulo fuente; el módulo original permanece intacto. -->
 
-# Sección 2.2
-
+# Sección 2.2 — Límites operativos, eficiencia y zonificación
 
 ### 1. Restricciones reales que determinan la viabilidad de cada proyecto
 Un plan serio no oculta las fricciones técnicas. En el ciclo Sol–Agua–Aire–Hidrógeno–Bombeo–Reúso existen cuatro restricciones decisivas que deben resolverse en el diseño de cada planta:
@@ -40,4 +39,20 @@ Un plan serio no oculta las fricciones técnicas. En el ciclo Sol–Agua–Aire�
 * **Meseta y Valle del Ebro:** Gran recurso solar y eólico y extensas superficies agrarias. Prioridad a **generación renovable**, **aprovechamiento/ampliación de bombeo hidroeléctrico** en embalses, **biometano/fertilizantes verdes** a partir de residuos agroganaderos y **modernización de regadíos**.
 * **Cornisa Cantábrica y Atlántica:** Mayor pluviosidad, relieve pronunciado y tradición hidroeléctrica, forestal, láctea y portuaria. Prioridad a **bombeo hidroeléctrico reversible**, **eólica (terrestre y marina)**, **biomasa/biogás circular**, **puertos verdes** (electrificación de muelles e $H_2$/amoníaco marítimo) y **reúso industrial**.
 * **Canarias:** Sistemas eléctricos aislados con alto coste de importación de combustibles y escasez hídrica. Prioridad a **hibridación eólica-solar-hidrobombeo**, **desalinización renovable**, **almacenamiento** y **movilidad limpia**.
+
+### 4. Condiciones de emplazamiento y evidencia pendiente
+
+La zonificación de macrorregiones es una hipótesis de cribado, no una selección de parcelas ni una declaración de viabilidad. Ninguna ubicación se presentará como apta hasta disponer de coordenadas, recurso, demanda, titularidad y clasificación del suelo, capacidad de acceso eléctrico, balance hídrico, evaluación ambiental y órganos competentes.
+
+Para cada alternativa se documentarán, como mínimo: recurso renovable; capacidad y coste de conexión; disponibilidad de agua y autorización; impactos sobre hábitats y paisaje; riesgos climáticos; accesos logísticos; demanda u offtake; CAPEX/OPEX; permisos; aceptación social; y comparación con otras ubicaciones y con la opción cero.
+
+Los mapas nacionales y autonómicos servirán para el cribado inicial, pero no sustituirán estudios de parcela ni autorizaciones sectoriales. En particular, la capacidad de acceso publicada por el gestor de red es información orientativa: prevalecerán las condiciones del estudio específico y la autorización del proyecto.
+
+### 5. Restricciones ambientales y regulatorias
+
+La selección de ubicaciones deberá respetar los planes hidrológicos de cada demarcación, la normativa de aguas, costas y vertidos, la evaluación ambiental estratégica y de proyectos, la Red Natura 2000, el planeamiento urbanístico y los instrumentos autonómicos de ordenación territorial. La etiqueta de suelo degradado no elimina por sí misma obligaciones ambientales, derechos de propiedad, contaminación del suelo ni restricciones patrimoniales.
+
+### 6. Criterio de aceptación
+
+La zonificación se considerará defendible solo cuando cada alternativa esté respaldada por datos oficiales fechados, un balance de recursos, un mapa de restricciones, una evaluación de red, una estimación económica preliminar, permisos identificados y una comparación transparente de alternativas.
 
