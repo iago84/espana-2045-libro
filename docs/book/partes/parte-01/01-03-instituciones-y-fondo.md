@@ -10,18 +10,18 @@ En España, los grandes planes estratégicos suelen fracasar no por errores de d
 ---
 
 ### 2. La Fundación Nacional de Prospectiva y Ejecución (*Think-and-Do Tank*)
-Se constituye una entidad con personalidad jurídica independiente de los partidos políticos y de la coyuntura gubernamental:
+Se propone estudiar una entidad técnica independiente de los partidos y de la coyuntura gubernamental. Su naturaleza, adscripción, competencias, financiación y controles deberán definirse legalmente. Si adopta forma de fundación del sector público estatal, no podrá ejercer potestades públicas ni asumir competencias administrativas propias salvo habilitación legal expresa.
 
 * **Patronato plural y rotativo:** Integrado por representantes de universidades públicas y centros de investigación (CSIC, CIEMAT, centros tecnológicos sectoriales), expertos independientes de reconocido prestigio y representantes de la sociedad civil y el mundo rural, con mandatos escalonados de 6 años y estrictas incompatibilidades partidistas.
-* **Doble función (*Think & Do*):**
-  1. *Think:* Mantener el catálogo nacional de datos abiertos (`DATA/`), modelizar escenarios macroeconómicos y auditar por pares todas las políticas sectoriales.
-  2. *Do:* Gestionar convocatorias de proyectos piloto, oficinas técnicas de apoyo a municipios y cooperativas, y ventanillas de cofinanciación europea y privada.
+* **Funciones técnicas propuestas:**
+  1. *Think:* mantener el catálogo de datos abiertos, modelizar escenarios y publicar evaluaciones independientes.
+  2. *Do:* prestar asistencia técnica, coordinar pilotos y facilitar información a municipios y cooperativas. La gestión de subvenciones, contratación, autorizaciones o fondos públicos solo podrá realizarse si existe habilitación legal y se respetan los controles y procedimientos aplicables.
 * **Trazabilidad y Licencia Abierta:** Ninguna cifra o proyección entra en el plan sin una fuente primaria verificable (INE, Banco de España, MITECO, MAPA, Eurostat). Todos los datasets, modelos y evaluaciones se publican bajo licencia abierta para auditoría ciudadana en tiempo real.
 
 ---
 
 ### 3. El Fondo de Bienes Productivos de la Nación
-Inspirado en el Eje 4 de Economía de *Galicia 2045* y en los fondos soberanos de riqueza productiva (como el modelo noruego o de Singapur adaptado al territorio), el Estado y las Comunidades Autónomas reorganizan sus activos bajo un vehículo profesionalizado:
+Se propone evaluar un Fondo de Bienes Productivos de la Nación como vehículo de inversión y gestión de activos públicos. Antes de constituirlo deberán definirse su forma jurídica, titularidad de activos, competencias estatales y autonómicas, mandato, supervisión, reglas de inversión, política de dividendos y controles parlamentarios y financieros. Las referencias internacionales son inspiración, no modelos jurídicos directamente trasplantables.
 
 1. **Inventario y saneamiento:** Auditoría integral de empresas públicas, suelo industrial, suelo agrario abandonado, concesiones hidroeléctricas revertidas y activos logísticos. Fusión o cierre de entidades duplicadas o deficitarias sin función estratégica.
 2. **Concentración en sectores soberanos:** Reinversión del capital en cuatro activos físicos críticos:
