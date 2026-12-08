@@ -15,6 +15,7 @@ Proyecto editorial de prospectiva nacional con horizonte 2045. El manuscrito abo
 - [Especificación de maquetación](ESPANA_2045_spec_maquetacion.json)
 - [Registro de afirmaciones](technical/reviews/CLAIMS_REGISTER.md)
 - [Primera auditoría factual y de balances](docs/audit/INITIAL_FACT_CHECK_2026-12.md)
+- [Revisión técnica inicial del ciclo físico](technical/reviews/ENGINEERING_REVIEW_CYCLE_PHYSICAL.md)
 
 ## Estructura documental
 El índice y los módulos Markdown contienen **5 partes y 11 módulos**. La especificación JSON contiene **6 partes y 30 secciones**, incluida una Parte VI de anexos y fuentes. Son niveles de granularidad diferentes; no deben tratarse como recuentos equivalentes. La correspondencia y las decisiones pendientes están documentadas en `docs/architecture/CONTENT_MANIFEST.md`.
