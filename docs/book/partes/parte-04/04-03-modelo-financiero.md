@@ -1,35 +1,77 @@
 <!-- ESPAÑA 2045 | sección 4.3 | fuente original: modulos/09_MODULO_4_2_MODELO_FINANCIERO_20_ANOS.md -->
-<!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
+<!-- Copia de trabajo desde el módulo fuente; el módulo original permanece intacto. -->
 
-# Sección 4.3
-
+# Sección 4.3 — Modelo financiero a veinte años
 
 ### 1. Escenario de inversión agregada (2026–2045)
-Para escalar las proporciones de *Galicia 2045* (~5,1% del PIB nacional) al conjunto de España, se proyecta un esfuerzo inversor público-privado coordinado de **~380.000 millones de euros en 20 años** (una media de **19.000 M€/año**, equivalente a ~1,2% del PIB anual español), distribuido por ejes estratégicos:
 
-| Eje Estratégico Nacional | Inversión Total 20 Años (M€) | Media Anual (M€/año) | Esquema de Financiación Estimado | Retorno Socioeconómico Esperado (ROI 20 años) |
-| :--- | :--- | :--- | :--- | :--- |
-| **1. Ciclo Agua–Sol–Hidrógeno–Bombeo** | 140.000 M€ | 7.000 M€ | 55% Capital Privado / 25% Fondos UE / 20% Público | 2,8x – 3,5x (ahorro importación fósil + seguridad hídrica) |
-| **2. Soberanía Agroalimentaria y Rural** | 75.000 M€ | 3.750 M€ | 45% PAC-FEADER / 30% Público / 25% Cooperativas | 3,0x – 4,0x (valor añadido transformado + fijación población) |
-| **3. Logística Intermodal y Puertos** | 65.000 M€ | 3.250 M€ | 40% Fondos UE / 35% Público / 25% Concesional | 2,5x – 3,2x (competitividad exportadora + ahorro costes) |
-| **4. I+D+i, IA y Reindustrialización** | 60.000 M€ | 3.000 M€ | 40% Privado / 35% Público / 25% Horizonte Europa | 3,5x – 5,0x (salto de productividad y patentes) |
-| **5. Modernización Estado y Gobernanza** | 20.000 M€ | 1.000 M€ | 60% Público (reasignación) / 40% FEDER-FSE+ | >4,0x (ahorro burocrático y reducción fraude fiscal) |
-| **6. Reserva de Contingencia (5,3%)** | 20.000 M€ | 1.000 M€ | Fondo de Estabilización Nacional | Amortiguador ante crisis climáticas o externas |
-| **TOTAL ESPAÑA 2045** | **380.000 M€** | **19.000 M€/año** | **Mixto (Público + UE + Capital Paciente)** | **Multiplicador agregado >3,1x (hipótesis no verificada)** |
+El manuscrito propone un esfuerzo inversor público-privado de **380.000 millones de euros** durante 2026–2045, equivalente a una media aritmética de **19.000 millones de euros anuales**. La suma de los seis ejes es correcta; sin embargo, el coste y la viabilidad del programa no están demostrados todavía.
 
----
+La cifra deberá expresarse en euros constantes de un año base (propuesta: euros de 2026) y acompañarse de una senda de inflación para estimar desembolsos nominales. La media anual no constituye un calendario financiero: las inversiones dependen de permisos, licitaciones, capacidad industrial, disponibilidad de personal, acceso a red y maduración de la demanda.
 
-### 2. Cuadro de Mando Nacional: Metas SMART (2026 – 2045)
+| Eje estratégico | Inversión propuesta 2026–2045 (M€) | Media aritmética (M€/año) | Financiación del manuscrito | Estado |
+|---|---:|---:|---|---|
+| Ciclo agua–sol–hidrógeno–bombeo | 140.000 | 7.000 | 55% privado / 25% UE / 20% público | Hipótesis |
+| Soberanía agroalimentaria y rural | 75.000 | 3.750 | 45% PAC-FEADER / 30% público / 25% cooperativas | Hipótesis |
+| Logística intermodal y puertos | 65.000 | 3.250 | 40% UE / 35% público / 25% concesional | Hipótesis |
+| I+D+i, IA y reindustrialización | 60.000 | 3.000 | 40% privado / 35% público / 25% Horizonte Europa | Hipótesis |
+| Modernización del Estado y gobernanza | 20.000 | 1.000 | 60% reasignación pública / 40% FEDER-FSE+ | Hipótesis |
+| Reserva de contingencia | 20.000 | 1.000 | Fondo de Estabilización Nacional, aún sin capitalización asignada | No financiada |
+| **Total** | **380.000** | **19.000** | **Mixta** | **No validado** |
 
-| Indicador Clave de País | Línea Base (2026) | Hito Intermedio 2030 | Hito Intermedio 2035 | Meta Final 2045 |
-| :--- | :--- | :--- | :--- | :--- |
-| **Dependencia energética exterior** | ~68% | ≤52% | ≤35% | **≤15%** |
-| **Potencia de bombeo y electrólisis (no equivale a energía almacenada)** | Línea base y potencia de bombeo pendientes de validación homogénea | 12 GW bombeo + 4 GW potencia de electrólisis H₂ (objetivos hipotéticos) | 18 GW bombeo + 12 GW potencia de electrólisis H₂ | **>25 GW bombeo + 25 GW potencia de electrólisis H₂** |
-| **Agua desalinizada y regenerada en uso** | ~1.100 $hm^3$/año | 1.800 $hm^3$/año | 2.600 $hm^3$/año | **>3.500 $hm^3$/año** |
-| **Productividad por ocupado (vs. UE-27)** | ~92% | ≥96% | ≥100% | **≥105%** |
-| **Inversión nacional en I+D (% PIB)** | ~1,48% | ≥2,0% | ≥2,5% | **≥3,0%** |
-| **Ratio Deuda Pública / PIB** | ~102% | ≤92% | ≤80% | **≤60%** |
-| **Edad media titular agrario/ganadero** | >56 años | ≤52 años | ≤48 años | **≤45 años** |
-| **Cuota ferroviaria de mercancías** | ~4% | ≥8% | ≥13% | **≥20%** |
-| **Trámites públicos digitales resueltos en plazo** | ~65% | ≥85% | ≥93% | **≥98%** |
+Los cinco primeros ejes identifican fuentes para 360.000 M€ en términos porcentuales, pero esas fuentes aún no están comprometidas ni verificadas. La reserva de 20.000 M€ carece de una fuente de capitalización definida; denominarla fondo no la convierte en financiación disponible.
 
+### 2. Qué significa el retorno
+
+Los múltiplos de retorno sectorial y el multiplicador agregado superior a 3,1x se conservan como hipótesis originales, no como resultados demostrados. Antes de publicarlos deberá aclararse si representan rentabilidad financiera, retorno fiscal, ahorro de importaciones, valor añadido, beneficio social o multiplicador macroeconómico.
+
+El modelo futuro deberá separar:
+
+- VAN y TIR de cada proyecto;
+- período de recuperación y flujo de caja libre;
+- retorno fiscal neto;
+- análisis coste-beneficio socioeconómico;
+- ahorro de importaciones y seguridad de suministro;
+- empleo, productividad y externalidades ambientales;
+- efectos macroeconómicos agregados, sin doble contabilización.
+
+Cada magnitud tendrá horizonte, tasa de descuento, contrafactual, perímetro, tratamiento fiscal y análisis de sensibilidad.
+
+### 3. Cuadro de mando: separar objetivos de líneas base
+
+Los objetivos 2030, 2035 y 2045 son metas propuestas, no previsiones. Cada indicador deberá acompañarse de definición, unidad, año de referencia, fuente, organismo responsable, periodicidad y fórmula de cálculo.
+
+| Indicador | Definición necesaria | Objetivo 2045 del manuscrito | Estado |
+|---|---|---:|---|
+| Dependencia energética | Indicador Eurostat de importaciones netas / energía bruta disponible | ≤15% | Hipótesis |
+| Bombeo hidroeléctrico | Potencia (GW), energía almacenada y energía entregable (GWh/TWh), por separado | >25 GW de potencia | Hipótesis |
+| Hidrógeno | Potencia de electrólisis (GW), almacenamiento físico (t o MWh LHV) y capacidad de descarga, por separado | 25 GW de potencia de electrólisis | Hipótesis |
+| Agua desalada y regenerada | Producción efectiva de cada flujo, usos finales y evitar dobles cómputos | >3.500 hm³/año | Hipótesis |
+| Productividad | PIB por hora trabajada o por ocupado; PPS y área de comparación fija | ≥105% de UE-27 | Pendiente de definir |
+| I+D | Gasto interno en I+D / PIB, año y serie comparables | ≥3,0% | Hipótesis |
+| Deuda pública | Deuda PDE consolidada / PIB nominal | ≤60% | Hipótesis |
+| Edad titular agrario | Definición estadística, universo y año | ≤45 años | Hipótesis |
+| Ferrocarril de mercancías | Cuota modal en toneladas-kilómetro, perímetro explícito | ≥20% | Hipótesis |
+| Trámites digitales | Porcentaje de procedimientos finalizados en plazo, universo definido | ≥98% | Hipótesis |
+
+La potencia, expresada en GW, no es capacidad de almacenamiento. Para hidrógeno se deberá indicar masa almacenada, energía química (PCI/LHV), presión, capacidad útil, pérdidas, potencia de carga y descarga.
+
+### 4. Escenarios financieros
+
+El modelo de detalle tendrá tres escenarios:
+
+- **Prudente:** CAPEX superior al esperado, retrasos, coste de capital alto, demanda más lenta y menor disponibilidad de fondos.
+- **Central:** hipótesis de costes, demanda, calendario y financiación sustentadas en evidencia y cartera de proyectos.
+- **Favorable:** aprendizaje industrial, menores costes, mayor utilización y condiciones de financiación favorables, sin asumir mejoras tecnológicas no demostradas.
+
+Se analizarán sensibilidades de CAPEX, OPEX, coste de capital, inflación, precio eléctrico, precio del agua, disponibilidad, utilización, retrasos, demanda, tipo de cambio y coste de reposición.
+
+### 5. Restricción fiscal y riesgos contingentes
+
+La financiación privada y europea no elimina riesgos para el sector público. Garantías, contratos de compra, concesiones, ayudas, aportaciones de capital y obligaciones de servicio pueden generar compromisos plurianuales o pasivos contingentes. Todos deben consolidarse y someterse a análisis fiscal.
+
+El objetivo de deuda pública del 60% del PIB no es una consecuencia automática de los dividendos proyectados. Requiere una senda compatible de crecimiento, inflación, saldo primario, tipos de interés, ajustes stock-flujo, garantías y gasto estructural.
+
+### 6. Puerta de aceptación
+
+El modelo solo podrá presentarse como viable cuando exista una cartera de proyectos desglosada, calendario anual, base de precios declarada, CAPEX/OPEX, necesidades de capital, ingresos y costes, riesgos, VAN/TIR, evaluación socioeconómica, análisis fiscal y revisión independiente. Hasta entonces, los 380.000 M€ describen un escenario de inversión propuesto, no un presupuesto aprobado.
