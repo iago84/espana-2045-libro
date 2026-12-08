@@ -1,4 +1,4 @@
-name: Validate ESPAÑA 2045 editorial structure
+name: Build and validate ESPAÑA 2045 editorial edition
 
 on:
   push:
@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 jobs:
-  structural-validation:
+  editorial-build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -22,9 +22,24 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Compile the 30-section manuscript and layout JSON
+        run: python scripts/build_book.py
+      - name: Verify generated outputs are reproducible
+        run: python scripts/build_book.py --check
       - name: Validate editorial structure and inventories
         run: python scripts/validate_book.py
       - name: Validate financial baseline arithmetic
         run: python scripts/finance_baseline.py
       - name: Run unit tests
         run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Upload generated edition for editorial review
+        uses: actions/upload-artifact@v4
+        with:
+          name: espana-2045-generated-edition
+          path: |
+            ESPANA_2045_LIBRO_COMPLETO.md
+            ESPANA_2045_spec_maquetacion.json
+            docs/book/sections_manifest.json
+            docs/book/technical-installations/
+          if-no-files-found: error
+          retention-days: 7
