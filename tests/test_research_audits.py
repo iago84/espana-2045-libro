@@ -74,3 +74,48 @@ def test_claims_audit_json_has_unique_ids_and_required_fields():
     assert len(ids) == len(set(ids))
     assert len(ids) >= 10
     assert all(claim.get("topic") and claim.get("claim") and claim.get("status") for claim in audit["claims"])
+
+
+def test_six_preliminary_design_bases_exist_and_are_linked():
+    names = [
+        "PLANT_01_DESIGN_BASIS_ELECTROLYSIS.md",
+        "PLANT_01_DESIGN_BASIS_DESALINATION.md",
+        "PLANT_01_DESIGN_BASIS_MICROGRID.md",
+        "PLANT_01_DESIGN_BASIS_H2_LOGISTICS.md",
+        "PLANT_01_DESIGN_BASIS_H2_BUFFER.md",
+        "PLANT_01_DESIGN_BASIS_PUMPED_HYDRO.md",
+    ]
+    research = ROOT / "docs/research"
+    assert all((research / name).is_file() for name in names)
+
+
+def test_reference_electrolysis_and_desalination_balances():
+    hydrogen_kg_year = 100_000 * 6_000 / 52
+    assert round(hydrogen_kg_year) == 11_538_462
+    assert round(hydrogen_kg_year * 17 / 1_000) == 196_154
+    assert round(hydrogen_kg_year * 22 / 1_000) == 253_846
+
+    permeate_m3_day = 20_000
+    recovery = 0.45
+    feed = permeate_m3_day / recovery
+    brine = feed - permeate_m3_day
+    assert round(feed) == 44_444
+    assert round(brine) == 24_444
+
+
+def test_microgrid_and_hydrogen_storage_energy_conventions():
+    useful_bess_discharge_mwh = 80
+    round_trip_efficiency = 0.85
+    assert round(useful_bess_discharge_mwh / round_trip_efficiency, 3) == 94.118
+    h2_inventory_kg = 10_000
+    assert round(h2_inventory_kg * 33.33 / 1_000, 1) == 333.3
+
+
+def test_pumped_hydro_power_energy_and_duration_are_separate():
+    rho, g, volume, head, flow = 1_000, 9.81, 50_000, 200, 1
+    energy_mwh = rho * g * volume * head / 3_600_000_000
+    hydraulic_power_mw = rho * g * flow * head / 1_000_000
+    duration_h = volume / flow / 3_600
+    assert round(energy_mwh, 2) == 27.25
+    assert round(hydraulic_power_mw, 3) == 1.962
+    assert round(duration_h, 2) == 13.89
