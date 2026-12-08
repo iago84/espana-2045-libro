@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "status": "preliminary-audit-in-progress",
+  "status": "first-six-design-bases-preliminary",
   "count": 18,
   "numbering_policy": "Preserve legacy identifiers; gaps are intentional until source reconciliation is complete.",
   "items": [
@@ -8,15 +8,17 @@
       "id": "01",
       "name": "Planta Electrolizadora de H₂ Verde",
       "category": "hydrogen",
-      "maturity": "concept-only; project maturity not established",
-      "evidence_status": "preliminary-structural-review-only; technical evidence pending"
+      "maturity": "commercial component technologies; project integration and site maturity not established",
+      "evidence_status": "quantified-reference-case; site and investment not validated",
+      "design_basis": "docs/research/PLANT_01_DESIGN_BASIS_ELECTROLYSIS.md"
     },
     {
       "id": "02",
       "name": "Planta de Potabilización y Desalinización (OI + UV + ERD)",
       "category": "water",
-      "maturity": "concept-only; project maturity not established",
-      "evidence_status": "preliminary-structural-review-only; technical evidence pending"
+      "maturity": "commercial component technologies; project integration and site maturity not established",
+      "evidence_status": "quantified-reference-case; site and investment not validated",
+      "design_basis": "docs/research/PLANT_01_DESIGN_BASIS_DESALINATION.md"
     },
     {
       "id": "03",
@@ -43,8 +45,9 @@
       "id": "06",
       "name": "Centro de Control de Microred + Banco de Baterías",
       "category": "electricity",
-      "maturity": "concept-only; project maturity not established",
-      "evidence_status": "preliminary-structural-review-only; technical evidence pending"
+      "maturity": "commercial component technologies; project integration and site maturity not established",
+      "evidence_status": "quantified-reference-case; grid integration not validated",
+      "design_basis": "docs/research/PLANT_01_DESIGN_BASIS_MICROGRID.md"
     },
     {
       "id": "08",
@@ -71,8 +74,9 @@
       "id": "17",
       "name": "Estación de Repostaje H₂ y Puerto H₂",
       "category": "hydrogen",
-      "maturity": "concept-only; project maturity not established",
-      "evidence_status": "preliminary-structural-review-only; technical evidence pending"
+      "maturity": "commercial component technologies; project integration and site maturity not established",
+      "evidence_status": "quantified-reference-case; demand and port site not validated",
+      "design_basis": "docs/research/PLANT_01_DESIGN_BASIS_H2_LOGISTICS.md"
     },
     {
       "id": "23",
@@ -106,8 +110,9 @@
       "id": "29",
       "name": "H₂ Constante (Colchón de Almacenamiento Corto Plazo)",
       "category": "hydrogen-storage",
-      "maturity": "concept-only; project maturity not established",
-      "evidence_status": "preliminary-structural-review-only; technical evidence pending"
+      "maturity": "commercial component technologies; project integration and site maturity not established",
+      "evidence_status": "quantified-reference-case; storage geology/pressure not selected",
+      "design_basis": "docs/research/PLANT_01_DESIGN_BASIS_H2_BUFFER.md"
     },
     {
       "id": "31",
@@ -120,8 +125,9 @@
       "id": "33",
       "name": "Bombeo Inteligente e Hidráulica de Precisión",
       "category": "water-energy",
-      "maturity": "concept-only; project maturity not established",
-      "evidence_status": "preliminary-structural-review-only; technical evidence pending"
+      "maturity": "commercial component technologies; project integration and site maturity not established",
+      "evidence_status": "quantified-reference-case; civil works and water rights not validated",
+      "design_basis": "docs/research/PLANT_01_DESIGN_BASIS_PUMPED_HYDRO.md"
     },
     {
       "id": "36",
