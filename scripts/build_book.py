@@ -65,15 +65,21 @@ def strip_editorial_comments(markdown: str) -> str:
 
 
 def section_body(markdown: str) -> str:
-    """Remove the source H1 and demote subheadings beneath the canonical section heading."""
+    """Remove the source H1 and demote subheadings below the canonical section heading."""
     text = strip_editorial_comments(markdown)
-    text = re.sub(r"(?m)^#\\s+[^\\n]+\\n*", "", text, count=1)
-    text = re.sub(
-        r"(?m)^(#{3,5})\\s+",
-        lambda match: "#" * (len(match.group(1)) + 1) + " ",
-        text,
-    )
-    return text.strip()
+    lines = text.splitlines()
+    output: list[str] = []
+    removed_source_title = False
+    for line in lines:
+        if not removed_source_title and line.startswith("# "):
+            removed_source_title = True
+            continue
+        if line.startswith("#### "):
+            line = "#" + line
+        elif line.startswith("### "):
+            line = "#" + line
+        output.append(line)
+    return "\n".join(output).strip()
 
 
 def markdown_to_text(markdown: str) -> str:
