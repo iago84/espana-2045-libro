@@ -13,13 +13,13 @@ España dispone de una posición geográfica privilegiada en Europa: alta irradi
 
 | Indicador Estructural | Situación Base (2024–2026) | Brecha / Riesgo Estructural | Fuente Oficial de Referencia |
 | :--- | :--- | :--- | :--- |
-| **Población total y envejecimiento** | ~48,6–49,0 millones de hab.; tasa de dependencia en ascenso acelerado | Caída de población activa nativa; presión creciente sobre pensiones y sanidad | INE (Proyecciones de Población) |
+| **Población total y envejecimiento** | 49.935.642 habitantes a 1 de octubre de 2026 (dato provisional, INE); tasa de dependencia en ascenso acelerado | Caída de población activa nativa; presión creciente sobre pensiones y sanidad | INE (Proyecciones de Población) |
 | **Desequilibrio territorial** | >70% de la población concentrada en costa y grandes áreas urbanas | Vaciado del interior peninsular ("España vacía") y abandono de superficie agraria | INE / MITECO |
-| **Deuda Pública** | >101%–105% del PIB (~1,6 billones €) | Elevado coste financiero anual que limita la inversión pública estratégica | Banco de España (PDE) |
+| **Deuda Pública** | 100,3% del PIB en septiembre de 2026 (avance mensual PDE; Banco de España) | Elevado coste financiero anual que limita la inversión pública estratégica | Banco de España (PDE) |
 | **Productividad por ocupado** | ~90%–93% de la media de la Eurozona | Tejido dominado por micropymes y sectores de bajo valor añadido relativo | Eurostat / INE |
-| **Inversión en I+D / PIB** | ~1,45%–1,50% del PIB | Muy por debajo del objetivo europeo del 3,0% del PIB | INE / Eurostat |
-| **Dependencia energética exterior** | ~67%–70% de energía primaria importada (petróleo y gas) | Exposición directa a crisis geopolíticas y volatilidad de precios internacionales | MITECO / CORES / Eurostat |
-| **Estrés hídrico y sequía** | >70% del territorio en riesgo de desertificación; cuencas mediterráneas deficitarias | Vulnerabilidad extrema de la agricultura y de la generación hidroeléctrica convencional | MITECO / AEMA |
+| **Inversión en I+D / PIB** | 1,50% del PIB en 2024 (dato definitivo, INE) | Muy por debajo del objetivo europeo del 3,0% del PIB | INE / Eurostat |
+| **Dependencia energética exterior** | 69% de dependencia energética en 2024 según el indicador Eurostat (importaciones netas / energía bruta disponible) | Exposición directa a crisis geopolíticas y volatilidad de precios internacionales | MITECO / CORES / Eurostat |
+| **Estrés hídrico y sequía** | 74,05% del territorio se clasifica como zonas áridas, semiáridas o subhúmedas secas; el 24% de esa superficie presenta riesgo alto o muy alto de desertificación (MITECO); cuencas mediterráneas deficitarias | Vulnerabilidad extrema de la agricultura y de la generación hidroeléctrica convencional | MITECO / AEMA |
 
 ---
 
