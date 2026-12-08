@@ -56,3 +56,8 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
 El validador comprueba la coherencia del inventario y los recuentos documentales. No certifica la veracidad científica ni económica de las afirmaciones. Su ejecución en un checkout local sigue pendiente.
+
+
+## Validación integral (rama de investigación)
+
+La auditoría y sus entregables operativos están en [docs/research/VALIDATION_PLAN.md](docs/research/VALIDATION_PLAN.md). Informes iniciales: SCI-01, ENG-01, PLANT-01, FIN-01, GIS-01, LEG-01, ED-01 y PDF-01. Esta fase no aprueba publicación ni imprenta.
