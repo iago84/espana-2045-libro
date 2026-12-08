@@ -76,3 +76,10 @@ Se han creado seis bases de diseño cuantificadas para las instalaciones priorit
 - [Bombeo reversible 50.000 m³ / 200 m](PLANT_01_DESIGN_BASIS_PUMPED_HYDRO.md)
 
 La fase siguiente debe integrar estos balances en un caso de sistema único y contrastar perfiles horarios, simultaneidad de demanda, almacenamiento y costes de conexión.
+
+
+## 8. Integración de las seis instalaciones prioritarias
+
+Se ha añadido [SYS-01 — Balance integrado Agua–Solar–Hidrógeno–Bombeo](SYS_01_INTEGRATED_WATER_SOLAR_HYDROGEN_PUMPED_STORAGE.md). El primer balance identifica tres incompatibilidades cuantitativas que deben resolverse antes de dimensionar el conjunto: producción de H₂ muy superior a la salida portuaria de referencia; buffer de 10 t insuficiente para desacoplar producción y expedición; y desaladora muy superior a la demanda de agua de la electrólisis. La potencia de conexión y los perfiles horarios siguen abiertos por falta de datos de emplazamiento.
+
+La integración no cierra PLANT-01 ni acredita viabilidad. El siguiente paso es implementar el despacho horario de 8.760 horas con perfiles de recurso y demanda trazables, límites de equipos, almacenamiento, red y escenarios P50/P90.
