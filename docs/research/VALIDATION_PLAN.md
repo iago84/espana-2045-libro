@@ -119,3 +119,22 @@ Se abre una línea de ingeniería conceptual transversal para integrar agua, ene
 **Resultado inicial:** se han definido cuatro escalas S/M/I/X, arquitectura por bandas, estadio-cisterna compartimentado, captación marina multirramal como alternativa a comparar, microred con cargas prioritarias y escenarios del 1/5/10% de la envolvente 380.000 M€. El conteo de conjuntos no incluye generación renovable, refuerzos de red ni OPEX; por tanto no equivale a estaciones autónomas financiables.
 
 **Estado:** concepto 0.1. Pendiente de validación hidráulica marina, geotecnia/estructura, modelo horario 8.760 h, evaluación ambiental, ingeniería de seguridad, cotizaciones EPC, GIS y demanda/ofertas de compra. No avanzar a FEED ni asignar ubicaciones sin superar las puertas G0–G3.
+
+
+## EIR-01 — Ingeniería conceptual FEED (8-12-2026)
+
+Se han añadido tres paquetes de ingeniería y herramientas reproducibles:
+- [EIR-01A — Captación marina e hidráulica](EIR_07_FEED_HYDRAULICS.md): caudales, ramales distribuidos, N+1, Darcy–Weisbach, pérdidas y potencia de bombeo.
+- [EIR-01B — Secciones y crecimiento vertical](EIR_08_STRUCTURAL_SECTIONS.md): secciones funcionales, tipología de cisternas, cargas hidrostáticas y reservas de ampliación.
+- [EIR-01C — Modelo horario 8.760 h](EIR_09_HOURLY_MODEL.md): despacho heurístico de renovables, RO, BESS, agua e hidrógeno.
+
+Herramientas:
+- `scripts/eir_hydraulic_screen.py`
+- `scripts/eir_structural_screen.py`
+- `scripts/eir_hourly_simulator.py`
+- Datos de referencia: `technical/engineering/eir_hydraulic_reference.json`, `technical/engineering/eir_structural_reference.json`
+- Tests: `tests/test_eir_feed_models.py`
+
+**Límite de madurez:** el simulador utiliza perfiles sintéticos deterministas salvo que se proporcione CSV horario real. No es pronóstico ni optimización económica. El cálculo hidráulico no resuelve NPSH, transitorios, oleaje o ecología marina. El cálculo estructural solo obtiene masa y presión hidrostática; no dimensiona hormigón, acero ni cimentación. Por tanto, EIR-01 está en etapa de ingeniería conceptual de cribado, no es un FEED contractual o apto para construcción.
+
+**Siguiente puerta:** sustituir perfiles sintéticos por datos meteorológicos y demanda de un emplazamiento candidato; validar curvas de bombas/electrolizador/BESS; completar NPSH y golpe de ariete; encargar geotecnia y anteproyecto estructural; comparar alternativas de captación y salmuera; y obtener revisión independiente.
