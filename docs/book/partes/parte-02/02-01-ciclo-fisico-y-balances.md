@@ -1,8 +1,7 @@
 <!-- ESPAÑA 2045 | sección 2.1 | fuente original: modulos/04_MODULO_2_1_CICLO_FISICO_CASCADA.md -->
-<!-- Esta es una copia de trabajo para edición. No elimina ni sustituye el módulo fuente. -->
+<!-- Copia de trabajo desde el módulo fuente; el módulo original permanece intacto. -->
 
-# Sección 2.1
-
+# Sección 2.1 — Termodinámica y balances del ciclo físico
 
 ### 1. Principio de conservación y calidad de la energía
 En ingeniería energética no basta con sumar megavatios; hay que respetar la **Primera Ley de la Termodinámica** (la energía ni se crea ni se destruye, solo se transforma) y la **Segunda Ley** (toda transformación real tiene pérdidas por irreversibilidad/entropía).
@@ -25,8 +24,8 @@ Tomemos como unidad de análisis **100 MWh de electricidad renovable excedentari
    * Con **30 MWh** dedicados a SWRO se producen:
      $$\frac{30.000\text{ kWh}}{3,0\text{ kWh}/\text{m}^3} = 10.000\text{ m}^3\text{ de agua desalinizada}$$
 2. **Bombeo Hidroeléctrico Reversible (almacenamiento gravitatorio):**
-   * Supongamos un salto neto de **200 m**. La energía potencial gravitatoria teórica de 50.000 m³ de agua es aproximadamente 27,25 MWh (ρ=1.000 kg/m³; g=9,81 m/s²; h=200 m). El consumo específico de bombeo dependerá de los rendimientos de bomba, motor y conducciones.
-   * Con **40 MWh** eléctricos de entrada y un consumo específico supuesto de 0,80 kWh/m³ para un desnivel de 200 m:
+   * Supongamos un salto neto útil de **200 m** (con pérdidas hidráulicas y electromecánicas): el consumo específico de bombeo ronda **0,75–0,90 kWh / $m^3$** por cada 200 m de elevación (dependiendo del rendimiento de bomba y tubería).
+   * Con **40 MWh** dedicados a bombeo (a 0,80 kWh/$m^3$ para 200 m):
      $$\frac{40.000\text{ kWh}}{0,80\text{ kWh}/\text{m}^3} = 50.000\text{ m}^3\text{ elevados a cota alta}$$
    * Al turbinar esos **50.000 m³** con una eficiencia de turbina-generador del **78%**, la energía eléctrica recuperada sería aproximadamente **21,3 MWh** (27,25 × 0,78), antes de considerar otras pérdidas o consumos auxiliares.
    * Si los 40 MWh representan la entrada eléctrica al bombeo, el rendimiento de ciclo completo implícito sería aproximadamente **53,2%** (21,3 / 40). El 78% no debe etiquetarse como rendimiento *round-trip* en este ejemplo.
@@ -37,7 +36,7 @@ Tomemos como unidad de análisis **100 MWh de electricidad renovable excedentari
    * Con **30 MWh** dedicados a electrólisis:
      $$\frac{30.000\text{ kWh}}{52\text{ kWh}/\text{kg}} \approx 576,9\text{ kg de } H_2\text{ verde}$$
    * *Contenido energético del $H_2$ producido:* Usando el Poder Calorífico Inferior (LHV $\approx$ 33,33 kWh/kg), $576,9\text{ kg} \times 33,33\text{ kWh/kg} \approx 19,23\text{ MWh}$ químicos (eficiencia eléctrica directa ~64%).
-   * *Agua consumida en electrólisis:* Estequiométricamente ~8,94 kg de agua por kg de $H_2$, y con purificación/rechazo real unos **12–15 L/kg**, es decir, **~7–8,7 $m^3$ de agua purificada** (cubiertos en volumen por el agua producida en la Rama A, aunque el agua de alimentación del electrolizador requiere calidad y tratamiento específicos).
+   * *Agua consumida en electrólisis:* Estequiométricamente ~8,94 kg de agua por kg de $H_2$, y con purificación/rechazo real unos **12–15 L/kg**, es decir, **~7–8,7 m³ de agua de alimentación purificada**. El volumen disponible en la Rama A puede cubrir esa cantidad, pero deben especificarse calidad del agua, tratamiento y pérdidas del sistema.
    * *Subproducto Oxígeno ($O_2$):* Estequiométricamente se generan ~8 kg de $O_2$ por kg de $H_2$ (~4,6 toneladas de $O_2$ en este ejemplo), utilizables en depuración biológica, acuicultura o procesos industriales.
 
 #### Resumen del balance de 100 MWh excedentarios (ejemplo ilustrativo)
@@ -63,4 +62,3 @@ Una vez que el agua y los vectores energéticos cumplen su primera función, el 
 1. **Agua potable y urbana** $\rightarrow$ **Regeneración terciaria** $\rightarrow$ **Riego agrícola de precisión / industria / recarga ambiental**.
 2. **Calor residual** de electrolizadores, compresores o procesos industriales $\rightarrow$ **Redes térmicas locales, secado agroindustrial o precalentamiento de procesos**.
 3. **Residuos orgánicos / biogás** $\rightarrow$ **Biometano + digestato fertilizante**, cerrando el vínculo entre campo, agua y energía.
-
