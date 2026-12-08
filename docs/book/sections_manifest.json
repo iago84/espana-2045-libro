@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0.0",
+  "book": "ESPANA_2045",
+  "status": "editorial_draft",
+  "meaning_of_status": "draft_file_exists_only_not_fact_checked_or_approved",
+  "source_of_truth": "docs/book/sections_manifest.json",
+  "parts": [
+    {
+      "id": "I",
+      "title": "PARTE I — EL TABLERO DEL PODER Y LA GOBERNANZA",
+      "sections": [
+        [
+          "1.1",
+          "Diagnóstico estructural de España hacia 2045",
+          "docs/book/partes/parte-01/01-01-diagnostico.md",
+          "Módulo 1.1; claims del registro; datos INE, BdE, Eurostat y MITECO."
+        ],
+        [
+          "1.2",
+          "Los tres vectores de poder y su coalición funcional",
+          "docs/book/partes/parte-01/01-02-arquitectura-de-poder.md",
+          "Módulo 1.2; revisión jurídico-institucional."
+        ],
+        [
+          "1.3",
+          "Blindaje institucional y Fundación Nacional",
+          "docs/book/partes/parte-01/01-03-instituciones-y-fondo.md",
+          "Módulo 1.3, apartados 1, 2 y 4; revisión jurídica."
+        ],
+        [
+          "1.4",
+          "Fondo de Bienes Productivos de la Nación",
+          "docs/book/partes/parte-01/01-04-fondo-bienes-productivos.md",
+          "Módulo 1.3, apartado 3; revisión jurídica y fiscal."
+        ]
+      ]
+    },
+    {
+      "id": "II",
+      "title": "PARTE II — CICLO FÍSICO: SOL, AGUA, AIRE, HIDRÓGENO Y REÚSO",
+      "sections": [
+        [
+          "2.1",
+          "Termodinámica y equilibrio energético del ciclo físico",
+          "docs/book/partes/parte-02/02-01-ciclo-fisico-y-balances.md",
+          "Módulo 2.1; revisión de balances físicos."
+        ],
+        [
+          "2.2",
+          "Catálogo de instalaciones y criterios de madurez",
+          "docs/book/partes/parte-02/02-02-limites-eficiencia-y-territorio.md",
+          "Catálogo maestro y 18 fichas técnicas."
+        ],
+        [
+          "2.3",
+          "Selección territorial y emplazamiento de instalaciones",
+          "docs/book/partes/parte-02/02-03-seleccion-territorial.md",
+          "REE, MITECO, AEMET y cartografía oficial."
+        ],
+        [
+          "2.4",
+          "Innovación tecnológica y madurez de instalaciones",
+          "docs/book/partes/parte-02/02-04-innovacion-y-madurez.md",
+          "Catálogo técnico, TRL y evidencia de demostración."
+        ],
+        [
+          "2.5",
+          "Hidrógeno renovable y derivados: producción, uso y logística",
+          "docs/book/partes/parte-02/02-05-hidrogeno-y-derivados.md",
+          "MITECO, IEA, CNMC y fichas 01, 17 y 29."
+        ],
+        [
+          "2.6",
+          "Desalinización, potabilización y reutilización del agua",
+          "docs/book/partes/parte-02/02-06-agua-desalinizacion-reutilizacion.md",
+          "MITECO, Reglamento (UE) 2020/741 y RD 1085/2024."
+        ],
+        [
+          "2.7",
+          "Bombeo hidroeléctrico y almacenamiento hidráulico",
+          "docs/book/partes/parte-02/02-07-bombeo-hidraulico.md",
+          "IEA Spain 2026, PNIEC y balances físicos."
+        ],
+        [
+          "2.8",
+          "Baterías y almacenamiento multicapa",
+          "docs/book/partes/parte-02/02-08-baterias-y-almacenamiento.md",
+          "IEA, MITECO, DOE y revisión de madurez."
+        ],
+        [
+          "2.9",
+          "Equilibrio energético, integración y circularidad",
+          "docs/book/partes/parte-02/02-09-equilibrio-y-circularidad.md",
+          "Balances de masa y energía, operación horaria."
+        ]
+      ]
+    },
+    {
+      "id": "III",
+      "title": "PARTE III — SOBERANÍA ALIMENTARIA, TERRITORIAL Y LOGÍSTICA",
+      "sections": [
+        [
+          "3.1",
+          "Soberanía agroalimentaria y relevo generacional",
+          "docs/book/partes/parte-03/03-01-soberania-agroalimentaria.md",
+          "Módulo 3.1; MAPA, PAC y revisión territorial."
+        ],
+        [
+          "3.2",
+          "Pesca, acuicultura y economía azul",
+          "docs/book/partes/parte-03/03-02-pesca-acuicultura-economia-azul.md",
+          "MAPA Informe Anual de Indicadores 2025 y Comisión Europea."
+        ],
+        [
+          "3.3",
+          "Logística intermodal, puertos y Banco Nacional de Despensa",
+          "docs/book/partes/parte-03/03-03-logistica-y-despensa.md",
+          "Módulo 3.2, OTLE, Eurostat y revisión de ayudas/competencia."
+        ]
+      ]
+    },
+    {
+      "id": "IV",
+      "title": "PARTE IV — MACROECONOMÍA, HACIENDA Y FINANCIACIÓN DE LA TRANSICIÓN",
+      "sections": [
+        [
+          "4.1",
+          "Auditoría de gasto base cero y saneamiento institucional",
+          "docs/book/partes/parte-04/04-01-hacienda-y-financiacion.md",
+          "Módulo 4.1; auditoría presupuestaria y sector público."
+        ],
+        [
+          "4.2",
+          "Fondos europeos, coinversión y capital paciente",
+          "docs/book/partes/parte-04/04-02-fondos-europeos-coinversion.md",
+          "FEDER, MRR, FEADER, FEMPA, CEF, InvestEU, BEI e IDAE."
+        ],
+        [
+          "4.3",
+          "Modelo financiero a veinte años (2026–2045)",
+          "docs/book/partes/parte-04/04-03-modelo-financiero.md",
+          "Módulo 4.2; modelo de inversión y análisis de escenarios."
+        ],
+        [
+          "4.4",
+          "Cuadro de Mando Nacional: objetivos SMART",
+          "docs/book/partes/parte-04/04-04-cuadro-mando-smart.md",
+          "KPI, líneas base y metas 2030, 2035 y 2045."
+        ]
+      ]
+    },
+    {
+      "id": "V",
+      "title": "PARTE V — HOJA DE RUTA, RIESGOS Y MANIFIESTO FINAL",
+      "sections": [
+        [
+          "5.1",
+          "Hoja de ruta por fases (2027–2045)",
+          "docs/book/partes/parte-05/05-01-hoja-de-ruta-y-manifiesto.md",
+          "Módulo 5.2; cronograma con puertas de decisión."
+        ],
+        [
+          "5.2",
+          "Matriz de riesgos estructurales y contingencias",
+          "docs/book/partes/parte-05/05-02-riesgos-y-contingencias.md",
+          "Módulo 5.1; registro de riesgos y umbrales."
+        ],
+        [
+          "5.3",
+          "Gobernanza ante crisis y reglas de continuidad",
+          "docs/book/partes/parte-05/05-03-gobernanza-crisis.md",
+          "Módulos 1.2, 1.3 y 5.1; Ley 17/2015 y normativa sectorial."
+        ],
+        [
+          "5.4",
+          "Manifiesto final: la técnica al servicio de la vida material",
+          "docs/book/partes/parte-05/05-04-manifiesto-final.md",
+          "Manifiesto separado del cronograma."
+        ]
+      ]
+    },
+    {
+      "id": "VI",
+      "title": "PARTE VI — ANEXOS Y FUENTES",
+      "sections": [
+        [
+          "A",
+          "Fuentes oficiales de referencia",
+          "docs/book/anexos/A-fuentes-oficiales.md",
+          "Fuentes primarias y fuentes oficiales de consulta."
+        ],
+        [
+          "B",
+          "Glosario técnico, económico e institucional",
+          "docs/book/anexos/B-glosario.md",
+          "Definiciones y convención de unidades."
+        ],
+        [
+          "C",
+          "Metodología de cálculo de balances energéticos y materiales",
+          "docs/book/anexos/C-metodologia-balances.md",
+          "Ecuaciones de bombeo, desalación, electrólisis y balances."
+        ],
+        [
+          "D",
+          "Checklist de implementación por actor",
+          "docs/book/anexos/D-checklist-actores.md",
+          "Administraciones, operadores, sector privado, cooperativas y auditores."
+        ],
+        [
+          "E",
+          "Marco legal y regulatorio de referencia",
+          "docs/book/anexos/E-marco-legal.md",
+          "Legislación estatal y europea; revisión de vigencia pendiente."
+        ],
+        [
+          "F",
+          "Preguntas frecuentes",
+          "docs/book/anexos/F-preguntas-frecuentes.md",
+          "Preguntas clave de interpretación y límites del proyecto."
+        ]
+      ]
+    }
+  ]
+}
