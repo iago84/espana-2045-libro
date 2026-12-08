@@ -21,14 +21,14 @@
 | ID | Paquete | Entregable verificable | Criterio de cierre | Estado |
 |---|---|---|---|---|
 | GOV-01 | Gobierno y estructura | Índice/roadmap/manifiestos sincronizados; registro de decisiones | No quedan referencias a PR/ramas antiguas ni fuentes canónicas ambiguas | En curso |
-| SCI-01 | Auditoría de afirmaciones | Registro de claims con ID, cita primaria, fecha, unidad, geografía, método y estado | 100% de claims materiales inventariados; críticos verificados, acotados o retirados | Pendiente |
-| ENG-01 | Ingeniería del ciclo físico | Memorias reproducibles de energía, agua, H₂, bombeo, almacenamiento y circularidad | Balances con límites de sistema, pérdidas, auxiliares, unidades y escenarios | Pendiente |
-| PLANT-01 | 18 fichas de instalaciones | Fichas ampliadas con entradas/salidas, escala, TRL por componente, CAPEX/OPEX, permisos, impactos y fuentes | Ninguna ficha presenta conceptos como proyectos viables sin evidencia | Pendiente |
-| FIN-01 | Modelo bottom-up | Datos de proyectos, CAPEX/OPEX anual, financiación, flujos, VAN, TIR, payback y escenarios | Reconciliación de 380.000 M€ o sustitución justificada por cartera realista | Pendiente |
-| GIS-01 | Evaluación territorial | SIG reproducible, capas oficiales versionadas, alternativas y restricciones por tecnología | Cada emplazamiento candidato tiene coordenadas, recurso, demanda, agua, red, suelo, riesgos y permisos | Pendiente |
-| LEG-01 | Revisión jurídica | Matriz norma/artículo/competencia/procedimiento/autoridad/fecha y observaciones | Cada propuesta institucional y cada familia de instalación tiene ruta jurídica identificada | Pendiente |
-| ED-01 | Revisión editorial y bibliografía | Manuscrito revisado, referencias completas, notas, glosario y tablas trazables | Sin contradicciones, duplicidades materiales ni cifras huérfanas | Pendiente |
-| PDF-01 | Producción y preflight | Interior y cubierta regenerados desde fuentes, paquete de fuentes y reporte | Fuentes incrustadas, trim/sangrado/lomo/paginación/figuras verificados | Bloqueado por SCI/ENG/ED |
+| SCI-01 | Auditoría de afirmaciones | Registro de claims con ID, cita primaria, fecha, unidad, geografía, método y estado | 100% de claims materiales inventariados; críticos verificados, acotados o retirados | En curso — primera pasada documentada |
+| ENG-01 | Ingeniería del ciclo físico | Memorias reproducibles de energía, agua, H₂, bombeo, almacenamiento y circularidad | Balances con límites de sistema, pérdidas, auxiliares, unidades y escenarios | En curso — revisión de coherencia y balances base |
+| PLANT-01 | 18 fichas de instalaciones | Fichas ampliadas con entradas/salidas, escala, TRL por componente, CAPEX/OPEX, permisos, impactos y fuentes | Ninguna ficha presenta conceptos como proyectos viables sin evidencia | En curso — auditoría estructural de las 18 fichas; ampliación técnica pendiente |
+| FIN-01 | Modelo bottom-up | Datos de proyectos, CAPEX/OPEX anual, financiación, flujos, VAN, TIR, payback y escenarios | Reconciliación de 380.000 M€ o sustitución justificada por cartera realista | En curso — reconciliación aritmética; modelo bottom-up pendiente |
+| GIS-01 | Evaluación territorial | SIG reproducible, capas oficiales versionadas, alternativas y restricciones por tecnología | Cada emplazamiento candidato tiene coordenadas, recurso, demanda, agua, red, suelo, riesgos y permisos | En curso — protocolo de cribado; sin emplazamientos validados |
+| LEG-01 | Revisión jurídica | Matriz norma/artículo/competencia/procedimiento/autoridad/fecha y observaciones | Cada propuesta institucional y cada familia de instalación tiene ruta jurídica identificada | En curso — matriz de familias; revisión exhaustiva pendiente |
+| ED-01 | Revisión editorial y bibliografía | Manuscrito revisado, referencias completas, notas, glosario y tablas trazables | Sin contradicciones, duplicidades materiales ni cifras huérfanas | En curso — auditoría inicial; cotejo línea a línea pendiente |
+| PDF-01 | Producción y preflight | Interior y cubierta regenerados desde fuentes, paquete de fuentes y reporte | Fuentes incrustadas, trim/sangrado/lomo/paginación/figuras verificados | Bloqueado — preflight heredado no apto para imprenta |
 | EXT-01 | Revisión externa | Informes independientes y matriz de respuesta | Observaciones críticas resueltas o declaradas como limitaciones | Pendiente |
 
 ## Orden de ejecución
@@ -69,3 +69,17 @@ No se avanzará una puerta por el mero hecho de que existan archivos o tests est
 - No se fusiona ni publica sin aprobación expresa.
 - Los datos de fuentes se conservan con fecha de descarga, URL, licencia, unidad, ámbito y versión.
 - Las hipótesis que no puedan demostrarse no se disfrazan de hechos: se acotan, se marcan o se retiran.
+
+
+## Entregables de la primera pasada (8-12-2026)
+
+- [SCI-01 — Auditoría de afirmaciones](SCI_01_CLAIMS_AUDIT.md)
+- [ENG-01 — Balances físicos](ENG_01_PHYSICAL_BALANCES.md)
+- [PLANT-01 — Auditoría de las 18 fichas](PLANT_01_18_INSTALLATIONS_AUDIT.md)
+- [FIN-01 — Reconciliación financiera](FIN_01_FINANCIAL_MODEL_RECONCILIATION.md)
+- [GIS-01 — Cribado territorial](GIS_01_TERRITORIAL_SCREENING.md)
+- [LEG-01 — Matriz jurídica](LEG_01_LEGAL_COMPETENCE_MATRIX.md)
+- [ED-01 — Auditoría editorial](ED_01_EDITORIAL_AUDIT.md)
+- [PDF-01 — Bloqueos de imprenta](PDF_01_PRODUCTION_BLOCKERS.md)
+
+**Estado real:** se han creado los ocho informes iniciales y actualizado el registro de claims y el índice de instalaciones. Ningún paquete sustantivo se considera cerrado: faltan verificaciones individuales, datos de proyecto, GIS ejecutado, dictamen jurídico, edición completa y producción PDF final.
