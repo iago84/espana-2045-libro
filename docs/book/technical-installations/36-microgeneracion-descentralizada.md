@@ -26,6 +26,22 @@ Estudio de recurso, cubierta/suelo, conexión, estatutos, modelo de reparto, fin
 
 ## Notas de integridad técnica
 El umbral municipal de 20.000 habitantes no determina por sí solo la idoneidad de una comunidad energética.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (pendiente de dato real)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Capacidad instalada | pendiente | kWp | — | pending |
+| Producción anual | pendiente | kWh/año | — | pending |
+| Utilización | pendiente | fracción | — | pending |
+| Disponibilidad | pendiente | fracción | — | pending |
+| CAPEX | pendiente | €/kWp | — | pending |
+| OPEX anual | pendiente | €/kWp/año | — | pending |
+| Precio de venta | pendiente | €/kWh | — | pending |
+| Vida útil | pendiente | años | — | pending |
+| WACC | pendiente | % | — | pending |
+| Salidas | electricidad y calor local, posible excedente a red | — | ficha técnica | supported |
+| Entradas | solar/eólica pequeña, biomasa, equipos, red, almacenamiento opcional | — | ficha técnica | supported |

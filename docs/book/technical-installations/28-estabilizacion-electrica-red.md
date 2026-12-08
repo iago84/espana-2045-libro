@@ -26,6 +26,21 @@ Estudios de conexión, código de red, pruebas de control, certificación, telem
 
 ## Notas de integridad técnica
 La potencia de conexión no equivale a energía almacenada ni a generación renovable firme.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (pendiente de dato real)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Capacidad instalada | pendiente | MW | — | pending |
+| Tiempo de respuesta | pendiente | s | — | pending |
+| Disponibilidad | pendiente | fracción | — | pending |
+| CAPEX | pendiente | €/MW | — | pending |
+| OPEX anual | pendiente | €/MW/año | — | pending |
+| Precio de servicio | pendiente | €/servicio | — | pending |
+| Vida útil | pendiente | años | — | pending |
+| WACC | pendiente | % | — | pending |
+| Salidas | respuesta rápida, potencia reactiva, reservas, energía | — | ficha técnica | supported |
+| Entradas | electricidad de red/renovable, convertidores, baterías, comunicaciones | — | ficha técnica | supported |

@@ -26,6 +26,24 @@ Requiere concesiones/autorizaciones, evaluación ambiental, estudio de corriente
 
 ## Notas de integridad técnica
 ERD 95–97% puede referirse a transferencia de presión en intercambiadores concretos, no al ahorro total de la instalación.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (súmulos ilustrativos — verificar contra NAIRA-EIR-SIMULATOR y fuentes reales)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Capacidad instalada | 500 | m³/h | NAIRA-EIR coastal_eir water | illustrative |
+| Energía específica | 4,2 | kWh/m³ | NAIRA-EIR coastal_eir water | illustrative |
+| Capacidad tanque | 10.000 | m³ | NAIRA-EIR coastal_eir water | illustrative |
+| Producción anual | 3.650.000 | m³/año | cálculo (500 m³/h × 0,85 util. × 8760 h) | illustrative |
+| Utilización | 0,85 | fracción | supuesto | illustrative |
+| Disponibilidad | 0,92 | fracción | supuesto | illustrative |
+| CAPEX | 8.000 | €/(m³/h) | supuesto | illustrative |
+| OPEX anual | 3.500 | €/(m³/h)/año | supuesto | illustrative |
+| Precio de venta agua | 1,10 | €/m³ | supuesto | illustrative |
+| Vida útil | 25 | años | supuesto | illustrative |
+| WACC | 7 | % | supuesto | illustrative |
+| Salidas | permeado, salmuera, lodos | — | ficha técnica | supported |
+| Entradas | agua de mar/salobre, energía, reactivos, membranas | — | ficha técnica | supported |

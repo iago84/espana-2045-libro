@@ -26,6 +26,24 @@ Prueba de cepa, balance de nutrientes, bioseguridad, permiso ambiental, consumo 
 
 ## Notas de integridad técnica
 La absorción biológica de CO₂ no equivale automáticamente a captura permanente ni a emisiones negativas.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (pendiente de dato real)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Capacidad instalada | pendiente | t/año | — | pending |
+| Productividad | pendiente | g/m²/día | — | pending |
+| Superficie | pendiente | ha | — | pending |
+| Producción anual | pendiente | t seca/año | — | pending |
+| Utilización | pendiente | fracción | — | pending |
+| Disponibilidad | pendiente | fracción | — | pending |
+| CAPEX | pendiente | €/(t/año) | — | pending |
+| OPEX anual | pendiente | €/(t/año)/año | — | pending |
+| Precio de venta | pendiente | €/t | — | pending |
+| Vida útil | pendiente | años | — | pending |
+| WACC | pendiente | % | — | pending |
+| Salidas | biomasa, extractos, bioproductos, residuos, oxígeno fotosintético | — | ficha técnica | supported |
+| Entradas | cepas, nutrientes, agua, luz, CO₂, energía | — | ficha técnica | supported |

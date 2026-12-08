@@ -26,6 +26,23 @@ Estudio de demanda, geología si aplica, integridad de materiales, seguridad de 
 
 ## Notas de integridad técnica
 El almacenamiento de H₂ se expresa en masa y energía química; no es una batería eléctrica de días sin convertir y declarar pérdidas.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (súmulos ilustrativos — verificar contra NAIRA-EIR-SIMULATOR y fuentes reales)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Almacenamiento H₂ | 10.000 | kg | derivado de 01 Electrolizadora | illustrative |
+| Presión | 350 | bar | supuesto | illustrative |
+| Pureza | 99,9 | % | supuesto | illustrative |
+| Utilización | 0,70 | fracción | supuesto | illustrative |
+| Disponibilidad | 0,95 | fracción | supuesto | illustrative |
+| CAPEX | 1.500 | €/kg | supuesto | illustrative |
+| OPEX anual | 100 | €/kg/año | supuesto | illustrative |
+| Margen de logística | 1,00 | €/kg | supuesto | illustrative |
+| Vida útil | 25 | años | supuesto | illustrative |
+| WACC | 7 | % | supuesto | illustrative |
+| Salidas | H₂ almacenado y entregado, pérdidas, consumos de compresión | — | ficha técnica | supported |
+| Entradas | H₂ certificado, compresores, recipientes/cavernas, energía | — | ficha técnica | supported |

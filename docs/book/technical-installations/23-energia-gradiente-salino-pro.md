@@ -26,6 +26,23 @@ Demostración con agua real, balance neto, análisis de impacto, pruebas de memb
 
 ## Notas de integridad técnica
 La mención de litio, magnesio o cloro no demuestra que estén presentes en concentración económica o sean recuperables.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (pendiente de dato real)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Densidad de potencia | pendiente | W/m² membrana | — | pending |
+| Potencia neta | pendiente | MW | — | pending |
+| Área de membrana | pendiente | m² | — | pending |
+| Utilización | pendiente | fracción | — | pending |
+| Disponibilidad | pendiente | fracción | — | pending |
+| CAPEX | pendiente | €/MW | — | pending |
+| OPEX anual | pendiente | €/MW/año | — | pending |
+| Precio de venta | pendiente | €/MWh | — | pending |
+| Vida útil | pendiente | años | — | pending |
+| WACC | pendiente | % | — | pending |
+| Salidas | electricidad neta, corrientes de agua, concentrados, residuos | — | ficha técnica | supported |
+| Entradas | agua dulce y salina, membranas, bombeo, pretratamiento | — | ficha técnica | supported |
