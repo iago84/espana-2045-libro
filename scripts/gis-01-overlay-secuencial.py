@@ -34,23 +34,42 @@ CAPAS_REQUERIDAS = {
     "zonas_nitratos": "Zonas vulnerables a nitratos - CONDICIONANTE",
 }
 
+# Patrones alternativos de nombre de archivo para cada clave (para capas descargadas
+# con nombres originales de la fuente oficial)
+CAPAS_ALIAS = {
+    "rn2000": ["rn2000", "sci", "zepa", "spa", "medalpatl"],
+    "enp": ["enp", "espacios_naturales"],
+    "dptm": ["dptm", "costas", "dominio_publico"],
+    "zonas_inundables": ["inundables", "inundacion", "zona_inundable"],
+    "ree_subestaciones": ["ree_subestaciones", "set_ree", "subestaciones"],
+    "ree_circuitos": ["ree_circuitos", "circuitos"],
+    "demarcaciones_hg": ["demarcaciones", "hidrograficas", "masas_agua"],
+    "zonas_nitratos": ["nitratos", "zonas_vulnerables"],
+}
+
 
 def verificar_capas():
-    """Verifica que todas las capas requeridas existen en layers/."""
+    """Verifica qué capas están disponibles en layers/."""
     faltantes = []
+    disponibles = []
     for clave, descripcion in CAPAS_REQUERIDAS.items():
-        # Buscar cualquier archivo que empiece por la clave
-        matches = list(LAYERS_DIR.glob(f"{clave}.*"))
-        if not matches:
+        # Buscar cualquier archivo que contenga la clave o sus alias en su nombre
+        patrones = [clave.lower()] + [a.lower() for a in CAPAS_ALIAS.get(clave, [])]
+        matches = [f for f in LAYERS_DIR.iterdir()
+                   if any(p in f.name.lower() for p in patrones)]
+        if matches:
+            disponibles.append(f"{clave} ({descripcion})")
+        else:
             faltantes.append(f"{clave} ({descripcion})")
+    print("CAPAS DISPONIBLES:")
+    for d in disponibles:
+        print(f"  OK: {d}")
     if faltantes:
-        print("CAPAS FALTANTES en docs/research/gis-01-data/layers/:")
+        print("\nCAPAS NO DISPONIBLES (se omitirán en el overlay):")
         for f in faltantes:
             print(f"  - {f}")
-        print("\nDescarga las capas con scripts/gis-01-descargar-capas.py o manualmente.")
-        print("Luego coloca los archivos en docs/research/gis-01-data/layers/")
-        return False
-    return True
+        print("\nPara descargarlas: scripts/gis-01-descargar-capas.py --listar")
+    return True  # No bloquear: se puede ejecutar con las capas disponibles
 
 
 def reproject_a_25830(gdf):
@@ -187,14 +206,30 @@ def main():
     # Cargar capas de restricción
     capas = {}
     for clave in CAPAS_REQUERIDAS:
-        matches = list(LAYERS_DIR.glob(f"{clave}.*"))
+        # Buscar archivos que contengan la clave o sus alias en su nombre
+        patrones = [clave.lower()] + [a.lower() for a in CAPAS_ALIAS.get(clave, [])]
+        matches = []
+        for f in LAYERS_DIR.rglob("*"):
+            if f.is_file() and any(p in f.name.lower() for p in patrones):
+                matches.append(f)
+        # Para rn2000, preferir el archivo de la peninsula (contiene "medalpatl")
+        if clave == "rn2000":
+            matches_peninsula = [f for f in matches if "medalpatl" in f.name.lower()]
+            if matches_peninsula:
+                matches = matches_peninsula
         if matches:
             try:
                 gdf = gpd.read_file(matches[0])
                 capas[clave] = reproject_a_25830(gdf)
-                print(f"Capa cargada: {clave} ({len(gdf)} features)")
+                print(f"Capa cargada: {clave} ({len(gdf)} features) de {matches[0].name}")
             except Exception as e:
-                print(f"ADVERTENCIA: No se pudo cargar {clave}: {e}")
+                # Intentar con driver GeoJSON explícito
+                try:
+                    gdf = gpd.read_file(matches[0], driver="GeoJSON")
+                    capas[clave] = reproject_a_25830(gdf)
+                    print(f"Capa cargada: {clave} ({len(gdf)} features) de {matches[0].name} (driver GeoJSON)")
+                except Exception as e2:
+                    print(f"ADVERTENCIA: No se pudo cargar {clave}: {e2}")
 
     # Ejecutar overlay
     resultado = overlay_secuencial(instalaciones, capas)
