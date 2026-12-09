@@ -11,6 +11,8 @@ from reportlab.lib.units import mm
 from reportlab.lib.colors import HexColor, white
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.enums import TA_JUSTIFY, TA_CENTER, TA_LEFT
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer,
     PageBreak, Table, TableStyle, HRFlowable, KeepTogether,
@@ -20,6 +22,46 @@ ROOT = Path(__file__).resolve().parents[1]
 SPEC_PATH = ROOT / "ESPANA_2045_spec_maquetacion.json"
 OUT_DIGITAL = ROOT / "ESPANA_2045_LIBRO_digital.pdf"
 OUT_PRINT = ROOT / "ESPANA_2045_LIBRO_imprenta.pdf"
+
+# --- Registro de fuentes del sistema Windows (embebidas en el PDF) ---
+WIN_FONTS_DIR = Path(r"C:\Windows\Fonts")
+
+# Registrar fuentes individuales
+FONT_FILES = {
+    "LiberationSerif": "times.ttf",
+    "LiberationSerif-Bold": "timesbd.ttf",
+    "LiberationSerif-Italic": "timesi.ttf",
+    "LiberationSerif-BoldItalic": "timesbi.ttf",
+    "LiberationSans": "arial.ttf",
+    "LiberationSans-Bold": "arialbd.ttf",
+    "LiberationSans-Italic": "ariali.ttf",
+    "LiberationSans-BoldItalic": "arialbi.ttf",
+    "LiberationSymbol": "symbol.ttf",
+}
+
+for reg_name, ttf_name in FONT_FILES.items():
+    ttf_path = WIN_FONTS_DIR / ttf_name
+    if ttf_path.exists():
+        try:
+            pdfmetrics.registerFont(TTFont(reg_name, str(ttf_path)))
+        except Exception as e:
+            print(f"Advertencia: no se pudo registrar fuente {reg_name}: {e}")
+
+# Registrar familias de fuentes para que <b> y <i> funcionen en Paragraph
+pdfmetrics.registerFontFamily(
+    "LiberationSerif",
+    normal="LiberationSerif",
+    bold="LiberationSerif-Bold",
+    italic="LiberationSerif-Italic",
+    boldItalic="LiberationSerif-BoldItalic",
+)
+pdfmetrics.registerFontFamily(
+    "LiberationSans",
+    normal="LiberationSans",
+    bold="LiberationSans-Bold",
+    italic="LiberationSans-Italic",
+    boldItalic="LiberationSans-BoldItalic",
+)
 
 
 def load_spec(path):
@@ -133,9 +175,9 @@ def inline(text):
 
 def build_styles(spec):
     tf = spec.get("tipografia", {})
-    body_font = tf.get("cuerpo", "Times-Roman")
+    body_font = tf.get("cuerpo", "LiberationSerif")
     body_size = tf.get("cuerpo_pt", 10)
-    title_font = tf.get("titulo", "Times-Bold")
+    title_font = tf.get("titulo", "LiberationSerif-Bold")
     title_size = tf.get("titulo_pt", 20)
     leading = body_size * tf.get("interlineado", 1.5)
 
@@ -197,7 +239,7 @@ def header_footer(canvas, doc, spec, print_mode, draft=True):
     canvas.saveState()
     w, h = doc.pagesize
     if doc.page > 1:
-        canvas.setFont("Times-Roman", 8)
+        canvas.setFont("LiberationSerif", 8)
         canvas.setFillColor(HexColor("#666666"))
         canvas.drawString(doc.leftMargin, h - 14, spec.get("titulo", "ESPAÑA 2045"))
         canvas.drawRightString(w - doc.rightMargin, h - 14, f"Página {doc.page}")
