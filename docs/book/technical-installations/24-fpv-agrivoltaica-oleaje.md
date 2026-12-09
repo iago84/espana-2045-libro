@@ -26,6 +26,23 @@ Medir recurso; comparar con alternativa terrestre; evaluar concesión, agua, agr
 
 ## Notas de integridad técnica
 No presentar el «tríptico de ría» FPV+WEC+ósmosis+minerales como sistema comercial; es una integración conceptual.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (pendiente de dato real)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Capacidad instalada | pendiente | MWp | — | pending |
+| Factor de capacidad | pendiente | fracción | — | pending |
+| Producción anual | pendiente | MWh/año | — | pending |
+| Utilización | pendiente | fracción | — | pending |
+| Disponibilidad | pendiente | fracción | — | pending |
+| CAPEX | pendiente | €/MWp | — | pending |
+| OPEX anual | pendiente | €/MWp/año | — | pending |
+| Precio de venta | pendiente | €/MWh | — | pending |
+| Vida útil | pendiente | años | — | pending |
+| WACC | pendiente | % | — | pending |
+| Salidas | electricidad, sombra/efectos microclimáticos, reducción evaporación | — | ficha técnica | supported |
+| Entradas | irradiación, superficie, estructuras, módulos, conexiones | — | ficha técnica | supported |

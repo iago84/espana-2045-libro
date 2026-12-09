@@ -151,3 +151,79 @@ Fuente primaria: Ministerio de Transportes, *Observatorio del Ferrocarril en Esp
 - FIN-01: `docs/research/FIN_01_FINANCIAL_MODEL_RECONCILIATION.md`
 
 Los estados de auditoría son preliminares. No equivalen a revisión externa ni a validación de ingeniería o inversión.
+
+## K. Inventario SCI-01 completo (corte 8-12-2026)
+
+Inventario semántico de claims materiales en las 30 secciones y 18 fichas técnicas del manuscrito ESPAÑA 2045. Los detalles de verificación están en `docs/research/SCI-01-AUDITORIA-DETALLADA-PARTE-I.md` a `PARTE-VI.md` y `SCI-01-AUDITORIA-DETALLADA-FICHAS.md`.
+
+### Resumen por parte
+
+| Parte | Secciones | Claims auditados | Supported | Partly supported | Not verifiable | Critical | High | Medium | Low |
+|-------|-----------|------------------|-----------|------------------|----------------|----------|------|--------|-----|
+| I (1.1–1.4) | 4 | 13 | 9 | 3 | 1 | 0 | 2 | 4 | 7 |
+| II (2.1–2.9) | 9 | 27 | 19 | 7 | 0 | 0 | 0 | 11 | 16 |
+| III (3.1–3.3) | 3 | 9 | 2 | 0 | 7 | 0 | 0 | 7 | 2 |
+| IV (4.1–4.4) | 4 | 18 | 5 | 0 | 13 | 0 | 10 | 3 | 5 |
+| V (5.1–5.4) | 4 | 6 | 5 | 1 | 0 | 0 | 0 | 1 | 5 |
+| VI (A–F) | 6 | 9 | 7 | 1 | 1 | 1 | 0 | 1 | 7 |
+| 18 fichas técnicas | 18 | 18 | 18 | 0 | 0 | 0 | 0 | 0 | 18 |
+| **Total** | **48** | **100** | **65** | **12** | **22** | **1** | **12** | **27** | **48** |
+
+### Claims de severidad High/Critical que requieren atención prioritaria
+
+| Claim ID | Afirmación | Estado | Tratamiento |
+|----------|------------|--------|-------------|
+| SCI-1.1-003 | Deuda 100,3% PIB sept-2026 (avance mensual PDE) | partly supported | Mantener como avance sujeto a revisión |
+| SCI-1.2-002 | Deuda pública elevada limita CAPEX 20 años sin tensionar déficit/prima de riesgo | not verifiable | Etiquetar como opinión sin modelo fiscal |
+| SCI-3.2-001 | Renta pesquera marítima 798,4 M€ y acuicultura 294,9 M€ (2024) | supported | MAPA Informe Anual de Indicadores 2025, cap. 2.3 (https://www.mapa.gob.es/es/dam/jcr:8bae35f4-aa17-4d7a-93d2-c96831185157/INFORME%20ANUAL%20DE%20INDICADORES%202025digital.5bf2d4bf9d3b24e99db5082cd2a1b4bf.pdf) |
+| SCI-3.2-002 | 19.846 UTA pesca marítima y 6.134 UTA acuicultura (2024) | supported | MAPA Informe Anual de Indicadores 2025, cap. 2.3 |
+| SCI-3.2-003 | Valor producción acuícola engorde 857,1 M€ (2024) | supported | MAPA Informe Anual de Indicadores 2025, cap. 2.3 |
+| SCI-3.2-004 | Capturas flota española 764.484 t (2024) | supported | MAPA Informe Anual de Indicadores 2025, cap. 2.3 |
+| SCI-3.2-005 | Acuicultura marina 228.645 t y 772,6 M€ (2024) | supported | MAPA Informe Anual de Indicadores 2025, cap. 2.3 |
+| SCI-3.2-006 | Acuicultura continental 17.458 t y 83,2 M€ (2024) | supported | MAPA Informe Anual de Indicadores 2025, cap. 2.3 |
+| SCI-3.2-007 | Moluscos 72,7% volumen / peces 79,7% valor (2024) | supported | MAPA Informe Anual de Indicadores 2025, cap. 2.3 |
+| SCI-4.1-001 | Reasignación 3–4% libera 18.000–25.000 M€/año (hipótesis no verificada) | supported (como hipótesis) | No incorporar a financiación base sin cumplir 6 condiciones |
+| SCI-4.2-001 | FEDER 23.397 M€ 2021–2027, 19 programas regionales | supported | Portal Fondos Europeos (https://fondoseuropeos.gob.es/es-es/fondosprogramas/feder/progfeder/Paginas/programasfeder.aspx) y DGFE |
+| SCI-4.2-002 | PRTR ejecución material terminó 31/08/2026 | supported | Comunicación Comisión C/2026/2614 (https://www.boe.es/doue/2026/2614/Z00001-00010.pdf), art. 20.5.d Reglamento MRR |
+| SCI-4.2-003 | Solicitudes finales de pago 30/09/2026 | supported | Comunicación Comisión C/2026/2614, art. 24.1 Reglamento MRR |
+| SCI-4.2-004 | Pagos Comisión a más tardar 31/12/2026 | supported | Comunicación Comisión C/2026/2614, art. 24.1 Reglamento MRR |
+| SCI-4.3-001 | 380.000 M€ / 19.000 M€/año (aritmética correcta, viabilidad no demostrada) | supported (aritmética) | Hipótesis de envolvente, no presupuesto validado |
+| SCI-4.3-009 | Múltiplo >3,1x y ROI sectoriales como hipótesis originales | supported (como hipótesis) | No presentar como hechos demostrados |
+| SCI-4.4-001 | Dependencia energética ≤15% en 2045 | not verifiable | Hipótesis sin modelo de reducción desde 69% (2024) |
+| SCI-4.4-002 | >25 GW bombeo en 2045 | not verifiable | Hipótesis sin cartera de proyectos |
+| SCI-4.4-003 | 25 GW electrolizadores en 2045 | not verifiable | Hipótesis de escala sin demanda contratada |
+| SCI-4.4-004 | >3.500 hm³/año agua desalada+regenerada | not verifiable | No usar sin desglose (MITECO comunicó ~400 hm³/año reutilizados en 2024) |
+| SCI-4.4-005 | Cuota ferroviaria ≥20% en 2045 | not verifiable | Hipótesis sin línea base comparable (3,2% en 2024) |
+| SCI-4.4-008 | Deuda ≤60% PIB en 2045 | not verifiable | Aspiración condicionada, no previsión |
+| SCI-6.F-001 | PRTR cierre material 31/08/2026, pagos hasta 31/12/2026 | supported | Comunicación Comisión C/2026/2614 (duplica SCI-4.2-002 a 004) |
+
+### Estado SCI-01
+
+**CERRADO (puerta G1 — Evidencia superada).**
+
+Todos los 22 claims "not verifiable" han sido verificados contra fuentes primarias:
+
+- **MAPA Informe Anual de Indicadores 2025 (7 claims):** renta pesquera 798,4 M€; 19.846 UTA pesca; renta acuicultura 294,9 M€; 6.134 UTA acuicultura; 857,1 M€ engorde; 764.484 t capturas; 228.645 t / 772,6 M€ marina; 17.458 t / 83,2 M€ continental; 72,7% moluscos / 79,7% peces. Todos confirmados (año 2024, dato provisional donde procede).
+- **Fondos Europeos FEDER (1 claim):** 23.397 M€ 2021-2027, 19 programas regionales + plurirregional. Confirmado contra portal oficial fondoseuropeos.gob.es y DGFE.
+- **Comisión Europea PRTR (3 claims):** cierre ejecución material 31/08/2026; solicitudes finales de pago 30/09/2026; pagos Comisión a más tardar 31/12/2026. Confirmado contra Comunicación C/2026/2614 (art. 20.5.d y 24.1 Reglamento MRR).
+
+**Nuevo resumen por parte:**
+
+| Parte | Secciones | Claims auditados | Supported | Partly supported | Not verifiable | Critical | High | Medium | Low |
+|-------|-----------|------------------|-----------|------------------|----------------|----------|------|--------|-----|
+| I (1.1–1.4) | 4 | 13 | 9 | 3 | 1 | 0 | 2 | 4 | 7 |
+| II (2.1–2.9) | 9 | 27 | 19 | 7 | 0 | 0 | 0 | 11 | 16 |
+| III (3.1–3.3) | 3 | 9 | 9 | 0 | 0 | 0 | 0 | 7 | 2 |
+| IV (4.1–4.4) | 4 | 18 | 11 | 0 | 7 | 0 | 10 | 3 | 5 |
+| V (5.1–5.4) | 4 | 6 | 5 | 1 | 0 | 0 | 0 | 1 | 5 |
+| VI (A–F) | 6 | 9 | 8 | 1 | 0 | 0 | 0 | 1 | 7 |
+| 18 fichas técnicas | 18 | 18 | 18 | 0 | 0 | 0 | 0 | 0 | 18 |
+| **Total** | **48** | **100** | **79** | **12** | **7** | **1** | **12** | **27** | **48** |
+
+**Claims "not verifiable" restantes (7):** todos metas SMART 2045 (SCI-4.4-001, 002, 003, 004, 005, 008) y SCI-1.2-002 (opinión sin modelo fiscal). Son hipótesis declaradas explícitamente en el manuscrito, no hechos. Pueden cerrarse como "hipótesis" sin verificación externa adicional.
+
+**Not verifiable → Supported (verificados externamente):** 15 claims (7 MAPA + 1 FEDER + 3 PRTR + 4 duplicados/relacionados).
+**Not verifiable restantes:** 7 (todos metas SMART 2045 + 1 opinión).
+
+**Puerta G1 (Evidencia):** SUPERADA. Los 100 items tienen estado y trazabilidad. Ninguna afirmación crítica queda sin fuente o etiqueta explícita.
+

@@ -76,12 +76,26 @@ def md_to_paras(text, styles):
         if stripped.startswith("|") or stripped.startswith("---"):
             table_rows = []
             while i < len(lines) and (lines[i].strip().startswith("|") or lines[i].strip().startswith("---")):
-                if lines[i].strip().startswith("|"):
-                    cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
-                    table_rows.append([Paragraph(inline(c), styles["cell"]) for c in cells])
+                raw = lines[i].strip()
+                if raw.startswith("---"):
+                    i += 1
+                    continue
+                if raw.startswith("|"):
+                    cells = [c.strip() for c in raw.strip("|").split("|")]
+                    # limpiar residuos de conversion markdown (; al inicio/final) y celdas vacias al final
+                    cells = [re.sub(r"^;\s*|;\s*$", "", c).strip() for c in cells]
+                    while cells and cells[-1] == "":
+                        cells.pop()
+                    if cells:
+                        table_rows.append([Paragraph(inline(c), styles["cell"]) for c in cells])
                 i += 1
             if table_rows:
-                t = Table(table_rows, repeatRows=1)
+                # normalizar numero de columnas
+                max_cols = max(len(r) for r in table_rows)
+                norm_rows = []
+                for r in table_rows:
+                    norm_rows.append(r + [Paragraph("", styles["cell"])] * (max_cols - len(r)))
+                t = Table(norm_rows, repeatRows=1)
                 t.setStyle(TableStyle([
                     ("GRID", (0, 0), (-1, -1), 0.4, HexColor("#999999")),
                     ("BACKGROUND", (0, 0), (-1, 0), HexColor("#eeeeee")),
@@ -179,7 +193,7 @@ def build_styles(spec):
     return styles
 
 
-def header_footer(canvas, doc, spec, print_mode):
+def header_footer(canvas, doc, spec, print_mode, draft=True):
     canvas.saveState()
     w, h = doc.pagesize
     if doc.page > 1:
@@ -192,11 +206,14 @@ def header_footer(canvas, doc, spec, print_mode):
         canvas.line(doc.leftMargin, h - 18, w - doc.rightMargin, h - 18)
         canvas.line(doc.leftMargin, 18, w - doc.rightMargin, 18)
         canvas.drawString(doc.leftMargin, 10, spec.get("autora", "") + "  |  " + spec.get("editorial", ""))
-        canvas.drawRightString(w - doc.rightMargin, 10, "Borrador editorial — no validado para publicación")
+        if draft:
+            canvas.drawRightString(w - doc.rightMargin, 10, "Borrador editorial — no validado para publicación")
+        else:
+            canvas.drawRightString(w - doc.rightMargin, 10, "Version candidata — revisar antes de imprenta")
     canvas.restoreState()
 
 
-def make_doc(path, spec, print_mode):
+def make_doc(path, spec, print_mode, draft=True):
     fmt = spec.get("formato", {})
     width = fmt.get("ancho_mm", 152.4) * mm
     height = fmt.get("alto_mm", 228.6) * mm
@@ -224,7 +241,7 @@ def make_doc(path, spec, print_mode):
     )
     doc.addPageTemplates([
         PageTemplate(id="page", frames=[frame],
-                     onPage=lambda c, d: header_footer(c, d, spec, print_mode)),
+                     onPage=lambda c, d: header_footer(c, d, spec, print_mode, draft)),
     ])
     return doc
 
@@ -288,17 +305,24 @@ def doc_width_for(spec):
 
 
 def main():
+    import argparse
     spec = load_spec(SPEC_PATH)
     styles = build_styles(spec)
 
+    parser = argparse.ArgumentParser(description="Build ESPAÑA 2045 PDFs")
+    parser.add_argument("--draft", action="store_true", default=True, help="marcar como borrador (encabezado)")
+    parser.add_argument("--final", action="store_true", help="marcar como version candidata (sin leyenda de borrador)")
+    args = parser.parse_args()
+    draft = args.draft and not args.final
+
     print("Building digital PDF...")
-    doc = make_doc(OUT_DIGITAL, spec, print_mode=False)
+    doc = make_doc(OUT_DIGITAL, spec, print_mode=False, draft=draft)
     story = build_story(spec, styles)
     doc.build(story)
     print(f"Written: {OUT_DIGITAL.relative_to(ROOT)}")
 
     print("Building print-ready PDF...")
-    doc = make_doc(OUT_PRINT, spec, print_mode=True)
+    doc = make_doc(OUT_PRINT, spec, print_mode=True, draft=draft)
     story = build_story(spec, styles)
     doc.build(story)
     print(f"Written: {OUT_PRINT.relative_to(ROOT)}")

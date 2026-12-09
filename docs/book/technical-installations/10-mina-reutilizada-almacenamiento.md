@@ -26,6 +26,24 @@ Auditoría geológica/hidrogeológica, seguridad minera, titularidad, contaminac
 
 ## Notas de integridad técnica
 No contabilizar cavidades como capacidad de almacenamiento hasta ensayo y certificación de integridad.
-
 ## Datos todavía no disponibles
+
 No se asignan capacidad nominal, localización definitiva, CAPEX, OPEX, coste unitario ni producción prevista sin estudio de ingeniería, datos de recurso, permisos, conexión y contratos. Esta ficha no constituye proyecto ejecutivo ni autorización administrativa.
+
+## Datos técnicos cuantitativos (pendiente de dato real)
+
+| Campo | Valor | Unidad | Origen | Calidad de dato |
+|-------|-------|--------|--------|-----------------|
+| Capacidad instalada | pendiente | MWh | — | pending |
+| Profundidad | pendiente | m | — | pending |
+| Volumen | pendiente | m³ | — | pending |
+| Rendimiento ida-vuelta | pendiente | fracción | — | pending |
+| Utilización | pendiente | fracción | — | pending |
+| Disponibilidad | pendiente | fracción | — | pending |
+| CAPEX | pendiente | €/MWh | — | pending |
+| OPEX anual | pendiente | €/MWh/año | — | pending |
+| Precio de venta | pendiente | €/kWh | — | pending |
+| Vida útil | pendiente | años | — | pending |
+| WACC | pendiente | % | — | pending |
+| Salidas | energía almacenada, agua de mina, residuos | — | ficha técnica | supported |
+| Entradas | cavidad/pozo, agua o masa móvil/aire, equipos de izado | — | ficha técnica | supported |
